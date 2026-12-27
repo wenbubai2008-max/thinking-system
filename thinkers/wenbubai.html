@@ -49,6 +49,10 @@ li span{font:14px/1.5 monospace;color:#56736e;flex:0 0 4em}
  ol{padding:4px 16px 10px}li{gap:8px;font-size:15px}li span{flex-basis:2em}
 }
 @media(max-width:380px){.intro{font-size:14px}header p:last-child{font-size:13px}h1{font-size:21px}}
+.published{padding:0;scroll-margin-top:90px}
+.published a{padding:12px 0;display:flex;align-items:baseline;gap:inherit;width:100%;color:#155d50;font-weight:650;text-decoration:none}
+.published a:hover{text-decoration:underline}
+.published small{color:#155d50;background:#e9f5ef;padding:2px 9px;border-radius:6px}
 </style>
 </head>
 <body>
@@ -88,7 +92,7 @@ li span{font:14px/1.5 monospace;color:#56736e;flex:0 0 4em}
       <use href="#orbit" transform="rotate(168)"/>
       <use href="#orbit" transform="rotate(174)"/>
     </svg>
-    <p>目录草案 · 六篇三十一章</p>
+    <p>六篇三十一章 · 已发布 1 章</p>
     <h1>有限算力下的人与社会</h1>
     <p>哪些事可以少想，哪些事值得自己重新想一遍？</p>
   </header>
@@ -98,10 +102,10 @@ li span{font:14px/1.5 monospace;color:#56736e;flex:0 0 4em}
   </div>
   <section aria-labelledby="contents" id="chapters">
     <div class="intro"><span class="part">导论</span>为什么可以用计算机来理解人？<small>待写</small></div>
-    <details>
+    <details open>
       <summary><span class="part">第一篇</span>人的底层构造<small>5 章</small></summary>
       <ol start="1">
-        <li><span>01</span>假如你是造物主</li>
+        <li class="published" id="chapter-01"><a href="wenbubai/01.html"><span>01</span>假如你是造物主<small>阅读 →</small></a></li>
         <li><span>02</span>人的硬件与软件</li>
         <li><span>03</span>算力、内存与带宽</li>
         <li><span>04</span>情绪与身体的作用</li>
@@ -160,7 +164,7 @@ li span{font:14px/1.5 monospace;color:#56736e;flex:0 0 4em}
       </ol>
     </details>
   </section>
-  <p style="text-align:center;font-size:14px;color:#59696b">正文待写，章节将随写作进度逐一开放。</p>
+  <p style="text-align:center;font-size:14px;color:#59696b">带有“阅读”标记的章节已发布，其余章节将陆续开放。</p>
 </main>
 <script>
 const toggle = document.querySelector('button');
