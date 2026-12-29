@@ -76,9 +76,38 @@ table,.notebody table,.notebody,.gloss{font-size:9pt}.tablebox{overflow:visible}
 summary{list-style:none}.gloss{break-before:page}.notes{margin-top:18pt}.last{background:transparent}
 }
 
-.subtitle{margin:-1.15em 0 2.3em;font-size:1.06em;color:var(--green);letter-spacing:.08em} .notebody li{overflow-wrap:anywhere}</style></head><body id="top">
+.subtitle{margin:-1.15em 0 2.3em;font-size:1.06em;color:var(--green);letter-spacing:.08em} .notebody li{overflow-wrap:anywhere}
+.sidebar{position:fixed;z-index:8;left:0;top:51px;bottom:0;width:270px;padding:16px 17px 28px;background:var(--paper);border-right:1px solid var(--line);overflow-y:auto;font:13px/1.5 var(--ui)}
+.sidehead{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:0 2px 12px;border-bottom:1px solid var(--line);font-weight:700}
+.sidehead>a:first-child{color:var(--ink);font-family:var(--serif);font-size:14px}.sideall{font-size:12px;color:var(--muted)}
+.sideintro{display:block;padding:12px 3px;color:var(--green);font-weight:650}
+.sidebar details{border-top:1px solid var(--line)}
+.sidebar summary{list-style:none;padding:10px 3px;font-size:13px}
+.sidebar summary::-webkit-details-marker{display:none}
+.sidebar summary::after{content:"＋";float:right;color:var(--muted);font-weight:400}
+.sidebar details[open] summary::after{content:"－"}
+.sidebar summary>a{color:var(--green);font-weight:650}
+.sidebar summary span{float:none;font-size:11px}
+.sidechapters{padding:0 0 8px 8px}
+.sidechapters a{display:flex;gap:8px;padding:5px 2px;color:var(--ink);font-size:12px;line-height:1.5}
+.sidechapters a:hover,.sideintro:hover,.sideall:hover{text-decoration:underline}
+.sidechapters small{min-width:20px;font-size:11px;color:var(--muted)}
+main{margin-left:270px}
+@media(max-width:900px){.sidebar{display:none}main{margin-left:0}}
+@media print{.sidebar{display:none}main{margin-left:0}}
+</style></head><body id="top">
 
 <div class="top"><div><a href="#top">有限算力下的人与社会</a><a href="#toc">目录</a><a href="#intro">前言</a><a href="#words" id="keylink">用语</a></div><i></i></div>
+<aside class="sidebar" aria-label="全书章节目录">
+  <div class="sidehead"><a href="#top">有限算力下的人与社会</a><a class="sideall" href="#toc">完整目录 ↓</a></div>
+  <a class="sideintro" href="#intro">前言　你今天做了多少决定？</a>
+  <details open><summary><a href="#p1">第一篇　人的底层构造</a><span>5章</span></summary><div class="sidechapters"><a href="#c01"><small>01</small>假如你是造物主</a><a href="#c02"><small>02</small>人的硬件与软件</a><a href="#c03"><small>03</small>算力、内存与带宽</a><a href="#c04"><small>04</small>情绪与身体的作用</a><a href="#c05"><small>05</small>人的目标函数</a></div></details>
+  <details ><summary><a href="#p2">第二篇　人的计算经济性</a><span>5章</span></summary><div class="sidechapters"><a href="#c06"><small>06</small>为什么人类天生喜欢省力</a><a href="#c07"><small>07</small>标签是对现实的有损压缩</a><a href="#c08"><small>08</small>经验是过去的计算结果</a><a href="#c09"><small>09</small>习惯是自动运行的程序</a><a href="#c10"><small>10</small>为什么人不愿意独立思考</a></div></details>
+  <details ><summary><a href="#p3">第三篇　认知外包</a><span>5章</span></summary><div class="sidechapters"><a href="#c11"><small>11</small>从众与借用他人的算力</a><a href="#c12"><small>12</small>信任与验证成本</a><a href="#c13"><small>13</small>权威与判断权的外包</a><a href="#c14"><small>14</small>社会分工与分布式计算</a><a href="#c15"><small>15</small>AI 与人类能力的边界</a></div></details>
+  <details ><summary><a href="#p4">第四篇　社会对个人的塑造</a><span>5章</span></summary><div class="sidechapters"><a href="#c16"><small>16</small>谁在给我们安装程序</a><a href="#c17"><small>17</small>社会共识是如何形成的</a><a href="#c18"><small>18</small>道德与社会运行成本</a><a href="#c19"><small>19</small>谁的便利，谁的代价</a><a href="#c20"><small>20</small>你的欲望真的是你的吗</a></div></details>
+  <details ><summary><a href="#p5">第五篇　系统失灵</a><span>5章</span></summary><div class="sidechapters"><a href="#c21"><small>21</small>资源不足与系统过载</a><a href="#c22"><small>22</small>焦虑与后台程序</a><a href="#c23"><small>23</small>内耗与重复计算</a><a href="#c24"><small>24</small>旧程序与新环境</a><a href="#c25"><small>25</small>当多个目标相互冲突</a></div></details>
+  <details ><summary><a href="#p6">第六篇　重新管理自己</a><span>6章</span></summary><div class="sidechapters"><a href="#c26"><small>26</small>成为自己系统的管理员</a><a href="#c27"><small>27</small>清理认知垃圾</a><a href="#c28"><small>28</small>管理自己的系统权限</a><a href="#c29"><small>29</small>更新算法与操作系统</a><a href="#c30"><small>30</small>什么时候不需要优化</a><a href="#c31"><small>31</small>重新获得人生的选择权</a></div></details>
+</aside>
 <main><header class="cover"><div><p class="eyebrow">全书终稿　·　六篇三十一章</p><h1>有限算力下的<br>人与社会</h1><p class="credit">文不白　著</p><div class="actions"><a href="#intro" class="read">开始阅读　→</a><a href="#toc">查看目录</a></div></div>
 <svg viewbox="0 0 380 360" role="img" aria-label="水罐与河面上的涟漪" xmlns="http://www.w3.org/2000/svg">
 <circle cx="191" cy="167" r="149" fill="#e5ede3"></circle>
