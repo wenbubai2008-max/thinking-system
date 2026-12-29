@@ -1,0 +1,3754 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="author" content="文不白"><title>有限算力下的人与社会 · 全书终稿 · 文不白</title><style>
+
+:root{--paper:#faf9f4;--ink:#242d29;--green:#195a4c;--muted:#606f68;--line:#d4ded5;--tint:#ebf1e9;--accent:#a24e2c;--serif:"Source Han Serif SC","Noto Serif CJK SC","Songti SC",STSong,SimSun,serif;--ui:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+*{box-sizing:border-box}
+html{scroll-padding-top:4.4rem}
+body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.95 var(--serif);overflow-wrap:anywhere;text-rendering:optimizeLegibility}
+a{color:var(--green);text-decoration:none;text-underline-offset:.23em}a:hover{text-decoration:underline}
+.wrap{width:min(100% - 48px,740px);margin-inline:auto}
+.top{position:sticky;top:0;z-index:9;background:var(--paper);font:14px/1.4 var(--ui);border-bottom:1px solid var(--line)}
+.top>div{display:flex;align-items:center;gap:22px;min-height:50px;max-width:1080px;margin:auto;padding:0 22px}
+.top a:first-child{margin-right:auto;color:var(--ink);font-family:var(--serif);font-weight:700}
+.top i{position:absolute;bottom:-1px;left:0;height:2px;background:var(--accent);width:0}
+.cover{padding:clamp(65px,9vw,130px) 0 74px;max-width:910px;width:calc(100% - 48px);margin:auto;display:grid;grid-template-columns:1.3fr 1fr;align-items:center;gap:26px}
+.cover h1{font:700 clamp(42px,6.1vw,71px)/1.32 var(--serif);letter-spacing:.035em;color:var(--green);margin:25px 0}
+.cover p{margin:0}.credit{font:17px var(--ui);letter-spacing:.25em}
+.cover svg{width:100%;color:var(--green)}
+.actions{display:flex;flex-wrap:wrap;gap:22px;align-items:center;font:15px/1.5 var(--ui);margin-top:46px}.read{background:var(--green);color:#fff;padding:12px 25px;border-radius:3px}
+.eyebrow,.headrow a,.back,footer,.appendix>p{font:500 14px/1.65 var(--ui);color:var(--muted)}
+.eyebrow{letter-spacing:.12em;color:var(--accent);margin:0}
+h2,h3{line-height:1.52;color:var(--ink);text-wrap:pretty}
+h2{font-size:clamp(28px,4vw,36px);margin:14px 0 32px;letter-spacing:.02em}
+h3{font-size:1.19em;margin:2.15em 0 .85em;font-family:var(--ui);font-weight:650;color:var(--green)}
+p{margin:.83em 0}strong{color:#134d41;font-weight:700}
+#toc{width:min(100% - 48px,910px);border-top:1px solid var(--line);padding:45px 0 65px}
+.headrow{display:flex;flex-wrap:wrap;align-items:baseline;gap:15px;margin-bottom:31px}.headrow h2{margin:0 auto 0 0}
+.groups{display:grid;grid-template-columns:1fr 1fr;gap:34px 54px}
+.group a,.steps a{display:flex;align-items:baseline;font:16px/1.6 var(--ui);padding:6px 0;color:var(--ink)}
+.group .groupname{font:700 21px/1.5 var(--serif);padding:0 0 13px;margin-bottom:8px;border-bottom:1px solid var(--line);color:var(--green)}
+.groupname span{font:14px var(--ui);margin-right:16px;color:var(--accent)}
+small{flex:none;min-width:38px;color:var(--muted);font:14px/1.7 var(--ui);font-variant-numeric:tabular-nums}
+summary{cursor:pointer;font:600 16px/1.6 var(--ui);color:var(--green);padding:15px 0}
+summary span{font-size:13px;color:var(--muted);float:right;font-weight:400}
+.gloss, .notes{border-block:1px solid var(--line);margin:2.6rem 0 .7rem;font:16px/1.8 var(--ui)}
+dl{display:grid;grid-template-columns:6em 1fr;gap:14px;margin:5px 0 24px}dd{margin:0}dt{color:var(--green);font-weight:600}
+.front,.part,article{padding:4.1rem 0 3rem}.front,.part{border-top:2px solid var(--green)}
+.front{padding-bottom:6rem}.part{margin-top:60px}.part h2{font-size:2.22em;color:var(--green)}
+.part h3{color:var(--ink);font-family:var(--serif);margin:1.4em 0 .6em}
+.steps{padding:17px 24px;background:var(--tint);border-left:3px solid var(--green);margin:30px 0 0}
+article header h2{padding-bottom:22px;border-bottom:1px solid var(--line);margin-bottom:1em}
+article header span{font:600 .72em/1.5 var(--serif);color:var(--green);margin-right:.65em;white-space:nowrap}
+article header+section h3{margin-top:1.5em}article p, .front p{orphans:2;widows:2}
+.tablebox{overflow-x:auto;margin:1.45em 0}
+table{border-collapse:collapse;width:100%;font:16px/1.72 var(--ui);text-align:left}
+th,td{padding:12px 14px;border:1px solid var(--line);vertical-align:top}
+th{background:var(--tint);color:var(--green)}tbody tr:nth-child(even){background:#f5f6f1}
+blockquote,.last{margin:1.75em 0;background:var(--tint);padding:12px 24px;border-left:3px solid var(--green)}
+.notebody{font-size:15px;padding:0 0 16px}.notebody table{font-size:14px}.notebody table td:first-child{width:25%}.notebody table td:nth-child(2){width:31%}
+.notebody ol{padding-left:1.45em}.notebody li{margin:.65em 0}.notebody a{text-decoration:underline;text-decoration-color:#7c9b8e}
+footer{display:flex;justify-content:space-between;gap:15px;margin-top:18px}footer a+ a{text-align:right}
+.last{font-size:1.13em;line-height:2.05;padding:1.25em 1.5em;color:var(--green);margin:2em 0 0}
+.appendix{margin-block:7rem;padding-top:2rem;border-top:1px solid var(--line)}
+.appendix .notes{margin:0;border-top:0}
+@media(max-width:700px){
+body{font-size:17px;line-height:1.92}
+.top>div{padding:0 16px;gap:15px;font-size:13px}.top a:first-child{font-size:13px;letter-spacing:0}
+.cover,#toc,.wrap{width:calc(100% - 36px)}.cover{display:block;position:relative;padding-block:60px}
+.cover svg{position:absolute;width:33%;right:-4px;top:112px}.cover h1{font-size:clamp(35px,9.8vw,49px)}.cover>div{position:relative;z-index:1}
+.groups{grid-template-columns:1fr;gap:28px}
+.steps{padding:12px 14px}.steps a,.group a{font-size:15.5px}small{min-width:30px}
+article,.part,.front{padding:2.6rem 0}.part h2{font-size:1.85em}
+article header span{display:block;font-size:.65em;margin-bottom:8px}h3{font-size:1.14em}
+table{font-size:14px}th,td{padding:9px 7px}blockquote,.last{padding:12px 16px}
+.gloss, .notes{font-size:15px}dl{grid-template-columns:5em 1fr;gap:10px}
+.notebody table,.notebody tbody,.notebody tr,.notebody td{display:block;width:100%!important}.notebody thead{display:none}
+.notebody tr{border-top:1px solid var(--line);padding:10px 8px}.notebody td{border:0;padding:3px 5px}.notebody td:first-child{font-weight:600}
+}
+@media print{
+@page{size:A4;margin:20mm 21mm}
+body{background:white;font-size:11pt;line-height:1.7} .top,.actions,footer,.back, .skip{display:none}
+.cover{height:85vh}.wrap,#toc,.cover{width:100%;max-width:none}
+article,.part,.front,#toc,.appendix{break-before:page;margin:0;padding:0;border:none}
+h2,h3,summary{break-after:avoid}p,li,tr,blockquote{break-inside:avoid}
+.groups{gap:12pt 26pt}.group a,.group .groupname{font-size:10pt;padding:2pt}.group .groupname{font-size:12pt}
+table,.notebody table,.notebody,.gloss{font-size:9pt}.tablebox{overflow:visible}th,td{padding:5pt}
+summary{list-style:none}.gloss{break-before:page}.notes{margin-top:18pt}.last{background:transparent}
+}
+
+.subtitle{margin:-1.15em 0 2.3em;font-size:1.06em;color:var(--green);letter-spacing:.08em} .notebody li{overflow-wrap:anywhere}</style></head><body id="top">
+
+<div class="top"><div><a href="#top">有限算力下的人与社会</a><a href="#toc">目录</a><a href="#intro">前言</a><a href="#words" id="keylink">用语</a></div><i></i></div>
+<main><header class="cover"><div><p class="eyebrow">全书终稿　·　六篇三十一章</p><h1>有限算力下的<br>人与社会</h1><p class="credit">文不白　著</p><div class="actions"><a href="#intro" class="read">开始阅读　→</a><a href="#toc">查看目录</a></div></div>
+<svg viewbox="0 0 380 360" role="img" aria-label="水罐与河面上的涟漪" xmlns="http://www.w3.org/2000/svg">
+<circle cx="191" cy="167" r="149" fill="#e5ede3"></circle>
+<circle cx="257" cy="76" r="23" fill="#b65d39"></circle>
+<g fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round">
+<path d="M13 227Q91 201 161 226T366 219 M30 242Q110 224 144 238T349 235 M55 255Q123 243 152 255T325 254 M81 269Q124 260 155 270T298 269 M103 282Q142 277 166 282T267 282 M142 294Q188 302 238 294"></path>
+<path d="M121 261C96 228 91 183 122 155Q155 128 151 109L146 92H215L210 109Q208 130 240 155C270 182 266 230 241 261Q179 277 121 261Z" fill="#fcfbf6" stroke-width="2.6"></path>
+<path d="M151 106Q181 111 210 106 M147 92Q181 84 214 92Q181 100 147 92" stroke-width="2"></path>
+<path d="M108 200Q141 187 177 199T253 200Q254 228 235 254Q179 267 127 254Q107 226 108 200Z" fill="#276855"></path>
+<path d="M123 211Q146 202 177 211T240 212 M127 220Q148 213 172 221T232 223 M139 230Q152 227 170 232" stroke="#ecf2e9"></path>
+<path d="M61 201L51 147M74 205Q68 165 90 131M79 199L99 165M64 189Q51 165 37 160 M316 200Q310 166 323 139 M306 205Q305 170 287 156"></path>
+</g></svg>
+</header>
+<nav class="wrap" id="toc" aria-label="全书目录"><div class="headrow"><h2>目录</h2><a href="#intro">前言　你今天做了多少决定？</a></div><div class="groups"><div class="group"><a class="groupname" href="#p1"><span>第一篇</span>人的底层构造</a><a href="#c01"><small>01</small>假如你是造物主</a><a href="#c02"><small>02</small>人的硬件与软件</a><a href="#c03"><small>03</small>算力、内存与带宽</a><a href="#c04"><small>04</small>情绪与身体的作用</a><a href="#c05"><small>05</small>人的目标函数</a></div><div class="group"><a class="groupname" href="#p2"><span>第二篇</span>人的计算经济性</a><a href="#c06"><small>06</small>为什么人类天生喜欢省力</a><a href="#c07"><small>07</small>标签是对现实的有损压缩</a><a href="#c08"><small>08</small>经验是过去的计算结果</a><a href="#c09"><small>09</small>习惯是自动运行的程序</a><a href="#c10"><small>10</small>为什么人不愿意独立思考</a></div><div class="group"><a class="groupname" href="#p3"><span>第三篇</span>认知外包</a><a href="#c11"><small>11</small>从众与借用他人的算力</a><a href="#c12"><small>12</small>信任与验证成本</a><a href="#c13"><small>13</small>权威与判断权的外包</a><a href="#c14"><small>14</small>社会分工与分布式计算</a><a href="#c15"><small>15</small>AI 与人类能力的边界</a></div><div class="group"><a class="groupname" href="#p4"><span>第四篇</span>社会对个人的塑造</a><a href="#c16"><small>16</small>谁在给我们安装程序</a><a href="#c17"><small>17</small>社会共识是如何形成的</a><a href="#c18"><small>18</small>道德与社会运行成本</a><a href="#c19"><small>19</small>谁的便利，谁的代价</a><a href="#c20"><small>20</small>你的欲望真的是你的吗</a></div><div class="group"><a class="groupname" href="#p5"><span>第五篇</span>系统失灵</a><a href="#c21"><small>21</small>资源不足与系统过载</a><a href="#c22"><small>22</small>焦虑与后台程序</a><a href="#c23"><small>23</small>内耗与重复计算</a><a href="#c24"><small>24</small>旧程序与新环境</a><a href="#c25"><small>25</small>当多个目标相互冲突</a></div><div class="group"><a class="groupname" href="#p6"><span>第六篇</span>重新管理自己</a><a href="#c26"><small>26</small>成为自己系统的管理员</a><a href="#c27"><small>27</small>清理认知垃圾</a><a href="#c28"><small>28</small>管理自己的系统权限</a><a href="#c29"><small>29</small>更新算法与操作系统</a><a href="#c30"><small>30</small>什么时候不需要优化</a><a href="#c31"><small>31</small>重新获得人生的选择权</a></div></div><details class="gloss" id="words"><summary>书里借用的几个电脑用语<span>随用随查</span></summary><dl><dt>硬件</dt><dd>身体和大脑提供的条件。同一个人，睡得怎样也会影响今天的表现。</dd><dt>软件</dt><dd>后来学会的知识、办法和习惯。反复练习也会改变身体和大脑。</dd><dt>算法</dt><dd>同一笔账，先看哪几项，用什么办法算。</dd><dt>操作系统</dt><dd>一个人习以为常的前提。有些选择一开始就没进他的表格。</dd><dt>算力</dt><dd>拿到消息以后，能怎样分析、比较、推断。</dd><dt>内存</dt><dd>心算时，临时记着、待会儿还要用的几个数。</dd><dt>带宽</dt><dd>对方讲得很快，在这点时间里你能听懂多少。</dd><dt>目标函数</dt><dd>两份工作摆在眼前，你拿什么衡量哪份更好。</dd><dt>预装程序</dt><dd>借指出生时就有的某些倾向。很难凭一次表现认定它的来历。</dd><dt>默认程序</dt><dd>来不及细想时，顺手就用的办法。许多是后来学的。</dd><dt>有损压缩</dt><dd>把三次失约说成一句“不靠谱”，具体情形便被省去了。</dd><dt>缓存</dt><dd>把以前算过的结果拿来再用。人的记忆会走样，处境也会变。</dd><dt>自动运行</dt><dd>熟悉的场景一出现，动作就跟上来了。</dd><dt>外部算力</dt><dd>请别人探路，用工具查账，借用自己以外的本领。</dd><dt>后台程序</dt><dd>手里的活儿已经换了，先前那件事还会把注意力牵回去。</dd><dt>权限</dt><dd>谁能打断你，哪些事通知你就行，谁能提意见，谁能拍板，出了岔子谁来担。</dd><dt>系统管理员</dt><dd>在想一件事的时候，也能回头看看自己用了什么办法，必要时换一个。</dd></dl></details></nav>
+<section id="intro" class="front wrap">
+<p class="eyebrow">前言</p><h2>你今天做了多少决定？</h2>
+<p>早上出门，你走到路口，拐了个弯。</p>
+<p>有人问你怎么走这条路，你想了想，说，“近啊。”</p>
+<p>仔细一想，上回你把两条路都走了一遍，掐着表算过哪条更近，还是三年前刚搬过来的事。今天走到路口，你连脚步都没放慢。</p>
+<p>这三年，你靠那一次比较，省掉了多少回犹豫？</p>
+<p>上个月，对面小区开了个侧门。你每天从门口经过，还没想过进去走一趟，看看从那儿穿过去能省几分钟。</p>
+<p>咱们这本书想聊的，就是拐弯的那一刻。以前替你省了那么多事的好办法，今天还管不管用？要是每回出门都得把附近的路重新走一遍，谁还有工夫去上班？</p>
+<p>写着写着，我发现这条路上还有许多人。头一回去上班，是同事领你走的。你带过几个新人，领他们走的也是这条路。现在大伙儿都说从这边走近。至于对面那个新开的侧门，有没有人进去过，倒得挨个儿问问。</p>
+<p><strong>一个人能用来想事情的时间和心思有限。我们靠自己从前想过的办法过日子，也靠许多别人替我们想过的办法过日子。</strong>这里头有个容易忽略的地方。别人能帮我找出最快的路。日子久了，连我为什么非得往那儿走，也可能是跟别人学的。</p>
+<p>为了把这些事说得直观些，我从电脑上借了几个词。比如，一件事眼下没在办，却老惦记着它，我说它还在“后台”。这个说法能帮咱们看见一些平时不留意的事。至于一件心事占了几成内存，人身上没有那样一块表。</p>
+<p>书里的面馆老板、小周和他们身边的人，都是为说明问题写出来的人物。你会在不同的章节碰见他们。同一句话，坐在不同的位置上，有时能听出两种意思。</p>
+<p>故事讲到研究的地方，我把出处、研究做了什么、能说明到哪一步，收在各章的研究注释里。顺着正文往下读就好。哪一处想再追问，随时可以回去翻。</p>
+<p>现在，先请你站到一个谁都没站过的位置上。</p>
+</section>
+<section id="p1" class="wrap part"><p class="eyebrow">第一篇</p><h2>人的底层构造</h2><h3>一声响动，跑还是不跑？</h3><p>站在河边的那个人，和站在旁边看他的你，知道的事情不一样。从这点分别出发，咱们看看一个人做判断时，能用上哪些本领，顾不过来哪些事。等到每条路都算清楚了，还有一道题得由他自己来答。</p><div class="steps"><a href="#c01"><small>01</small>看见结果以前，人怎么权衡两种错误</a><a href="#c02"><small>02</small>先天条件、当下状态和后天学到的办法</a><a href="#c03"><small>03</small>想不明白、记不全和来不及听懂</a><a href="#c04"><small>04</small>为什么有些事一下子就排到了前面</a><a href="#c05"><small>05</small>几条路都能走，凭什么说这一条更好</a></div></section>
+<article id="c01" class="wrap"><header><a class="eyebrow" href="#p1">第一篇　人的底层构造</a><h2><span>第一章</span>假如你是造物主</h2></header>
+<p>假如你是造物主，你刚刚造出了一个人。</p>
+<p>第一天，你就开始怀疑，自己是不是把他造得有点胆小。</p>
+<p>他蹲在河边喝水，身后的草丛突然响了一下。水还没来得及咽下去，他爬起来就跑，跑出去老远才敢回头看。</p>
+<p>你拨开草丛，里面有一只兔子。</p>
+<p>接下来的日子里，你又观察了他很久。风吹草动，他跑。野鸡扑棱一下翅膀，他也跑。有一次，他被自己踩断的枯树枝吓了一跳。</p>
+<p>你记下了每一次的情形。他一共跑了一百次。你每次都去看，只有一次真的发现了狮子。</p>
+<p>九十九次虚惊。</p>
+<p>如果你是一名工程师，看到自己设计的报警系统交出这样一份成绩单，你大概会想把它拆开，看看究竟哪里出了问题。</p>
+<p>动手之前，请把记录本的最后一栏遮住。</p>
+<p>那一栏写着，草丛里究竟有什么。</p>
+<section><h3 id="c01s1">一、你知道的答案，他当时并不知道</h3>
+<p>现在，回到他刚听见响动的那一刻。你会让他跑，还是留下来喝水？</p>
+<p>你当然知道，按照过去的记录，这次很可能又是一只兔子。可假如他留下来继续喝水，偏偏遇上了那头狮子呢？</p>
+<p>我们还可以把这件事做得更漂亮一点。你给他写一条新规则，听见这种响动，一律判断为没有狮子。</p>
+<p>拿刚才那一百次记录重新测试，他能答对九十九次。</p>
+<p>你满意了。他可能活不到测试结束。</p>
+<p>这里有个很容易被忽略的区别。你问的是“草丛里最可能有什么”，他要决定的是“我现在要不要跑”。</p>
+<p>第一个问题只需要比较可能性。第二个问题还得考虑，万一判断错了，他要付出什么代价。</p>
+<p>多跑一次，损失的可能是几口水和一点体力。少跑一次，损失的可能是以后所有喝水的机会。</p>
+<p>所以，他完全可以认为草丛里多半是只兔子，同时决定先跑远一点。</p>
+<p>我们评价一个人的时候，常常碰巧站在造物主的位置上。事情已经结束了，草丛也拨开了。我们拿着最后一栏的答案，回过头去评价那个当时还在河边的人。</p>
+<p>“你看，我就说没事吧。”</p>
+</section>
+<section><h3 id="c01s2">二、那就让他每次都跑？</h3>
+<p>过了一段时间，旱季到了。</p>
+<p>附近只剩下这一处水源。河岸两边长满了草，稍微刮一点风，四周就沙沙作响。</p>
+<p>他第一次跑开，等了一会儿，又回来。刚蹲下，草又响了。他只好再跑。折腾了半天，水没喝上几口，倒是比来的时候更渴了。</p>
+<p>现在你发现，自己漏算了一笔账。</p>
+<p>一次虚惊的代价很小。可如果一天要虚惊几十次，连喝水、吃饭、睡觉都得频繁中断，这笔账就相当可观了。</p>
+<p>你决定再给他一点时间，让他先看一看，听一听。</p>
+<p>整片草都朝一个方向倒下去，远处的树梢也在晃，大概是风。四周的树梢纹丝不动，只有身后那一小片草在晃，那就值得警惕了。</p>
+<p>如果他站在开阔的高处，离草丛还有几十米，可以多看一会儿。如果响动就贴着后背传来，最好先拉开距离，回头再看。</p>
+<p>你看，才设计到喝水这件小事，我们已经给他安排了三种本领。</p>
+<p>他得能迅速行动，得能停下来观察，还得知道什么时候值得停下来观察。</p>
+<p>其中最难设计的，恐怕是第三种。</p>
+</section>
+<section><h3 id="c01s3">三、连“要不要想”这件事，也得想吗？</h3>
+<p>假如你手头有台算得足够快的电脑，倒可以把各种可能逐一算一遍。河边这个人可等不起。</p>
+<p>他盯着草丛分辨动静，就顾不上脚下正在松动的泥土。等他蹲下来研究完脚印，同行的人已经走远了。</p>
+<p>即便你愿意免费给他供应一辈子的食物，这两笔开销也省不掉。<strong>他的注意力有别的用处，他的时间也有别的去处。</strong></p>
+<p>更麻烦的是，如果他每次听见响动，都要先认真计算一下“这次值不值得认真计算”，那他又多了一件要做的事。</p>
+<p>我会让他把一些反复遇到的问题，尽量只想一次。</p>
+<p>第一次到河边，让他花点时间观察地形，找一处视野开阔、方便离开的地方。以后再来，只要河道没变，附近也没有新的危险迹象，他就可以直接去那里喝水。</p>
+<p>昨天，他沿着河岸走了半个钟头才拿定主意。今天走到岔路口，他连脚步都不用停。</p>
+<p>过去认真想过一回，今天就能少做一次判断。往后，我们把这类办法统称为“省力”。</p>
+</section>
+<section><h3 id="c01s4">四、他还可以看看别人</h3>
+<p>有一天，他来到一条陌生的河边。</p>
+<p>这次，他没有沿着河岸来回走，也没仔细研究哪些地方适合取水。他看见上游有一群人正在喝水，便径直朝他们走了过去。</p>
+<p>要是那群人在这里住了几年，知道哪里的水浅、哪边容易上岸，跟着他们走，他就省下了探路的工夫。</p>
+<p>你把时间往回拨一拨，才发现今天第一个来的人也是个生客。他随便挑了个地方。第二个人看有人在，就走了过去。后来的人也一样。</p>
+<p>站在河对岸看，两群人一模一样。可这一次，究竟有几个人看过别的地方？</p>
+</section>
+<section><h3 id="c01s5">五、别人也在看你怎么选</h3>
+<p>晚上十一点，工作群里发来一份明天才用得着的文件。你本来想明早再看，眼见底下接连跳出十几条“收到”，也跟着回了一条。</p>
+<p>你在这家公司干了五年，知道公司没这条规定。回两个字，省得明天有人问你昨晚干什么去了。</p>
+<p>刚入职的新人看见你的回复，倒是学会了一条规矩。</p>
+<p>“原来在这儿，夜里十一点也得回消息。”</p>
+<p>你想省去一次解释。新人从你身上学到的，却是以后每晚都得留心手机。</p>
+</section>
+<section><h3 id="c01s6">六、最后一项本领</h3>
+<p>现在回到造物主的位置上。你舍得把这些省力的本领都拿掉吗？</p>
+<p>如果每一条路都得亲自探过才敢走，每一件事都得从头想过才肯做，每一个道理都得拿自己的一生去验证，他这一辈子，大概也做不了多少事情。</p>
+<p>我倒是愿意再给他加一项本领。</p>
+<p>让他偶尔能够停下来，看一看自己那些早已习以为常的选择。</p>
+<p>我每天都来这里喝水。上一次认真看这条河，是什么时候？</p>
+<p>我一直跟着前面的人走。他们对这条路，究竟知道多少？</p>
+<p>还有，昨晚我在群里打下“收到”的时候，我心里明明觉得没有必要。怎么等到今天，轮到我带的新人没有回复，我竟然有点觉得他不懂规矩？</p>
+<p>写到这里，造物主的工作就可以告一段落了。</p>
+<p>现实中的人类没有这样一张事先画好的设计图。我们借用造物主的视角，是为了亲手试一试，在时间有限、信息不全、判断又可能出错的条件下，设计一个人究竟有多难。</p>
+<p>我最想留给你的，还是开头那本记录。</p>
+<p>以后，当你觉得过去的自己很蠢，怎么连那么简单的事情都没想明白时，不妨先把最后一栏遮住。</p>
+<p>回到当时的河边。想一想，那时候的你，掌握了多少信息，有多少时间，有几条路可以走，又承受得起哪一种错误。</p>
+<p>等你想清楚了，再把最后一栏打开。</p>
+<p><strong>遮住它，是为了理解当时的自己。打开它，是为了让下一次的自己，多一种选择。</strong></p>
+</section>
+<details class="notes" id="notes1"><summary>研究注释与出处<span>第一章</span></summary><div class="notebody"><p>河边的故事和工作群里的情节均为虚构。九十九次虚惊是为说明错误代价而设定的数字。现实中的从众、习惯与职场规则各有形成条件。</p><ol>
+      
+      <li><a href="https://pubmed.ncbi.nlm.nih.gov/11411177/" target="_blank" rel="noopener noreferrer">Nesse（2001），烟雾报警器原理</a>。当漏掉威胁的损失远高于启动防御的成本时，误报较多也可能是合理的。要判断具体策略是否合适，还需知道威胁概率与各种代价。</li>
+      <li><a href="https://pubmed.ncbi.nlm.nih.gov/30714890/" target="_blank" rel="noopener noreferrer">Lieder 与 Griffiths，资源理性分析</a>。研究人在认知资源有限时如何选择思考策略。这一视角并不保证每个人的选择都很合理。</li>
+      <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3248730/" target="_blank" rel="noopener noreferrer">Morgan 等（2012），人类社会学习的演化基础</a>。研究独立获取信息的成本、信心、任务难度和他人共识怎样影响社会学习。</li>
+      <li><a href="https://doi.org/10.1086/261849" target="_blank" rel="noopener noreferrer">Bikhchandani、Hirshleifer 与 Welch（1992），信息瀑布</a>。当人们依次观察和跟随前人的行为时，多个相同选择可能只包含很少的独立信息。</li>
+      <li><a href="https://pubmed.ncbi.nlm.nih.gov/8433272/" target="_blank" rel="noopener noreferrer">Prentice 与 Miller（1993），多元无知与群体规范</a>。原研究讨论校园饮酒态度。工作群案例借用“私下的态度与别人眼中的群体态度可能不同”这一思路，未对具体职场作事实判断。</li>
+      </ol><a class="back" href="#c01">回到本章开头 ↑</a></div></details>
+<footer><a href="#toc">↑ 全书目录</a><a href="#c02">人的硬件与软件 →</a></footer>
+</article>
+<article id="c02" class="wrap"><header><a class="eyebrow" href="#p1">第一篇　人的底层构造</a><h2><span>第二章</span>人的硬件与软件</h2></header>
+<section><h3 id="c02s1">一、一台好电脑，一定好用吗？</h3>
+<p>假如你有两台电脑。一台刚买，处理器快，内存大，常用的工作软件还没装。另一台用了五年，配置普通，里面却有你花了几年时间编写的程序，能自动处理许多繁琐的工作。</p>
+<p>现在让你留下一台，你选哪台？</p>
+<p>如果允许你自己动手，我猜你会有第三种选择。</p>
+<p>把第二台电脑里有用的东西，装到第一台上去。</p>
+<p>说到电脑，我们很自然地就把硬件和软件分开了。可一到评价人的时候，我们经常把它们混在一起。</p>
+<p>一个人学得快，一个人记得牢，还有一个人扫一眼账本就知道哪儿有问题。我们都叫他们聪明。三个人的本领，来路却可能很不一样。</p>
+<p>你只看见最后那个人低头看了十秒钟，却不知道过去十年里，他处理过多少次类似的问题。你以为他算得快，也许他一眼就认出了熟悉的模式。</p>
+</section>
+<section><h3 id="c02s2">二、每个人的出厂配置都不一样</h3>
+<p>上一章，我们只请造物主设计了一个人。如果再请他造一万人，你觉得他会给每个人配备一模一样的硬件吗？</p>
+<p>人的身体、大脑和神经系统，构成了我们感知世界、思考问题、采取行动的物质基础。借用电脑的说法，这些属于人的<strong>硬件</strong>。</p>
+<p>人与人之间确实存在先天差异。我们姑且把一个人与生俱来的条件叫作“出厂配置”。</p>
+<p>不过，电脑出厂时附带一张配置单，人没有。</p>
+<p>一个人听一遍就能记住一串数字，另一个人看一眼平面图，就能想象出家具摆进房间以后的样子。我们能观察到他们各自擅长什么，却很难仅凭这一次表现，分清其中有多少来自先天条件，有多少来自后天训练。</p>
+<p>何况，同一个人，今天和昨天也会有差别。</p>
+<p>平时核对一份报表，十几分钟就能找出几处错误。昨晚只睡了三个小时，今天同一行数字看了三遍，还是漏掉了一个零。</p>
+<p>所以，看一个人今天能把事情做到什么地步，得把他的底子、当下的状态和后来学会的办法分开看。</p>
+</section>
+<section><h3 id="c02s3">三、你的表格里，少了哪一列？</h3>
+<p>我们把一个人后天学会的技能、思考问题的方法，以及指导他做决定的规则，统称为<strong>软件</strong>。</p>
+<p>假如你准备买房，把看中的三套房子列进表格，每套占一列。</p>
+<p>房价、面积、首付、贷款利率、家庭收入，这些是你用来做判断的<strong>数据</strong>。</p>
+<p>有人用月收入减去月供，看剩下的钱够不够生活。有人还会再算一遍，假如家里少了一份收入，积蓄能撑多久。</p>
+<p>选哪些信息，按什么步骤比较，这套方法可以比作<strong>算法</strong>。</p>
+<p>你花了半年时间，把三套房子算得很细。哪套离公司近，哪套月供低，哪套方便照顾老人，一目了然。</p>
+<p>这时，一个朋友问，继续租现在这套房子，一年要花多少钱？</p>
+<p>你愣了一下。房租每个月都在交，这笔钱却从来没进过你的表格。</p>
+<p>你从小就听家里人说，有一套自己的房子，才算真正成了家。打开表格时，你要解决的问题早就定了。</p>
+<p>“这三套房子，我该买哪一套？”</p>
+<p>朋友问的却是另一个问题。</p>
+<p>“接下来几年，我住在哪里最合适？”</p>
+<p>只改了一句话，表格里就多了一列。</p>
+<p><strong>有些观念在你动手计算之前，就已经决定了哪些选项有资格进入表格。</strong></p>
+<p>这类底层观念有点像电脑的<strong>操作系统</strong>。这里只借用它的一个特点。你还没打开任何应用，它就已经在运行了。</p>
+<p>把租房算进去以后，你依然可能决定买房。值得分清的是，你认真比较过，决定不选它，还是从来没想过自己有这个选项？</p>
+</section>
+<section><h3 id="c02s4">四、为什么算得快的人，反而晚交卷？</h3>
+<p>假设两个人比赛算术。为了单独看看方法的作用，我们先把两人的计算速度固定下来。甲做加法的速度是乙的五倍，两个人都算得准。</p>
+<p>第一轮，从 1 加到 100，规定只能从头逐个相加。</p>
+<p>两个人都要做 99 次加法。按这个条件，甲用的时间只有乙的五分之一。</p>
+<p>第二轮，题目不变，取消对方法的限制。</p>
+<p>甲还是从头往后加。乙把第一个数和最后一个数配成一对。</p>
+<p>1 加 100 等于 101，2 加 99 也等于 101。这样一共能配成 50 对，答案就是
+101 乘以 50，等于 5050。</p>
+<p>这一次，乙很可能先算完。</p>
+<p>甲做一次加法依旧快，乙却省掉了大半的加法。</p>
+<p><strong>硬件性能影响你每一步能走多快，算法决定你需要走多少步。</strong></p>
+<p>乙把算法写给甲看，甲马上就能照着算。骑车就难办了。哪怕把转弯的要领背得滚瓜烂熟，头一回上车也得有人扶一把。有些本领得靠身体一遍遍地练。练习时，大脑的局部结构也可能随之改变。人的硬件和软件，很难像电脑那样拆开来换。</p></section>
+<section><h3 id="c02s5">五、为什么聪明人也会做蠢事？</h3>
+<p>比算得慢更麻烦的，是一开始就算错了东西。</p>
+<p>一家店卖出一件商品，售价一百元，进货成本七十元。上个月卖出一万件，老板在表格里算出三十万元，把那一栏命名为“净利润”。</p>
+<p>一百减七十，再乘一万。你检查多少遍，都是三十万。</p>
+<p>可运费、平台佣金、推广费和退货损失，一项都没扣。</p>
+<p>给他换一台性能强十倍的电脑，有用吗？</p>
+<p>有用。他可以更快地拿到那张错误的利润表。</p>
+<p>偏偏老板昨天刚拿这张表说服家人，拿出多年积蓄再开三家店，今天上午连定金都交了。</p>
+<p><strong>昨天，改这张表只需要动几下鼠标。今天，改完以后，他还得回家解释那笔定金。</strong></p>
+<p>于是，谈到推广费，他说新店开张总要多花点钱，以后自然会降。谈到退货，他说上个月恰好碰上了一批有问题的货。</p>
+<p>这些解释都可能成立。可下个月能省多少，跟上个月到底花了多少，是两笔账。</p>
+<p>第一次漏算，可能只是疏忽。如今有了定金和面子的牵扯，他很容易给自己换一道题。从“这家店究竟赚了多少钱”，换成“我怎么证明再开三家店是对的”。</p>
+<p><strong>一个人可以用自己的聪明才智发现错误，也可以用同样的聪明才智替错误辩护。</strong></p>
+</section>
+<section><h3 id="c02s6">六、一个人的思想，究竟有多大年纪？</h3>
+<p>有些人生活在现代，思想却还停留在古代，像一台崭新的电脑运行着过时的软件。</p>
+<p>更有意思的是，<strong>同一个人身上，可以同时运行着几个不同时代的程序。</strong></p>
+<p>县城里有位做橱柜的父亲。不管谁出钱买橱柜，他都要问问家里平时谁做饭。台面做多高，东西放在哪儿，他要听听那个天天站在厨房里的人的意见。</p>
+<p>女儿从大城市回老家过年，他想让女儿留下来接店。收入、住房、婚事，他都替她考虑过了。女儿几次想说说自己的打算，都被他一句“我还能害你吗”给挡了回去。</p>
+<p>妻子问他，“你给别人家做厨房，都知道问问以后谁天天在里面干活。咱家这个店，往后天天站在里面的是谁？”</p>
+<p>父亲做了几十年生意，早就明白，出钱的人、做决定的人、最终承担后果的人，可能是三拨人。</p>
+<p>这条经验从厨房走到饭桌，只有几步路，他却走了几十年。</p>
+<p>“孩子的路由父母选好”和“先听听长期承担后果的人怎么说”，都是他信了多年的老规矩。要帮他更新观念，你会建议他留下哪一条？</p>
+<p>它解决了什么问题？当初的条件还在吗？今天照着做，谁承担后果？昨天才学来的新观念，也值得这样问一遍。</p>
+</section>
+<section><h3 id="c02s7">七、同一个人，今天为什么做不好了？</h3>
+<p>一台几千块钱的电脑运行缓慢，我们通常愿意花上半个小时查找原因。</p>
+<p>面对自己，有时几秒钟就够了。</p>
+<p>“我脑子不行。”</p>
+<p>昨晚没睡好，今天核对报表总漏数，你需要休息。每个月都把进销差价当成净利润，那你睡得再好，也得回头改公式。</p>
+<p>还有一种情况。你昨晚睡得好，今天查的也是熟悉的账。关上门，半小时就能核完。</p>
+<p>可刚核到第十七行，电话来了。等你挂了电话，已经想不起来这一行查完了没有。往回看两行，工作群里又有人找你。</p>
+<p>一上午，十几个电话，报表还摊在原处。</p>
+<p>你的硬件没换，软件没动，连面前那张表格都一模一样。</p>
+<p>下回再想说“我脑子不行”，不妨先把三件事分开。昨晚睡得怎么样，查账的办法对不对，今天有没有哪怕半个钟头，能让你安安静静地把账查完。</p></section>
+<details class="notes" id="notes2"><summary>研究注释与出处<span>第二章</span></summary><div class="notebody"><div><p>“出厂配置”指人与人之间先天条件的差异。人的能力会持续发展，不能从一次表现反推出某个人的先天水平。文中算术比赛是思想实验，买房、开店和家庭场景均为举例。</p>
+<div class="tablebox"><table>
+
+<thead>
+<tr>
+<th>正文主张</th>
+<th>出处与证据类型</th>
+<th>证据边界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>人的认知能力存在个体差异，部分差异与遗传因素有关</td>
+<td><a href="https://www.sciencedirect.com/science/article/pii/S0160289622000708" target="_blank" rel="noopener noreferrer">Procopio
+等，2022</a> · 综合 77 篇文献的双生子研究元分析</td>
+<td>群体中的遗传率不能解释为某个人有多少能力在出生时就已确定，也不能据此推断个人的发展上限。</td>
+</tr>
+<tr>
+<td>熟悉的模式能帮助人迅速判断</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/19739881/" target="_blank" rel="noopener noreferrer">Kahneman 与
+Klein，2009</a> · 理论综述</td>
+<td>可靠的专家直觉需要环境有可学的规律，也需要积累有效经验的机会。单凭年资或自信无法判断准确性。</td>
+</tr>
+<tr>
+<td>一晚睡眠受限也可能影响持续注意</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/38759474/" target="_blank" rel="noopener noreferrer">Wüst
+等，2024</a> · 系统综述与元分析，44 项研究</td>
+<td>研究把一晚可睡的时间限制到 2 至 6
+小时。持续注意测试中平均反应变慢、注意中断增多。工作记忆等指标未见显著变化。</td>
+</tr>
+<tr>
+<td>希望得到的结论可能影响推理</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/2270237/" target="_blank" rel="noopener noreferrer">Kunda，1990</a> ·
+研究综述</td>
+<td>说明动机可能影响人如何调用和评估证据。不能仅凭投资行为断定某个经营者在维护面子。</td>
+</tr>
+<tr>
+<td>跨情境借用经验有时需要提示</td>
+<td><a href="https://www.sciencedirect.com/science/article/abs/pii/0010028580900134" target="_blank" rel="noopener noreferrer">Gick
+与 Holyoak，1980</a> · 5 项实验</td>
+<td>提示会影响特定问题间的类比迁移。父女情节是这一思路的生活化演绎。</td>
+</tr>
+<tr>
+<td>记得要领与掌握动作有所区别</td>
+<td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4455839/" target="_blank" rel="noopener noreferrer">Memory
+Dysfunction</a> · 临床综述</td>
+<td>程序性记忆与熟练技能有关，骑车还涉及感知、注意和动作协调。</td>
+</tr>
+<tr>
+<td>练习可能伴随局部脑结构变化</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/18648501/" target="_blank" rel="noopener noreferrer">Driemeyer
+等，2008</a> · 纵向影像研究，20 名成年人</td>
+<td>停止练习后，部分影像变化有所回落。不能由此推断智力提高或变化会永久保持。</td></tr>
+<tr>
+<td>中断后恢复任务也需要时间</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/19102614/" target="_blank" rel="noopener noreferrer">Monk
+等，2008</a> · 3 项实验</td>
+<td>实验中，中断越久、越费心，恢复原任务通常越慢。恢复任务的时间会随具体工作与中断方式而变化。</td>
+</tr>
+</tbody>
+</table></div>
+</div><a class="back" href="#c02">回到本章开头 ↑</a></div></details>
+<footer><a href="#toc">↑ 全书目录</a><a href="#c03">算力、内存与带宽 →</a></footer>
+</article>
+<article id="c03" class="wrap"><header><a class="eyebrow" href="#p1">第一篇　人的底层构造</a><h2><span>第三章</span>算力、内存与带宽</h2></header>
+<section><h3 id="c03s1">一、你的算力都用到哪里去了？</h3>
+<p>假如你打开电脑，准备核对昨天那份报表。点了几下鼠标，电脑半天没反应。</p>
+<p>打开任务管理器一看，处理器占用92%，内存占用87%，连网络带宽都快占满了。</p>
+<p>可你明明只打开了一张表。</p>
+<p>你大概会往下翻一翻，看看后台还运行着哪些程序。</p>
+<p>假如人也有一个任务管理器呢？</p>
+<p>昨天，你核到第十七行，电话就来了。今天上午九点，你跟同事打好招呼，关上办公室的门，把工作群的消息提醒也关了。接下来的两个小时，谁都不会来找你。</p>
+<p>手机刚调成静音，你想起一件事，又把铃声打开了。</p>
+<p>母亲昨天去医院做了一项检查，留的是你的电话号码。医生说，今天上午会打电话告诉你结果。</p>
+<p>到了十点，电话一次也没响。</p>
+<p>那份平时半个小时就能核完的报表，你核完了吗？</p>
+<p>昨天，打扰你的，是十几个打来的电话。</p>
+<p><strong>今天，打扰你的，可能是一个始终没有打来的电话。</strong></p>
+<p>我们常把几种不同的困难都说成“脑子不够用”。细问起来，至少有三种。问题太难，一时想不明白。事情太多，记住了这头，忘了那头。消息来得太快，根本来不及听懂。</p>
+</section>
+<section><h3>二、算力——你能处理多复杂的问题？</h3><p><strong>算力，指的是我们分析信息、比较不同的选择、推理和判断的能力。</strong></p>
+<p>还是拿上一章那家店来说。同样一件商品，换个问法，你要费的脑子就不一样了。</p>
+<div class="tablebox"><table>
+
+<thead>
+<tr>
+<th>要回答的问题</th>
+<th>你得做些什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>卖一件能剩多少钱？</td>
+<td>从售价里减去每件的成本</td>
+</tr>
+<tr>
+<td>降价十元，要多卖多少件才能赚得跟原来一样多？</td>
+<td>比较降价前后，每件剩多少钱、总共卖多少件</td>
+</tr>
+<tr>
+<td>这十元到底该不该降？</td>
+<td>还得判断顾客会多买多少、同行会不会跟着降价、店里能不能接下这些订单</td>
+</tr>
+</tbody>
+</table></div>
+<p>每件成本八十元。每件卖一百元，卖出一百件剩两千元。降到九十元，就得卖两百件才能剩下同样多的钱。这里先假定其他开支不变。</p>
+<p>老板说，“那就降吧。”</p>
+<p>慢着。算清了<strong>得多卖</strong>一百件，还没弄清楚<strong>能不能多卖</strong>一百件。</p>
+<p>到了这一步，你可能得翻一翻以前的销售记录，看看上次降价以后多卖了多少，那几天又恰好赶上了什么活动。</p>
+<p>这也是上一章讲的方法和经验能帮上忙的地方。新手还在算这笔账，老手可能已经知道，接下来该去查哪几笔账了。</p>
+</section>
+<section><h3>三、内存——你能同时记住并使用多少信息？</h3><p><strong>内存，可以理解为你做一件事时，脑子里临时存放和处理信息的空间。</strong>
+心理学里有个相近的概念，叫工作记忆。</p>
+<p>先别拿纸笔，在心里算一算。</p>
+<p><strong>37 × 26</strong></p>
+<p>假如你把26拆成20和6，先算37乘以20，得到740。</p>
+<p>这个740，你得替自己保管一会儿。</p>
+<p>接下来算37乘以6。等你算出222，还得把刚才那个数找回来，两个数加在一起，得到962。</p>
+<p>乘法口诀，你可能几十年没从头背过了，今天照样会用。刚才那个740，才过去几秒钟，稍一走神，你说不定就得重算一遍。</p>
+<div class="tablebox"><table>
+<thead>
+<tr>
+<th>借用电脑的说法</th>
+<th>放到刚才这道题里</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>硬盘，存着长期积累的知识</td>
+<td>你早就学会的乘法口诀</td>
+</tr>
+<tr>
+<td>内存，暂时放着眼下要用的信息</td>
+<td>你算到一半还得记住的740</td>
+</tr>
+<tr>
+<td>算力，用来处理这些信息</td>
+<td>你把26拆开，分别相乘，再把结果相加</td>
+</tr>
+</tbody>
+</table></div>
+<p>现在给你一张纸。算出740，随手写下来，你就可以放心去算后半截了。</p>
+<p>这张纸连一加一等于几都不知道。可有了它，你倒能算更难的题了。</p>
+<p>把一部分记忆工作交给纸笔、手机这些外部工具，叫作<strong>认知卸载</strong>。</p>
+<p>出门买菜，家里人交代你买七八样东西。你听到第三样，可能就会说一句。</p>
+<p>“你还是发我手机上吧。”</p>
+<p>等到了菜市场，掏出手机一看，发现其中六样你都记得。</p>
+<p>清单已经帮了忙。一路上，你不用再把那六样东西翻来覆去念叨。</p>
+</section>
+<section><h3>四、带宽——一定时间内，你能消化多少信息？</h3><p><strong>带宽，指的是在一定时间里，你能有效接收并理解多少信息。</strong></p>
+<p>假如店主把过去一年的经营情况写成一篇三千字的文章，请你帮忙看看。</p>
+<p>给你三十分钟，你可以对照图表，把几笔重要的账重新算一遍。</p>
+<p>给你三分钟，你可能只来得及看看销售额、利润和作者的结论。</p>
+<p>只给你三十秒呢？</p>
+<p>你一眼看见标题上写着“降价后销量翻倍”。至于这家店最后有没有多赚钱，你还没翻到那里，时间就到了。</p>
+<p>文章没变。时间越紧，你越得挑着看。至于哪几句话能被你看到，写标题的人倒有了不小的发言权。</p>
+<p>假如你关注了一百位好作者，每人每天只写一篇值得花十分钟读的文章，光读完就要十六小时四十分钟。</p>
+<p>即使有人替你把每篇压成一句话，读到“这家店靠降价把销量翻了一倍”，你还是得查查，销量增加到底有多少是降价带来的。</p>
+<p>这句话读起来只要几秒钟。弄清楚它有多大把握，可能得把整篇文章找来，还得翻一翻原始数据。</p>
+</section>
+<section><h3 id="c03s5">五、算力、内存与带宽，究竟有什么区别？</h3>
+<p>假如你在听这位店主汇报经营情况。听到一半，你说，“等一下，我没听明白。”</p>
+<p>接下来，你最想说的是哪一句？</p>
+<div class="tablebox"><table>
+
+<thead>
+<tr>
+<th>你想说的话</th>
+<th>可能卡在哪里</th>
+<th>可以先试试</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>“你慢一点，我跟不上。”</td>
+<td>带宽，来不及听懂</td>
+<td>放慢速度，分段讲</td>
+</tr>
+<tr>
+<td>“刚才那几项费用分别是多少来着？”</td>
+<td>内存，一时记不全</td>
+<td>把数字列在纸上</td>
+</tr>
+<tr>
+<td>“销量翻了一倍，怎么一分钱也没多赚？”</td>
+<td>算力，一时没想通其中的关系</td>
+<td>分开算每件剩多少、总共剩多少</td>
+</tr>
+</tbody>
+</table></div>
+<p>你看，同样一句“没听明白”，有时得请对方说慢一点，有时得找张纸，有时得把问题拆开算一算。</p>
+<p>如果你正琢磨销量翻倍为什么没多赚钱，对方却以为你没听清，特意把“翻了一倍”四个字又慢慢念了一遍，你觉得有用吗？</p>
+<p>现实中，三种困难常常挤在一起。对方说得太快，你忙着记数字，就顾不上想这些数字能不能支持他的结论。等他把表格发给你，你一眼就看出了问题。</p>
+<p>现在回到上午十点。报表上的数字都在，没人催你，怎么算你也早就知道了。怎么还是看不进去？</p>
+</section>
+<section><h3 id="c03s6">六、为什么有心事时很难专心？</h3>
+<p>上午十一点，电话终于响了。医生告诉你，母亲的检查结果没什么问题。</p>
+<p>你给母亲回了个电话，聊了几句。回到电脑前，二十来分钟就把剩下的报表核完了。</p>
+<p>奇怪，昨天电话一来，你就干不下去了。今天倒好，这通电话一来，你终于能干活了。</p>
+<p>医生在电话里教了你什么查账的好办法吗？</p>
+<p>我们不妨把时间拨回九点，看看这两个小时你都在忙什么。</p>
+<p>刚坐下，你想起上次陪母亲去医院，医生问过她一句，最近是不是瘦了。你当时没在意，今天越想越觉得该问问母亲，究竟瘦了多少。</p>
+<p>过了一会儿，你拿起手机，看看有没有漏接的电话。</p>
+<p>快十一点了，你开始琢磨，万一下午得陪母亲再去一趟医院，手头哪几件事得先交代给同事。</p>
+<p>其中有些事，提前想一想确实有用。你把下午的工作安排好了，真要出门，拿起包就能走。</p>
+<p>可你已经第三次拿起手机，检查铃声到底开没开了。</p>
+<p>隔着玻璃墙，同事只看见你一上午都坐在报表跟前。你心里忙的那些事，哪一件也没摊在桌上。</p>
+<p>借用电脑的说法，这些事都可以列进后台。至于哪一件占了多少内存，哪一件又用了几成算力，人身上没有这么一张表。</p>
+<p>我们能分清一件事就很有用了。一个人平时有多大本事，和他此刻能把多少本事用在眼前这件事上，是两个问题。</p>
+</section>
+<section><h3 id="c03s7">七、工作被打断，时间花在了哪里？</h3>
+<p>假如下午还有一小时空闲，你愿意把它拿来做什么？</p>
+<p>回十几条消息，核几张发票，或者把那份一直没想好怎么写的方案写出来？</p>
+<p>现在告诉你，这一小时分散在十二场会议之间，每次五分钟。</p>
+<p>你还会选刚才那件事吗？</p>
+<p>拿五分钟回一条消息，回完就可以去开会。写方案就有点麻烦了。你刚把前面几段读完，想起来上午为什么删掉了第二个办法，顺着这个思路，倒是想到了第三个……</p>
+<p>有人叫你开会了。</p>
+<p>等你回来，电脑上的光标还在原地闪。</p>
+<p><strong>光标替你记住了刚才写到哪里，却没能替你记住刚才想到了哪里。</strong></p>
+<p>被打断以后，重新接上思路也要花时间。插进来的事有多费神，你离开了多久，都会影响你回来以后接得有多快。</p>
+<p>下次再有人叫你，不妨试着给回来的自己留句话。</p>
+<p>比如，回到上一章电话响起的那一刻。要是你刚核完第十七行的金额，就可以在旁边写上“金额已核，下一步查有没有重复付款”。</p>
+<p>再回到座位上，你就知道该从哪里接着干了。</p>
+<p>刚才那张买菜清单，替你记住了要买什么。这几个字，替你记住了自己正准备做什么。</p>
+<p>有时把眼前的事拆开算就够了。有时在纸上记两个数，或请对方说慢一点，就跟得上了。同是“脑子不够用”，卡住的地方不同，帮得上忙的办法也不同。</p><p>还有些事，你写在纸上了，心里也放不下。</p>
+<p>手机上来了两条消息。一条是几百字的广告，你扫一眼就删了。</p><p>另一条来自一个你很在意的人，只有四个字。</p>
+<p>“我们谈谈。”</p>
+<p>你把手机扣在桌上。没过多久，又把它翻过来，往上找昨晚那段聊天记录。</p>
+<p>刚才那几百个字，你一个也没打算留。这四个字进来以后，你甚至主动把昨天的几百个字又找了回来。</p>
+<p>读完这四个字，花不了两秒钟。可它能让你放下整张报表。人的心思有限，落在哪件事上，还得看那件事在心里有多重。</p></section>
+<details class="notes" id="notes3"><summary>研究注释与出处<span>第三章</span></summary><div class="notebody"><div><p>电话、店铺和报表都是说明问题的假设情境。店铺算例只比较所列收支，假定其他开支不变。</p>
+<p>本章借用计算机的说法区分三种困难。“带宽”在这里是本书为方便讨论所作的约定，并非心理学中有统一定义的测量指标。“内存”与工作记忆相近，两者不能完全等同。三个比喻也不对应大脑中三个独立的部件。</p>
+<p>第六节把牵挂比作“后台任务”，是对分心的一种可能解释。情绪变化、做事的意愿、对困难任务的回避等也可能影响表现。仅凭一上午的经历，无法判断具体原因，更无法给每件心事算出一个资源占比。</p>
+<div class="tablebox"><table>
+
+<thead>
+<tr>
+<th>正文主张</th>
+<th>出处与证据类型</th>
+<th>证据边界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>临时记住并使用信息，与工作记忆有关</td>
+<td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6105130/" target="_blank" rel="noopener noreferrer">Adams、Nguyen
+与 Cowan（2018）</a>，理论综述</td>
+<td>不同理论对注意、记忆和信息加工的关系有不同解释。心算只供体验，不能据此判断个人的记忆容量。</td>
+</tr>
+<tr>
+<td>借助外部工具可以分担一部分认知任务</td>
+<td><a href="https://discovery.ucl.ac.uk/id/eprint/1508770/" target="_blank" rel="noopener noreferrer">Risko 与
+Gilbert（2016）</a>，研究综述</td>
+<td>认知卸载改变了任务对人的要求。清单能替人保存信息，使用者仍需决定何时查看和如何使用。</td>
+</tr>
+
+
+<tr>
+<td>中断后重新接上原任务需要时间</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/19102614/" target="_blank" rel="noopener noreferrer">Monk、Trafton 与
+Boehm-Davis（2008）</a>，三项实验</td>
+<td>在研究所用的任务里，中断更久或更费神，恢复原任务通常也更慢。无法据此推算一次电话必然损失多少分钟。</td>
+</tr>
+<tr>
+<td>中断前做些准备可能有助于接续任务</td>
+<td><a href="https://www.sciencedirect.com/science/article/abs/pii/S1071581903000235" target="_blank" rel="noopener noreferrer">Trafton
+等（2003）</a>，实验研究</td>
+<td>研究比较了有无提前准备时间的情况。给自己留一句话是据此提出的日常用法，研究没有直接检验文中的报表批注。</td>
+</tr>
+</tbody>
+</table></div>
+</div><a class="back" href="#c03">回到本章开头 ↑</a></div></details>
+<footer><a href="#toc">↑ 全书目录</a><a href="#c04">情绪与身体的作用 →</a></footer>
+</article>
+<article id="c04" class="wrap"><header><a class="eyebrow" href="#p1">第一篇　人的底层构造</a><h2><span>第四章</span>情绪与身体的作用</h2></header>
+<section><h3 id="c04s1">一、假如人没有情绪，会更理性吗？</h3>
+<p>“我们谈谈。”</p>
+<p>上一章结束的时候，你收到这样一条消息。现在，我们把这四个字留在原地，只换一下发消息的人。</p>
+<p>一个陌生人。你看了一眼他的头像，想不起在哪里见过。</p>
+<p>你的老板。你开始回想，上午交上去的那份报表，最后到底改了没有。</p>
+<p>昨晚刚跟你吵过架的爱人。你把昨晚的聊天记录又翻了一遍。</p>
+<p>一个欠了你三年钱、一直联系不上的人。</p>
+<p>你心里一喜。三年了，他总算肯露面了。这回，你可能连个“好”字都来不及打，直接把电话拨了过去。</p>
+<p>四个字，一个标点都没动。换了个名字，你连下一步准备做什么都变了。</p>
+<p>我们常劝人遇事要冷静。假如你还是那位造物主，有机会干脆拿掉人的情绪，让他一切都照道理办，你愿意吗？</p>
+</section>
+<section><h3 id="c04s2">二、为什么还没想明白，人就已经动了？</h3>
+<p>你开车经过一排停在路边的汽车，两辆车之间突然滚出来一个皮球。</p>
+<p>你的脚已经踩上了刹车。</p>
+<p>车停下来，等了几秒钟，一个孩子从两辆车之间探出头来。</p>
+<p>事后你说得出理由。孩子喜欢追着球跑，停一停只耽误几秒钟。可脚踩下去的那一刻，你连孩子会不会出现都还不知道。</p>
+<p>有些时候，事情刚露出一点苗头，人心里一紧，已经准备采取行动了。开车的经验、平时练熟了的动作，也都帮得上忙。你甚至可能等车停稳以后，才觉得后怕。</p>
+<p>从省力的角度看，这一下紧张把最要紧的事推到了前面。先把车速降下来，剩下的可以慢慢看。</p>
+<p>再换个结果。等了半天，孩子没出现，倒有一只小狗跑过来把球叼走了。你会后悔刚才那一脚刹车吗？</p>
+</section>
+<section><h3 id="c04s3">三、牵挂会把注意力引到哪里</h3>
+<p>铃声能把你的注意力从报表上引开。对母亲的牵挂，能让你在没有任何铃声的时候，自己去找那部手机。</p>
+<p>这就是情绪影响算力分配的一种方式。你在意一件事，就容易留心跟它有关的消息。消息迟迟不来，你还可能调出过去的记忆，设想接下来会发生什么，提前做些准备。</p>
+<p>“我们谈谈”这四个字，手机一亮就送到了。昨晚自己说过什么，待会儿该怎么回，还得你自己想。</p><p><strong>有些消息只用了几秒钟就读完了，接下来几个小时，你都在读里面没写出来的东西。</strong></p>
+<p>谁先得到你的注意，还要看你正忙什么、周围出了什么动静，以及平时做惯了什么。赶火车时你会主动找检票口。身后突然一声巨响，你会回头。排队等检票的空当，你也许又顺手掏出了手机。</p></section>
+<section><h3 id="c04s4">四、身体怎样改变你的选择？</h3>
+<p>假如你要教一台电脑替你买火车票，你可以告诉它，先挑最便宜的。</p>
+<p>有两趟车。一趟晚上十一点出发，第二天早上六点到，便宜两百元。另一趟下午出发，晚上九点就能到家。</p>
+<p>照你定的规矩，电脑每次都会替你买夜车票。</p>
+<p>你自己呢？</p>
+<p>上个月买票时，你觉得在车上凑合一宿，省两百元，挺划算。</p>
+<p>这个月，你已经连续几天没睡好。看到同样的两张票，你想都没想就多花了两百元。</p>
+<p>假如电脑会说话，它可能要问你，“上个月你教我的那条规矩，还算数吗？”</p>
+<p>你倒可以反问它，“我这几天睡了几个钟头，你算进去了吗？”</p>
+<p>第二章讲过，少睡一晚，第二天要持续集中注意力，往往会更吃力。这里还有另一笔账。连着几天没睡好，能回家舒舒服服睡上一觉，对你来说也许就更值钱了。</p>
+<p>口渴时，身体改起主意来更快。有个实验请大家运动后尝一小口水，给喝水时的感受打个分。口渴时，大家普遍觉得这一口喝得很舒服。喝足以后又额外喝了些水，再尝同样一小口，平均说来，反倒有些难受了。</p><p>水没换，喝水的人也没换。两次喝水时，身体对水的需要已经大不一样了。</p>
+<p><strong>我们常说，身体好，才有精力去想事情。其实，有些事情之所以会进入你的脑子，恰恰是身体先提了要求。</strong></p>
+</section>
+<section><h3 id="c04s5">五、为什么同一件东西，对不同的人价值不同？</h3>
+<p>假如你的手机存储空间快满了，要清理一批旧文件。</p>
+<p>其中有一条母亲几年前发来的语音，只有几秒钟。</p>
+<p>“到哪儿了？饭快好了。”</p>
+<p>要是请我帮你清理，我大概会建议删掉。那顿饭早就吃完了，这条消息留着还有什么用？</p>
+<p>你却说，“这条给我留着。”</p>
+<p>你已经很久没有听过母亲的声音了。</p>
+<p>我听完，倒是想出了一个节省空间的好办法。把这句话转成文字，内容一个字都不少，再把语音删掉。</p>
+<p>你同意吗？</p>
+<p>这时候我才发现，我一直在替你保留那顿饭的消息。</p>
+<p><strong>你想留下的，是母亲喊你回家吃饭的声音。</strong></p>
+<p>有时候，连你自己也要等到手指停在“确认删除”那几个字上，才忽然有点舍不得。</p>
+<p>情绪就是这样参与价值判断的。你本来只想知道，删掉它能腾出多少地方。那一瞬间的舍不得，让你又想起另一个问题。</p>
+<p>删掉它，我会失去什么？</p>
+</section>
+<section><h3 id="c04s6">六、感到被轻视，就一定是对方看不起你吗？</h3>
+<p>开会时，你刚说到一半，同事打断了你。</p>
+<p>你有些生气。</p>
+<p>散会以后，朋友问你怎么了。你说，“他就是看不起我，专挑我说话的时候打岔。”</p>
+<p>这句话，我们可以拆开看看。</p>
+<div class="tablebox"><table>
+<thead>
+<tr>
+<th>你说的是什么</th>
+<th>这次会议上发生的事</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>能够核对的事实</td>
+<td>我的话还没说完，他就开口了</td>
+</tr>
+<tr>
+<td>你自己的感受</td>
+<td>我很生气，觉得受到了轻视</td>
+</tr>
+<tr>
+<td>你对他人的判断</td>
+<td>他看不起我，故意针对我</td>
+</tr>
+</tbody>
+</table></div>
+<p>现在，把会议录像往前倒十分钟。你发现，另外五个发言的人，他挨个儿打断了一遍，连自己的老板都没放过。</p>
+<p>你可能依然觉得这个人很没礼貌。不过，“他专门针对我”这个判断，就值得再想一想了。</p>
+<p>再换一种情况。你翻了过去几次的会议记录，发现每次别人发言，他都耐心听完。轮到你，他几乎次次打断。有两次，你没说完的建议，换了个人提出来，他当场就同意了。</p>
+<p>你还不能断定他心里怎么想。可要是当初只顾着劝自己“别太敏感”，也许就不会发现，他对你和别人，确实有两种做法。</p>
+<p><strong>你的感受可以很真实，你对这份感受的解释却可能有错。</strong></p>
+<p>第一章里，那个人听见草丛响了，先跑到安全的地方，再回头看。假如这时草丛已经不动了，他什么也没看见，记录本的最后一栏该填什么？</p>
+<p>写上“不知道”，就很好。</p>
+<p><strong>“可能有狮子”，足够让他先跑开。要写下“今天看见了一头狮子”，他还缺点证据。</strong></p>
+</section>
+<section><h3 id="c04s7">七、你还愿意拿掉人的情绪吗？</h3>
+<p>回到造物主的位置上，我会把情绪留下来。</p>
+<p><strong>拿掉情绪，人未必会更理性。</strong></p>
+<p>母亲那条语音，文件大小算得很准，你却得靠那点舍不得，才知道删掉它会失去什么。开会时那股火，提醒你留意一下，自己是不是受了轻慢。翻翻前几回的会议记录，你才知道，那位同事究竟常打断谁。</p>
+<p>感受能告诉你哪件事值得多看一眼。那件事究竟怎么回事，还得接着看。</p><p>河边那个人也是一样。恐惧催他离开河边，口渴又催他回去。</p>
+<p>你可以替他估计草丛里有狮子的可能，也可以算出绕路要走多久。最后，还得替他拿个主意。</p>
+<p><strong>为了早一点喝到水，值得多冒多大的险？</strong></p>
+</section>
+<details class="notes" id="notes4"><summary>研究注释与出处<span>第四章</span></summary><div class="notebody"><div><p>造物主是延续第一章的思想实验。把情绪单独拿掉，同时保留其余能力，是为了讨论情绪的作用。现实中无法这样拆装人的心理活动。“节省算力”和“算力分配”是本书的解释角度，研究没有给每种情绪测出一笔算力账。除明确介绍的饮水实验外，正文场景均为举例。</p>
+<div class="tablebox"><table>
+
+<thead>
+<tr>
+<th>正文主张</th>
+<th>出处与证据类型</th>
+<th>证据边界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>情绪会影响判断和选择，有时有益，有时也会带来偏差</td>
+<td><a href="https://www.annualreviews.org/content/journals/10.1146/annurev-psych-010213-115043" target="_blank" rel="noopener noreferrer">Lerner
+等（2015）</a>，研究综述</td>
+<td>情绪的影响随情境而变。语音的例子用来说明个人意义，不能据此断言没有情绪就无法选择。</td>
+</tr>
+
+<tr>
+<td>人可能很快就产生行动的倾向</td>
+<td><a href="https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2014.00518/full" target="_blank" rel="noopener noreferrer">Frijda、Ridderinkhof
+与 Rietveld（2014）</a>，<em>Frontiers in
+Psychology</em>，第5卷，文章518，理论论文</td>
+<td>准备行动、实际行动和意识到自己害怕是可以区分的。刹车还涉及经验与练习，无法单凭动作判断司机当时的感受。</td>
+</tr>
+<tr>
+<td>情绪唤起可能使原本受重视的信息更占优势</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/21660127/" target="_blank" rel="noopener noreferrer">Mather 与
+Sutherland（2011）</a>，理论综述</td>
+<td>该模型主要讨论感知和记忆，不能据此推算某条消息会让人惦记多久。</td>
+</tr>
+<tr>
+<td>当前目标、刺激的醒目程度和过去的选择经验都可能影响注意</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/22795563/" target="_blank" rel="noopener noreferrer">Awh、Belopolsky
+与 Theeuwes（2012）</a>，理论综述</td>
+<td>研究主要讨论注意选择。先注意到什么、决定先做什么、认为何事最重要，是可以分开的。</td>
+</tr>
+<tr>
+<td>限制一晚睡眠可能影响持续注意</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/38759474/" target="_blank" rel="noopener noreferrer">Wüst
+等（2024）</a>，44项研究的系统综述与元分析</td>
+<td>沿用第二章的依据。研究未考察购票偏好，车票价格是举例设定的。</td>
+</tr>
+<tr>
+<td>从口渴到喝足后继续饮水，喝水的愉快程度会发生变化</td>
+<td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3986125/" target="_blank" rel="noopener noreferrer">Saker
+等（2014）</a>，20人参加的行为与脑成像实验</td>
+<td>口渴和额外饮水后两个阶段各评价20次，每次5毫升。前期平均评分为正，后期为负。不能推断每个人一解渴，下一口水就一定难喝。</td>
+</tr>
+</tbody>
+</table></div>
+</div><a class="back" href="#c04">回到本章开头 ↑</a></div></details>
+<footer><a href="#toc">↑ 全书目录</a><a href="#c05">人的目标函数 →</a></footer>
+</article>
+<article id="c05" class="wrap"><header><a class="eyebrow" href="#p1">第一篇　人的底层构造</a><h2><span>第五章</span>人的目标函数</h2></header>
+<section><h3 id="c05s1">一、计算机怎么知道什么是最好？</h3>
+<p>河边那个人渴了。你请一台算力无限的电脑，替他找一条最好的路去喝水。</p>
+<p>它问你，“你说的最好，是什么意思？”</p>
+<p>你说，当然是越安全越好。</p>
+<p>假如他脚下这块地方最安全，计算机很快就能给出答案。</p>
+<p>“留在原地。”</p>
+<p>你只好补上一句，“他还得喝上水。”</p>
+<p>这次，它给他挑了一条沿途视野开阔的路，走到河边要两个小时。</p>
+<p>“太远了，他已经渴得快走不动了。”</p>
+<p>“那你最迟要他什么时候喝到水？”</p>
+<p>电脑算得再快，也得先知道你拿什么衡量好坏。</p>
+<p><strong>几条路都能走，你凭什么说这一条更值得？</strong>这就是本章借用“目标函数”要问的事。</p>
+<p>导航里选“用时最短”，多绕五公里却能早到二十分钟的路，就有机会排到前面。选“距离最短”，它又排到后头去了。</p>
+<p>人心里很少有一道现成的公式。有时候，得等两条路真的摆在面前，你才知道自己更在乎什么。</p>
+</section>
+<section><h3 id="c05s2">二、同一笔账，为什么两个人会选得不一样？</h3>
+<p>假如有两份工作，工作内容、上班地点、发展机会都差不多，只有两处区别。</p>
+<div class="tablebox"><table>
+<thead>
+<tr>
+<th>工作</th>
+<th>每月到手收入</th>
+<th>休息时间</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>甲</td>
+<td>两万元</td>
+<td>每周日休息</td>
+</tr>
+<tr>
+<td>乙</td>
+<td>一万五千元</td>
+<td>每周六、周日休息</td>
+</tr>
+</tbody>
+</table></div>
+<p>一位朋友替你算了算。一年多上五十来天班，能多拿六万元。上一天班能多拿一千多元，这样的好事去哪里找？</p>
+<p>另一位朋友看了一眼，说，“你干了这么多年，好不容易才有个机会，每年花六万元就能给自己买回五十多个星期六。你还犹豫什么？”</p>
+<p>同一张表，正着读，五十多个星期六能换来六万元。倒过来读，六万元能买回五十多个星期六。</p>
+<p>钱和时间怎么换，账已经算清了。剩下的那一笔，两位朋友替你算不了。</p>
+<p>你的一个星期六，值多少钱？</p>
+<p>要是哪份工作钱多，休息还多，你两个愿望都能满足。难就难在眼前这两份工作，各占一样。</p>
+<p>你想多挣六万元，是因为准备换套大一点的房子。孩子慢慢长大了，至今还趴在饭桌上写作业。你想给他一间自己的屋子。</p>
+<p>你想休息两个整天，也是因为孩子。他每周六上午去踢球，你答应过要去看。上个星期，他进了第一个球。晚上回家，他拿两只拖鞋摆了个球门，给你重新踢了一遍。</p>
+<p>朋友劝你“多为孩子想一想”。你恰恰是替孩子想得越仔细，才越清楚，无论选哪一份，自己都要放弃点什么。</p>
+<p>当然，假如每个月少了那五千元，家里连眼下的房租都交不上，这道题恐怕早就做完了。单凭一个人星期六还在上班，我们看不出他有多在乎钱，更看不出他有多在乎孩子。</p>
+</section>
+<section><h3 id="c05s3">三、为什么今天的你总爱改昨天的计划？</h3>
+<p>星期天晚上，你给下个星期做了个安排。从明天开始，每天晚上十一点睡觉，早上六点半起床。</p>
+<p>星期一晚上十点五十分，电视剧正好演到最要紧的地方。</p>
+<p>你按了“下一集”。</p>
+<p>昨天做安排，追剧的快活和早起的困倦，都隔着一段时间。到了今天晚上，点一下就能知道接下来发生了什么。至于起床有多难受，明天早上才知道。</p>
+<p>等到闹钟响了，你又愿意拿今晚少看一集，换眼下多睡半个小时。</p>
+<p>提前做安排时，两样好处都还远。临到选择，眼前那一样突然有了分量。</p>
+<p>当然，也有些人白天上班，回家照顾老人孩子，等一家人都睡下了，才有半个小时能由自己支配。</p>
+<p>如果只看他几点关灯，你很难知道，他舍不得的究竟是那集电视剧，还是这一天里终于轮到自己的半个小时。</p>
+</section>
+<section><h3 id="c05s4">四、为什么越努力，反而离最初的目的越远？</h3>
+<p>钱能帮我们过上想过的日子。可每天盯着钱数看，渐渐地，我们可能连自己想过什么日子都顾不上看了。</p>
+<p>假如你有位开店的朋友，刚开业时全年无休。他给自己定了个目标，等生意稳定下来，手里攒够一笔钱，星期天就关门休息。</p>
+<p>几年以后，钱攒够了。第一个星期天，他带着家人出去玩了一天。</p>
+<p>星期一到店里，他打开上个月的账本。过去四个星期天，平均每天能赚两千元。</p>
+<p>“昨天这一趟玩得可真贵。”他说。</p>
+<p>下个星期天，他又把门打开了。</p>
+<p><strong>他原想等生意好了，就能给自己买回一个星期天。没想到，生意越好，他的星期天也越贵。</strong></p>
+<p>每个星期一，他都能查到昨天赚了多少钱。至于一家人有多久没一起出去玩了，上一次玩得怎么样，往后还有多少个星期天，孩子一听说要跟他出门就高兴得不得了，账本上没写。</p>
+<p>钱好算。跟上个月一比，几秒钟就知道多挣了多少。自己离想过的日子还有多远，每个月都坐下来想一遍，可费事多了。</p>
+<p>一项问卷研究里，一组学生在长短不同的两项任务里挑一项，做完能得到对应口味的冰淇淋。另一组先挣积分，再拿积分换冰淇淋。积分只在这回兑换时有用，剩下的分留着也换不到别的东西。两项任务各能换到的东西没变，第二组里愿意选耗时更长、积分更多那一项的人却多了。多出来的积分，一眼就看得见。</p>
+<p>再看那位店主。他也许一直记得自己当初为什么要挣钱。只是每到星期六晚上，真正拿出来做决定的，始终只有那一本账。</p>
+</section>
+<section><h3 id="c05s5">五、你想要的东西，究竟是谁让你想要的？</h3>
+<p>假如你准备买一辆车，已经看好了两款。</p>
+<p>试驾以后，你觉得便宜的那辆开着更顺手。贵的那辆，牌子倒是响亮得多。</p>
+<p>现在，造物主愿意替你做个小小的改动。</p>
+<p>车子开起来怎么样，坐着舒不舒服，安不安全，全都照旧。连将来卖二手车能收回的钱也算进去，选贵的那辆，你前后还是得多花十万元。</p>
+<p>只有一件事变了。平时你把车开出去，旁人认不出它的牌子，也看不出它的价钱。</p>
+<p>你还愿意多花那十万元吗？</p>
+<p>假如你改了主意，先别忙着批评自己爱慕虚荣。我们请造物主再试三次，每次只让一拨人认得出车的牌子。</p>
+<p>先让生意上的客户认得出来。你做的是大宗买卖，有些新客户头一次见面，会从你开的车猜测你有没有实力接下订单。</p>
+<p>第二次，换成老同学。过几天正好有个聚会，当年有位同学说过一句话，你到今天还记得。</p>
+<p>最后，只让父亲认得出来。他年轻的时候，每次在街上看到这个牌子的车，都会多看两眼。</p>
+<p>同样是希望别人看见，你可能想让客户放心，想给自己争口气，也可能只想听父亲坐进车里的时候说一句，“没想到咱家也能买得起这个了。”</p>
+<p>人的许多愿望，都能找到别人的影子。别人教你读书，后来你自己喜欢上了读书。父母盼着你有份安稳的工作，你也许干了几年才发现，自己确实喜欢这样过日子。</p>
+<p>一个愿望最早是谁给你的，和你今天还愿不愿意为它付出代价，是两件值得分开想的事。</p>
+</section>
+<section><h3 id="c05s6">六、每件事都值得找出最好的答案吗？</h3>
+<p>写到这里，你这位造物主差不多可以放手了。</p>
+<p>他有一副身体，学会了不少本领。一天的时间、精力都有限，眼前的事情又多得顾不过来。好在他知道饿，知道怕，知道有些事情得先办。碰上两难的选择，他也能想一想，眼下什么对他更要紧。</p>
+<p>临走前，你把本章开头那台算力无限的计算机收了回来。</p>
+<p>第二天早上，他遇到了独立生活的第一个问题。</p>
+<p>早餐吃什么？</p>
+<p>昨天吃的那家面馆就在楼下。味道不错，价钱合适，十分钟就能吃完。</p>
+<p>可街对面新开了一家，万一更好吃呢？</p>
+<p>既然要比，不妨把附近几条街的早餐店都找出来。比比价格、分量、营养、排队时间。网上的评价也得看看，最好再分清哪些是老顾客写的，哪些是店家花钱请人写的。</p>
+<p>等他终于选出一家，赶过去一看，老板正在换门口的牌子。</p>
+<p>“早餐卖完了。要不，您看看午饭吃点什么？”</p>
+<p>你翻了翻他做的那张表。几十家店，每一家的等餐时间都记得清清楚楚。</p>
+<p><strong>他把排队买一碗面的时间算进去了，却漏掉了挑选这碗面的整个上午。</strong></p>
+</section>
+<details class="notes" id="notes5"><summary>研究注释与出处<span>第五章</span></summary><div class="notebody"><div><p>本章借用数学优化里的“目标函数”，讨论人怎样比较不同的选择。人可能同时追求几个目标，标准也会随处境变化。文中的收入、车价与店铺账目均为举例设定。除冰淇淋研究外，正文场景都是为了说明问题而设计的。</p>
+<div class="tablebox"><table>
+
+<thead>
+<tr>
+<th>正文主张</th>
+<th>出处与证据类型</th>
+<th>证据边界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>多个目标可能因争用有限的时间、金钱等资源而发生冲突</td>
+<td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5696770/" target="_blank" rel="noopener noreferrer">Gorges
+与 Grund（2017）</a>，理论与方法综述</td>
+<td>目标多不等于冲突多。两个目标也可能互相促进。工作例子特意设定了固定的交换条件。</td>
+</tr>
+<tr>
+<td>同一个人，提前安排和当下选择时可能作出不同决定</td>
+<td><a href="https://www.nber.org/system/files/working_papers/w25358/w25358.pdf" target="_blank" rel="noopener noreferrer">Ericson
+与 Laibson（2018）</a>，NBER 第25358号工作论文，跨期选择研究综述</td>
+<td>偏向眼前的回报有多种可能解释。仅凭熬夜这一行为，无法判断当事人的动机或自控能力。</td>
+</tr>
+<tr>
+<td>加入积分可能改变人们对最终回报的选择</td>
+<td><a href="https://doi.org/10.1086/374702" target="_blank" rel="noopener noreferrer">Hsee、Yu、Zhang 与
+Zhang（2003）</a>，《消费者研究杂志》实验研究，正文采用研究一</td>
+<td>96名学生在问卷中选择拟参加的任务，比较的是两组人的选择比例。原研究按积分区间兑换两种口味的冰淇淋。“数字好算”是本书对店主行为的一种解释，实验没有直接检验这个原因。</td>
+</tr>
+<tr>
+<td>人可以逐渐认同来自外界的要求和价值观</td>
+<td><a href="https://selfdeterminationtheory.org/SDT/documents/2000_RyanDeci_SDT.pdf" target="_blank" rel="noopener noreferrer">Ryan
+与 Deci（2000）</a>，自我决定理论综述</td>
+<td>外在要求被个人接受的程度不同。汽车情境是思想实验，无法据此测量一个人有多少愿望来自他人。</td>
+</tr>
+<tr>
+<td>条件有限时，找到达到要求的选项就可以停止寻找</td>
+<td><a href="https://web.stanford.edu/~knutson/jdm/simon56.pdf" target="_blank" rel="noopener noreferrer">Simon（1956）</a>，有限理性理论模型</td>
+<td>“满意即可”描述一种选择策略。何时值得继续寻找，还要看选错的代价、搜索成本以及有没有更好的机会。</td>
+</tr>
+</tbody>
+</table></div>
+</div><a class="back" href="#c05">回到本章开头 ↑</a></div></details>
+<footer><a href="#toc">↑ 全书目录</a><a href="#p2">为什么人类天生喜欢省力 →</a></footer>
+</article>
+<section id="p2" class="wrap part"><p class="eyebrow">第二篇</p><h2>人的计算经济性</h2><h3>哪些事，想过一回就够了？</h3><p>昨天挑了一个上午，今天进门，只说了一句话。省下这一个上午，你可以去做许多别的事。麻烦也许要过好一阵子才显出来。菜单已经换了，你连头都没抬。</p><div class="steps"><a href="#c06"><small>06</small>什么时候该省力，什么时候得费心思</a><a href="#c07"><small>07</small>一句“不靠谱”省掉了哪些事实</a><a href="#c08"><small>08</small>从一次经历里能带走什么</a><a href="#c09"><small>09</small>哪些动作连提醒自己都省了</a><a href="#c10"><small>10</small>想清楚、说出口和照着做各有代价</a></div></section>
+<article id="c06" class="wrap"><header><a class="eyebrow" href="#p2">第二篇　人的计算经济性</a><h2><span>第六章</span>为什么人类天生喜欢省力</h2></header>
+<section><h3 id="c06s1">一、思考也有成本，想多久才算够？</h3>
+<p>“老板，跟昨天一样。”</p>
+<p>昨天，你造的那个人挑早餐，一直挑到了中午。后来，他就在那家店吃了碗牛肉面。</p>
+<p>今天早上，从进门到点完，他只用了一句话。</p>
+<p>你问他，“街对面那家新开的，你不去看看了？万一比这家好吃呢？”</p>
+<p>“有可能。”</p>
+<p>“那你怎么还吃这家？”</p>
+<p>“我九点有事。”</p>
+<p>你看，他也知道街对面那碗面可能更好吃。他只是觉得，为了弄清楚这件事，今天早上不值得再花那么多时间。</p>
+<p>我们平时算一碗面贵不贵，很容易想起两笔账。面多少钱，来回要多久。上一章结束的时候，我们又发现了第三笔账。挑这碗面也要花时间。</p>
+<p>可就算今天不用上班，两家店的菜单都摆在眼前，你请他把每一种面的分量、配料、价钱挨个儿比一遍，他大概也要把菜单往旁边一推。</p>
+<p>“吃碗面，至于吗？”</p>
+<p>有时间想，也有能力想，人有时还是舍不得费这个脑子。</p>
+</section>
+<section><h3 id="c06s2">二、连换个规矩也嫌麻烦</h3>
+<p>有个实验请来四十三个人，每次从两堆牌里挑一堆，翻出一个数字。看见蓝色，就判断它是不是小于五。看见紫色，就判断它是不是偶数。</p>
+<p>两道题都会做。区别在于，一堆牌经常要你换规矩，另一堆大多能沿用刚才的办法。研究人员事先告诉大家，时间是固定的。挑省事的那堆，也不能让自己早点回家。</p>
+<p>四十三个人里，三十六个人更常选那堆少换规矩的牌。</p>
+<p><strong>两种办法都能办成一件事，回报也差不多，费多少心思本身就可能影响选择。</strong></p>
+<p>这个实验能让我们看到成年人有这样的偏好。它从哪一天开始，跟先天条件有多大关系，还得另找证据。</p>
+<p>沿用电脑的比喻，本书把与生俱来的倾向叫作<strong>预装程序</strong>。把偏爱省力看成其中一种，是我们在这里提出的猜想。</p>
+<p>至于具体怎么省力，许多办法都是后来学的。比如，家里人从小就教你，出门吃饭要找老字号。你自己吃过几回，觉得这家的牛肉面好，久而久之，进门就点它。</p>
+<p>先天带来的倾向，别人教你的规矩，自己养成的习惯，来路不同。只要碰上某种情形，你不假思索就照着做了，我们就把这套做法叫作<strong>默认程序</strong>。</p>
+</section>
+<section><h3 id="c06s3">三、同样是点一碗面，大脑能省掉哪几步？</h3>
+<p>你在面馆里多坐五分钟，就能看到三种办法。</p>
+<p>熟客进门说“跟昨天一样”。这家店他吃过，哪种面合口味，心里有数。<strong>上次想出来的答案，这次可以接着用。</strong></p>
+<p>一个生客走到门口，抬头看见“三十年老店”，觉得能开这么久，味道应该差不了，就进来了。<strong>一家店究竟怎么样，他先挑了一个容易认的标志来看。</strong></p>
+<p>还有个人站在街对面，两家店的招牌都没细看。他看哪家门口排的队长，就往哪家走。<strong>自己拿不准，先看看别人怎么选。</strong></p>
+<p>他也许从没尝过这家的面。前面那条队伍，已经替他挑过一回了。</p>
+</section>
+<section><h3 id="c06s4">四、为什么有人能下三小时棋，却不愿看五分钟说明书？</h3>
+<p>家里换了台洗衣机。你想把洗好的衣服单独甩一遍，按了半天，机器又开始进水了。</p>
+<p>你翻开说明书。我凑过来看了两眼，伸手替你按了两个键。机器转起来了。</p>
+<p>你说，“谢谢啊，省得我找了。”</p>
+<p>晚上你跟朋友下棋。轮到你走了，你盯着棋盘，想了快五分钟。我又凑过来看了两眼，伸手替你走了一步。</p>
+<p>这次你一把抓住了我的手。</p>
+<p>“谁让你动的？”</p>
+<p>要是我替你走的偏偏是一步好棋，你可能更生气了。</p>
+<p>洗衣服，你想要的是把水甩干。谁找到那个按键，都一样。</p>
+<p>下棋，你当然想赢。可你还想亲自看出对方那一步棋埋了什么圈套，想出一个他没想到的走法，再看看他愣在那里半天不落子的样子。</p>
+<p><strong>有时候，动脑子是为了得到你想要的东西。有时候，那几分钟的琢磨，本身就是你想要的东西。</strong></p>
+<p>要是对方一坐下就认输，你倒是赢了。连赢三盘，你大概就不想跟他下了。</p>
+</section>
+<section><h3 id="c06s5">五、你嫌麻烦，谁能从中得到好处？</h3>
+<p>假如你为了看一部电影，开了一个月的会员。</p>
+<p>电影看完了，你打算把自动续费关掉。</p>
+<p>开通的时候，按钮就在电影下面。现在你回到原来的地方，那里写着“立即播放”。</p>
+<p>你点进个人主页，找到了“我的会员”。里面有到期时间、会员权益、续费优惠。翻到底下，有一行小字叫“管理订阅”。</p>
+<p>点进去，总算找到了“关闭自动续费”。</p>
+<p>“确定放弃以下权益吗？”</p>
+<p>你往下翻了两页，正好有人给你打电话。你想，算了，回头再弄。</p>
+<p>一个月以后，手机收到一条扣款通知。</p>
+<p>现在把这件事倒过来试试。</p>
+<p>会员到期就停，想接着看，得翻过刚才那几层菜单，再亲手续上。</p>
+<p>两种情况下，电影一样，价钱一样，下个月有没有想看的片子，你也一样没把握。连你说的那句话都可以一字不变。</p>
+<p>“算了，回头再弄。”</p>
+<p><strong>头一种安排，回头再弄，钱就扣了。后一种安排，回头再弄，钱还在。</strong></p>
+<p>谁来决定哪件事容易办，哪件事得费点劲，谁就有机会影响你最后做了什么。</p>
+<p>所以，看见一个人连续交了十二个月的会员费，我们知道他付了十二次钱。至于这十二个月里，他有几次真的想过“这个月我还要续”，光看账单就不知道了。</p>
+</section>
+<section><h3 id="c06s6">六、跟着别人点一碗面，和跟着别人入股面馆，有什么区别？</h3>
+<p>一天早上，你跟几个朋友去吃面。</p>
+<p>你第一次来，问他们吃什么。</p>
+<p>“大家都点牛肉面。”</p>
+<p>“那我也来一碗。”</p>
+<p>吃到一半，朋友告诉你，老板准备开分店，正在找人合伙。</p>
+<p>“我们几个都打算入股，一人出十万。你呢？”</p>
+<p>这回，你大概不会顺口接一句“那我也来一份”。</p>
+<p>还是这家店，还是这几个朋友。刚才你挺信他们的，怎么一提入股，就有那么多问题要问了？</p>
+<p>一碗面点错了，十几块钱，下顿换一样。十万元投进去，过两天想拿回来，就没那么容易了。</p>
+<p>还有个区别，哪怕你出得起这十万元，也值得问一问。</p>
+<p>“你们几个，谁看过这家店的账？”</p>
+<p>朋友说，“没看过。你看门口，天天排这么长的队。”</p>
+<p>队伍里有多少人等着吃面，你站在门口就看得见。老店靠一家三口忙活，分店雇三个人，每个月还能剩多少，排再长的队也看不出来。</p>
+<p>有人吃过跟风的亏，决定从此凡事都反着来。</p>
+<p>你想想那碗面。大家都点牛肉面，你偏不点。大家都说值得入股，你连账也不看就拒绝了。</p>
+<p><strong>你倒是每回都跟别人选得不一样。可你做决定的依据，还是别人选了什么。</strong></p>
+<p>我更愿意在这里多问两句。</p>
+<p>第一，<strong>这次要是选错了，我得付出多大的代价？</strong></p>
+<p>第二，<strong>上回帮我做对决定的那个理由，这回还管用吗？</strong></p>
+<p>别人碗里的面看着香，能帮你点一顿早饭。要不要入股，还得知道店里卖出一碗能剩多少钱。</p><p>这回，你决定先看看账。</p>
+</section>
+<details class="notes" id="notes6"><summary>研究注释与出处<span>第六章</span></summary><div class="notebody"><div><p>“预装程序”和“默认程序”是本书借用的比喻。前者讲一种倾向从哪里来，后者讲遇到事情时，我们通常会先怎么做。正文中的面馆、洗衣机、下棋和会员续费都是举例。</p>
+<div><div class="tablebox"><table><thead><tr><th>正文主张</th><th>出处与证据类型</th><th>证据边界</th></tr></thead><tbody><tr><td>在两种任务之间选择时，人可能偏向较少切换规则的那一种</td><td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2970648/" target="_blank" rel="noopener noreferrer">Kool 等（2010）</a>，行为实验，实验一</td><td>43 人里有 36 人更常选少换规矩的牌堆。按每人选这堆牌的次数占比求平均，结果为 68%。实验没有测量脑耗能，也无法确定偏好的先天来源。</td></tr><tr><td>努力有时是一种成本，有时本身也有价值</td><td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6172040/" target="_blank" rel="noopener noreferrer">Inzlicht、Shenhav 与 Olivola（2018）</a>，研究综述</td><td>作者称之为“努力悖论”。努力可能让人更看重成果，也可能让人享受过程。</td></tr><tr><td>有些订阅服务让用户很难找到取消入口，还要经过多页挽留提示</td><td><a href="https://www.ftc.gov/news-events/news/press-releases/2022/09/ftc-report-shows-rise-sophisticated-dark-patterns-designed-trick-trap-consumers" target="_blank" rel="noopener noreferrer">美国联邦贸易委员会（2022）</a>，报告发布稿及案例概述</td><td>正文把续费和取消的步骤对调，是为了说明不同安排可能产生的影响。无法从一笔扣款判断当事人的意愿。</td></tr><tr><td>人在多大程度上参考别人的选择，会随自己的把握、任务难度和他人的表现等因素而变</td><td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3248730/" target="_blank" rel="noopener noreferrer">Morgan 等（2012）</a>，社会学习实验</td><td>这些实验没有比较点面和入股。章末的两问是本书提出的判断办法。</td></tr></tbody></table></div></div></div><a class="back" href="#c06">回到本章开头 ↑</a></div></details>
+<footer><a href="#toc">↑ 全书目录</a><a href="#c07">标签是对现实的有损压缩 →</a></footer>
+</article>
+<article id="c07" class="wrap"><header><a class="eyebrow" href="#p2">第二篇　人的计算经济性</a><h2><span>第七章</span>标签是对现实的有损压缩</h2></header>
+<section><h3 id="c07s1">一、一句“不靠谱”，省掉了多少话？</h3>
+<p>面馆的账一直由老板的弟弟管。入股前，你问了位跟他共过事的老同事。</p>
+<p>“这个人不靠谱。”</p>
+<p>你心里一沉。追问下去，原来是周末约了三次打球，大家都到了场地，他还没起床。</p>
+<p>“钱的事呢？”</p>
+<p>“这我倒没跟他打过交道。”</p>
+<p>短短一句“不靠谱”，把“约他打球”几个字省掉了。你听完，差点以为管账的事也已经问过了。</p>
+<p>你用手机把面馆这个月的进货单一张张拍下来，传到电脑上。打开文件夹，屏幕上排着几十张小图。你一眼就能从里面找出那张粉红色的牛肉送货单。</p>
+<p>现在，想看看上面写的是三百六十元，还是三百八十元。</p>
+<p>你得点开原图。</p>
+<p>假如只剩那张小图呢？要是六和八中间那一点差别，在缩小的时候就已经丢了，你把小图放大十倍，也找不回来。</p>
+<p>电脑上有些压缩办法，解压以后，原来的内容能一字不差地还原。有些办法为了让文件更小，会舍掉一部分细节。后一种叫作<strong>有损压缩</strong>。</p>
+<p>我们给人贴标签，也常常干着类似的事。</p>
+</section>
+<section><h3 id="c07s2">二、人为什么离不开标签？</h3>
+<p>假如你是这家面馆的老板，新招了一个伙计。</p>
+<p>早上，门口来了个客人。你低声交代了一句。</p>
+<p>“老顾客，牛肉面，不放香菜。”</p>
+<p>你没告诉伙计，这个人第一次来是哪一年，一个星期来几趟，有一回碗里放了香菜，是怎么拿筷子一根一根挑出来的。</p>
+<p>伙计也用不着知道这些。他已经可以去下单了。</p>
+<p>一个小小的面馆里，到处都用得上标签。</p>
+<div class="tablebox"><table><thead><tr><th>一句话</th><th>省了什么事</th></tr></thead><tbody><tr><td>“他是个急性子。”</td><td>再见到他，用不着逐一回想前几次催单的经过。</td></tr><tr><td>“今天来的是个新手。”</td><td>分派活儿时，可以先把简单的交给他，难一点的带着做。</td></tr><tr><td>“这桌是常客。”</td><td>换班时，不用从头介绍这桌客人跟店里的交情。</td></tr></tbody></table></div>
+<p>“老顾客”替你省了介绍的工夫。可伙计端起碗来，最有用的还是那句“不放香菜”。标签省下的细节，有些跟眼前的事无关，有些恰好决定了这碗面能不能端上桌。</p>
+</section>
+<section><h3 id="c07s3">三、贴上标签以后，哪些细节不见了？</h3>
+<p>假如你请几位同事各用一个词评价小周，听到的可能是左边这一栏。再问一句“你为什么这么说”，才有了右边这一栏。</p>
+<div class="tablebox"><table><thead><tr><th>给小周的评价</th><th>同事说起的事</th></tr></thead><tbody><tr><td>内向</td><td>上次跟几个陌生人吃饭，他一晚上没说几句话。跟我们几个在一起，他话最多。</td></tr><tr><td>小气</td><td>同样一瓶水，楼下卖两块，景区卖十块。他宁愿自己背上山。</td></tr><tr><td>不合群</td><td>最近三次下班聚餐，他一次也没来。那阵子他爱人上夜班，他得去接孩子。</td></tr><tr><td>没有时间观念</td><td>去年开了五十多次早会，他迟到了三次。</td></tr></tbody></table></div>
+<p>你读完右边这一栏，未必就会改变对小周的看法。也许你觉得，早会迟到三次，已经够多了。</p>
+<p>可现在，至少你知道自己在评价什么。</p>
+<p>“内向”省掉了他跟谁在一起。“不合群”省掉了他为什么没来。“没有时间观念”省掉了他迟到几次，一共又开了多少次会。</p>
+<p>还有一个细节更容易漏掉。</p>
+<p>一晃三年过去了。新同事准备约小周一起吃饭，有人顺口说了一句。</p>
+<p>“别叫他了，他不合群。”</p>
+<p><strong>事情发生在三年前。听这句话，你听得出是哪一年吗？</strong></p>
+</section>
+<section><h3 id="c07s4">四、别人没说的那些话，我们是怎么听出来的？</h3>
+<p>请你先看下面这七个词，想象一下，它们说的是同一个人。</p>
+<blockquote><p>聪明、能干、勤奋、热情、果断、务实、谨慎。</p></blockquote>
+<p>凭第一印象，你觉得这个人慷慨吗？</p>
+<p>先在心里选一个答案。现在，我把第四个词换掉，其余六个词原样保留。</p>
+<blockquote><p>聪明、能干、勤奋、冷淡、果断、务实、谨慎。</p></blockquote>
+<p>这一次呢？</p>
+<p>1946年，心理学家所罗门·阿希做过一个实验。两组人各自听到一份这样的描述。每组只听其中一个版本。听完以后，他们写下对这个人的印象，还要从一对对意思相反的词里，挑出更符合这个人的那一个。</p>
+<p>其中有一对是“慷慨”和“不慷慨”。</p>
+<p>听到“热情”的那一组，有91%选了“慷慨”。听到“冷淡”的那一组，只有8%选了“慷慨”。</p>
+<p>那七个词里，没有一个字说他肯不肯把钱借给别人。</p>
+<p>老同事说“不靠谱”，想的是球场上白等的那个早晨。你听见“不靠谱”，想起的却可能是以前有人从账上拿走一笔钱。</p>
+<p>说的人省掉了背景，听的人拿自己的经历补上了空白。两个人用着同一个词，各自眼前却是两幅画。</p>
+</section>
+<section><h3 id="c07s5">五、为什么标签贴上去容易，撕下来难？</h3>
+<p>小周调到了你的部门。交接工作的时候，原来的负责人跟你说，小周这个人做事特别稳。</p>
+<p>第一次开会，大家讨论一份报价。小周一直没说话。散会前，他翻回第一页，问了一句。</p>
+<p>“这个价钱，含运费吗？”</p>
+<p>你一看，还真没写。难怪人家说他稳。</p>
+<p>现在，假如交接的时候，那位负责人跟你说的是另一句话。</p>
+<p>“小周反应有点慢。”</p>
+<p>还是那场会，还是散会前的那一句“含运费吗”。</p>
+<p>这次你心里想的，会不会是，第一页就该问的事，怎么到现在才想起来？</p>
+<p>顺着这两种印象往下想，同一个小周，在你眼里，可能慢慢变成两个人。</p>
+<div class="tablebox"><table><thead><tr><th>小周做的事</th><th>你先听说他做事稳</th><th>你先听说他反应慢</th></tr></thead><tbody><tr><td>开会时很少插话</td><td>先听听大家的意见</td><td>没跟上大家的思路</td></tr><tr><td>散会后又来确认一遍</td><td>办事仔细</td><td>刚才没听明白</td></tr><tr><td>第二天才交方案</td><td>想得周全</td><td>果然慢了点</td></tr></tbody></table></div>
+<p>先停一下。你还记得，那份方案原定哪天交吗？</p>
+<p>我没说。</p>
+<p>一个星期以后，那位负责人问你，小周用着怎么样？</p>
+<p>你说，“还真跟你说的一样。我自己观察了一个星期。”</p>
+<p>这回，你有根据了。会上那句话，是你亲耳听见的。第二天交来的方案，是你亲手接的。</p>
+<p>可你还记不记得，你原先是从哪里听说他反应慢的？</p>
+<p><strong>有时候，我们以为自己在根据事实修正标签，其实一直在根据标签解释事实。</strong></p>
+<p>再说回面馆老板的弟弟。还有件事容易让“不靠谱”这个标签越贴越牢。你问了十个人，个个都说他不靠谱。顺着往回问，十个人讲的全是那位老同事在球场上等他的事。</p><p>十个人各自碰到过麻烦，和一桩麻烦传过十个人的嘴，分量差得远。</p>
+</section>
+<section><h3 id="c07s6">六、什么时候该把标签放下，找出原来的事？</h3>
+<p>回头看那张粉红色的送货单。</p>
+<p>从几十张照片里找出它，缩略图就够了。要照着上面的金额给人家打款，六和八中间那一点差别，就值二十块钱。</p>
+<p>那张图一直没变。变的是你要拿它干什么。</p>
+<p>上一章我们问过，选错了要付出多大代价，上一次管用的理由，这一次还管不管用？</p>
+<p>现在把这两问用到老板的弟弟身上。</p>
+<p>周末打球，大家已经在球场上白等了他三回。这一次，到了约好的时间，你们不等他就开打，完全说得过去。</p>
+<p>可要弄清楚他管账怎么样，你得去看他经手的账。账上记着三百八十元，送货单上写着三百六十元，那就把两张单子放在一起，问问多出来的二十块钱是怎么回事。</p>
+<p>也许他翻到背面，那里还有一行小字。</p>
+<p>“送货费，二十元。”</p>
+<p>也可能背面什么都没写。那就接着查，这二十块钱到底付给了谁。</p>
+<p>你看，哪怕已经找到原图，有时候也得记得翻个面。</p>
+</section>
+<section><h3 id="c07s7">七、一个人变了，标签能跟着变吗？</h3>
+<p>假如你就是小周。三年前有一阵子，你没法参加聚餐。三年后，你在电梯里碰见大家出去吃饭，随口说了句“下次叫上我啊”。</p>
+<p>“你也去？他们都说你不合群。”</p>
+<p>三年里，大家一直照着当初的印象办，连再叫你一回的机会都省了。</p>
+<p>轮到自己给别人一次机会，就没这么容易了。一个跟你合伙做过三次生意的人，每回都拖着不结账。两年后，他又来找你。</p>
+<p>“这两年我变了，你好歹再了解一下。”</p>
+<p>也许他真的变了。你看见他的名字，还是想起了上回讨钱跑的那六趟路。</p>
+<p>人变了，标签也能跟着变。可要是每次看见他的名字，你就把新方案推回去，那六趟路，恐怕永远都是你知道的最后一件事。</p></section>
+<details class="notes" id="notes7"><summary>研究注释与出处<span>第七章</span></summary><div class="notebody"><div><p>“有损压缩”是本书的比喻。它说明一句评价会留下某些信息，舍掉另一些信息。被省略的细节可能仍在说话人的记忆里，听的人却很难只凭这个标签把细节找回来。除第四节介绍的实验外，正文场景和表格均为举例。</p>
+<p>阿希的实验考察的是，描述一个人时换掉一个词，会怎样影响听者对他其他特征的判断。至于沟通中的误解是否有时源于说话人省略了背景，听者又用自己的经历补上空白，这是本书借面馆故事提出的假设。实验没有直接检验这一点。</p>
+<div><div class="tablebox"><table><thead><tr><th>正文主张</th><th>出处与证据类型</th><th>证据边界</th></tr></thead><tbody><tr><td>归类让人可以暂时忽略与眼前任务无关的差异</td><td><a href="https://escholarship.org/content/qt0sz9c8qh/qt0sz9c8qh.pdf#page=2" target="_blank" rel="noopener noreferrer">Rosch（1978）《分类的原则》</a>（<em>Principles of Categorization</em>），原载 <em>Cognition and Categorization</em> 第2章，链接为加州大学伯克利分校馆藏扫描本</td><td>“认知经济性”是解释分类功能的一种思路。文中没有给某个标签节省的算力定量。</td></tr><tr><td>知道某件事物属于哪一类，人会据此推测它的其他特点</td><td><a href="https://oecs.mit.edu/pub/mrj0pnj5/" target="_blank" rel="noopener noreferrer">Lupyan（2026）《分类》</a>（<em>Categorization</em>），载 <em>Open Encyclopedia of Cognitive Science</em></td><td>推断有时很有用，准确与否要看类别与所推断特点之间的关系。</td></tr><tr><td>描述中只换一个词，也可能改变人们对其他特征的判断</td><td><a href="https://gwern.net/doc/psychology/personality/1946-asch.pdf#page=6" target="_blank" rel="noopener noreferrer">Asch（1946），实验一，表2</a>，原刊第263页。参加者为当时在美国高校就读的大学生。“热情”组90人，“冷淡”组76人。</td><td>91%和8%是两组在给定词对中选择“慷慨”的比例。每位参加者只听到一个版本。正文让读者连续看两个中文版本，仅供体验。</td></tr><tr><td>人有时会选择性地寻找或解释证据，以支持原有看法</td><td><a href="https://psy.ucsd.edu/~mckenzie/nickersonConfirmationBias.pdf" target="_blank" rel="noopener noreferrer">Nickerson（1998）</a>，确认偏误综述</td><td>影响因人和情境而异。会议上的两种解释是设想。</td></tr><tr><td>面对多份说法，人有时会忽略它们是否来自独立来源</td><td><a href="https://www.psychologicalscience.org/journals/psychological-science/0956797619856844/" target="_blank" rel="noopener noreferrer">Yousif、Aboody 与 Keil（2019）</a>，四项实验</td><td>研究考察特定材料下人们对结论的信心。判断那十个人的话有多大分量，仍要了解各自的消息来源。</td></tr></tbody></table></div></div></div><a class="back" href="#c07">回到本章开头 ↑</a></div></details>
+<footer><a href="#toc">↑ 全书目录</a><a href="#c08">经验是过去的计算结果 →</a></footer>
+</article>
+<article id="c08" class="wrap"><header><a class="eyebrow" href="#p2">第二篇　人的计算经济性</a><h2><span>第八章</span>经验是过去的计算结果</h2></header>
+<section><h3 id="c08s1">一、几秒钟的判断，究竟花了多长时间？</h3>
+<p>遇上相似的事，过去想过的办法、吃过的亏，都能拿来帮今天的忙。我们把这些可以接着用的判断和做法，叫作经验。</p>
+<p>那位拖过三次账的老相识又来找你合伙。你只瞥了一眼，就把方案推了回去。</p>
+<p>对方没走。他把方案翻到最后一页，指给你看。</p>
+<p>“这次咱俩合伙，客户把你那份钱直接付给你，不用再经我的手。”</p>
+<p>上次，钱由他一个人收，月底再分。为了拿回自己那份，你跑了六趟，单程两小时。光在路上就花了二十四小时。</p>
+<p>这二十四小时，究竟换来了哪条经验？</p>
+<p>“以后再也不跟这个人做生意了。”</p>
+<p>还是“以后再合伙，我那份钱得直接收”？</p>
+<p>照从前的办法结账，两条经验都会让你把方案推回去。现在，收钱的办法一改，区别就出来了。</p>
+<p><strong>同样跑了六趟路，一个人记住了应该避开谁，另一个人记住了应该在什么条件下跟他做生意。</strong></p>
+<p>电脑算过一张报表，可以把结果暂时存起来。原来的数据没变，再看一次，直接调出来就行。这叫缓存。人的经验也能替我们省下一遍工夫。</p>
+<p>第一次跟人合伙做生意，谁收钱，谁管账，多久结一次，账对不上怎么办，你可能都得现想。</p>
+<p>做过几年，你手里可能已经有了一套办法。再有人找你合伙，你知道该先问哪几个问题，合同里有几条甚至可以直接沿用。</p>
+<p>不过，人的这份“缓存”会走样。你可能忘记当初为什么定下那条规矩，也可能把后来几次吃的亏，记到头一个人身上。</p>
+<p>过些年，规矩还在，来历已经说不大清了。</p>
+<p>“反正听我的，我以前吃过这个亏。”</p>
+</section>
+<section><h3 id="c08s2">二、为什么有经验的人，看到的东西和你不一样？</h3>
+<p>还记得那家准备开分店的面馆吗？</p>
+<p>哥哥开店，弟弟管账。你问老店每天的备料量是怎么定的。弟弟翻出几年前的一本旧账，指给你看其中一个月。每天中午准备一百份面，天天卖完，一份都没剩。</p>
+<p>跟你一起来的朋友也开过面馆。他翻了几页，抬头问哥哥。</p>
+<p>“每天最后一碗面，都是几点卖出去的？”</p>
+<p>哥哥说，“那时候可不一定。有时候快两点了，有时候十二点刚过就没了。”</p>
+<p>比如，挑出当时的两天，把卖完的时间也填上。</p>
+<div class="tablebox"><table><thead><tr><th>午市记录</th><th>星期二</th><th>星期五</th></tr></thead><tbody><tr><td>准备了多少份</td><td>100</td><td>100</td></tr><tr><td>卖了多少份</td><td>100</td><td>100</td></tr><tr><td>最后一碗卖出的时间</td><td>13:55</td><td>12:05</td></tr></tbody></table></div>
+<p>这家店午市开到两点。星期二，提前五分钟卖完。星期五，午饭时间才刚开始，就没面了。</p>
+<p>原来账本上看起来一模一样的两天，可能差了将近两个小时的生意。</p>
+<p>你问朋友，星期五该多备多少份？</p>
+<p>他说，“我哪知道。卖完以后，还有多少人来问？”</p>
+<p><strong>有时候，经验并没有直接给你答案。它只是提醒你，往账本上多添一行。</strong></p>
+</section>
+<section><h3 id="c08s3">三、同一件事做了十年，就有了十年的经验吗？</h3>
+<p>每天只做一百份，想吃面的人有一百个、一百二十个，还是一百五十个，晚上记进账本的销量都一样。</p>
+<p>十年后，哪怕一天的账都没漏记，老板也没法从销量里看出，哪一天多做二十份还能卖完。</p>
+<p><strong>他每天早上决定只做一百份面。到了晚上，他又从账本里找到了第二天只做一百份的理由。</strong></p>
+<p>假如那年你就在店里，跟老板说，“下个星期五，多备二十份试试吧。”</p>
+<p>老板问，“卖不完的算谁的？”</p>
+<p>多备二十份试试，得有人承担卖不掉的损失。卖完后多留一会儿，数数还有多少人进来问，也得花工夫，隔着玻璃看见“售罄”就走的人还数不着。</p>
+<p>一个星期五卖得快，也许是碰巧。连着几个星期五都这样，就值得付点代价，把这件事弄清楚。</p>
+<p>有时候，老板花钱买了一条经验。只不过在当天的账本上，这笔学费记作“剩面六份”。</p>
+</section>
+<section><h3 id="c08s4">四、为什么生意做成了，经验却可能总结错了？</h3>
+<p>假如你接手一家分公司，第一年把销售额从一千万元做到了一千三百万元，增长了30%。</p>
+<p>年终会上，老板请你给其他分公司讲讲经验。</p>
+<p>你打算讲三件事。年初调整了价格，年中换了经销商，下半年又给销售人员提高了提成。</p>
+<p>发言稿写好了。开会前一天，你拿到一份行业报告。</p>
+<p>这一年，你们所在的市场，销售额增长了80%。</p>
+<p>市场涨了八成，你涨了三成。光凭这两个数，也还评不出你的功过。万一接手时，公司刚丢了最大的客户呢？</p>
+<p>要知道换经销商这一步有没有用，最好能跟没换的情形比一比。账本上有一千三百万，你最想拿来跟它比的那个数，账本里没有。</p>
+<p>还有一个办法。把时间拨回签字那天，看看当时手头的证据，够不够支持这个决定。</p>
+<p>假如你当初连经销商的账都没看，只因为新来的那位跟你谈得投缘，就把合作多年的老经销商换了。后来赶上市场大涨，你赚了一笔。</p>
+<p>年终会上，另外两位经理也讲了自己怎样凭第一印象选对了经销商。你越听越觉得，做生意，看人真要靠眼光。</p>
+<p>还有两位经理，当初也是见了一面就拍板，换完经销商，生意一落千丈。</p>
+<p>这两位的经验，你没听到。那天只有业绩增长的经理才上台。</p>
+<p>回去的路上，你对自己总结出来的那条经验，更有把握了。</p>
+<p>“我看人，一向很准。”</p>
+</section>
+<section><h3 id="c08s5">五、经验为什么也有保质期？</h3>
+<p>弟弟把那本旧账往后翻了几页。</p>
+<p>从那年夏天起，账本上多了一行，专门记最后一碗面是几点卖出去的。</p>
+<p>哥哥试了几个月，慢慢摸出一条规矩。平常备一百份，星期五多备二十份。</p>
+<p>附近有家工厂，平时中午管饭。每逢星期五，食堂停伙半天，工人们就出来吃。后来几年，星期五多备的那二十份面，大多都卖得掉。</p>
+<p>假如食堂改到星期三停伙，老板就得跟着换日子。再过两个月，食堂包给外面的人，天天都开。老板这回得去看看，工人们中午还出来吃饭吗？</p>
+<p>同一段经历，可以总结出几层不同的经验。</p>
+<div class="tablebox"><table><thead><tr><th>你从过去学到了什么</th><th>安排备料时，你会先看什么</th></tr></thead><tbody><tr><td>星期五多卖二十份</td><td>看日历</td></tr><tr><td>食堂停伙，出来吃饭的人会增多</td><td>看食堂哪天停伙</td></tr><tr><td>午饭时间，附近有多少人上班，又有多少人得自己找地方吃饭，都会影响客流</td><td>换条街开店，先打听周围单位的出勤和供餐安排</td></tr></tbody></table></div>
+<p>条件稳定的时候，光看日历就够了。连着几年，每个星期五都能多卖二十份，你可能觉得自己早就摸透了这门生意。</p>
+<p>可要是食堂一个月改三回安排，等你从上个月的账本里算出哪天生意最好，这个月的日子又换了。</p>
+<p>这就是我们小时候听过的刻舟求剑。</p>
+<p>要是那条船一直停在原地，沿着当初刻下的那道印子下水找剑，倒也有些道理。可等船靠了岸，印子还在，凭它还能找到剑吗？</p>
+<p>船走了，剑没跟着走。</p>
+<p>面馆老板的日历上，每隔七天，照旧有一个星期五。可工人未必还在那天出来吃饭了。</p>
+<p><strong>环境变得越快，照搬上一次的答案，就越容易刻舟求剑。</strong></p>
+<p>可你要是弄清了工人为什么出来吃饭，连食堂改日子都能帮你做生意。别人还在等星期五，你已经知道这星期该在哪一天多备面了。至于多备几份，还得看看这回能来多少人。</p>
+</section>
+<section><h3 id="c08s6">六、老店管用的办法，到了分店为什么舍不得改？</h3>
+<p>前面说的那家分店，后来开张了。哥哥负责两家店的备料，弟弟照旧管账。</p>
+<p>分店附近也有一家工厂。开张头一天，哥哥就跟伙计交代，“星期五多备二十份。这事我在老店试了好几年，放心。”</p>
+<p>三个月下来，分店一到星期五，总要剩下十几份面。</p>
+<p>弟弟头一回提起这件事，哥哥说，新店刚开，知道的人还少，再等等。第二回，哥哥说，上星期五下雨，不能拿那天说事。</p>
+<p>两个理由都有可能成立。</p>
+<p><strong>可要是每个星期五，哥哥都能给剩下的十几份面找到一个合适的解释，那得等到哪一天，才能轮到“我备多了”这个解释？</strong></p>
+<p>改一张订货单，只要把一百二十改成一百。</p>
+<p>改一条自己用了好几年的经验，哥哥得重新摸一遍附近的客流，还得当着几个伙计的面，承认自己当初把话说满了。</p>
+<p>有一天，弟弟拿了两张纸来。一张是分店的午市记录，另一张是他跟隔壁工厂要来的食堂安排。</p>
+<p>“哥，你看，这家厂星期五照常开饭。倒是每个月最后一天，食堂盘点，中午不开伙。”</p>
+<p>哥哥把两张纸对着看了看。</p>
+<p>“那几天，咱们的面几点卖完的？”</p>
+<p>“前两个月都不到十二点半。上个月最后一天是个星期天，厂里放假，咱们剩了八份。”</p>
+<p>哥哥想了想。</p>
+<p>“下回月底，先问问他们那天上不上班。”</p>
+<p>当初那条“星期五多备二十份”的经验，哥哥可以不用了。可弟弟一提月底，哥哥马上就知道该查账本上的哪一行。</p>
+<p><strong>有些经验，恰恰在我们发现原来的办法不管用时，才显出它的用处。</strong></p>
+<p>一条经验用了很多年，偶尔也值得停下来，问自己三句话。</p>
+<ul><li>这些年，我到底学会了什么？</li><li>当初凭什么认定它管用？</li><li>让它管用的那些条件，今天还剩下多少？</li></ul>
+<p>“星期五多备二十份”只在一些日子管用。“看看附近的人今天去哪儿吃饭”，换条街照样用得上。</p></section>
+<details class="notes" id="notes8"><summary>研究注释与出处<span>第八章</span></summary><div class="notebody"><div><p>本章把可以重复使用的判断和做法比作“缓存”。人有时能直接说出结论，有时只知道该往哪里看。这个比喻不表示大脑会把每次思考的结果原样存下来。催款、面馆和年终会均为虚构场景，经营数字用于说明问题。</p>
+<div><div class="tablebox"><table><thead><tr><th>正文主张</th><th>出处与证据类型</th><th>证据边界</th></tr></thead><tbody><tr><td>回忆过去时，人会重新组织记忆中的信息，细节可能出现偏差</td><td><a href="https://www.annualreviews.org/content/journals/10.1146/annurev.psych.49.1.289" target="_blank" rel="noopener noreferrer">Schacter、Norman 与 Koutstaal（1998）</a>，研究综述</td><td>回忆具有重构性，不能由此推断某一次回忆有误。</td></tr><tr><td>经验能否形成可靠的直觉，与环境中是否有可学的规律、能否获得有效反馈有关</td><td><a href="https://doi.org/10.1037/a0016755" target="_blank" rel="noopener noreferrer">Kahneman 与 Klein（2009）</a>，理论综述</td><td>主观把握和从业年限都不能单独保证判断准确。</td></tr><tr><td>售罄时，销量未必反映全部需求，售罄时间能提供额外信息</td><td><a href="https://www.insead.edu/faculty-research/publications/journal-articles/demand-estimation-and-ordering-under-censoring-stock" target="_blank" rel="noopener noreferrer">Jain、Rudi 与 Wang（2015）</a>，库存与需求模型</td><td>模型有特定假设。单凭卖完的时间，无法算出面馆该多备多少份。</td></tr><tr><td>学习时能看到的信息，可能与日后作判断所需的信息不匹配</td><td><a href="https://www.psychologicalscience.org/journals/current-directions/0963721415591878/" target="_blank" rel="noopener noreferrer">Hogarth、Lejarraga 与 Soyer（2015）</a>，理论文章</td><td>“经验的保质期”和刻舟求剑的例子是本书对经验适用条件的解释。环境中哪些变化会影响结果，要具体判断。</td></tr><tr><td>已知结果会影响人们对先前决策质量的评价</td><td><a href="https://doi.org/10.1037/0022-3514.54.4.569" target="_blank" rel="noopener noreferrer">Baron 与 Hershey（1988）</a>，五项实验</td><td>实验考察人们如何评价他人的决定。年终会是举例。仅凭经营结果很难认定当初的决策好坏。</td></tr><tr><td>学习别人的做法时，忽略失败者可能让人高估某种做法的效果</td><td><a href="https://econpapers.repec.org/article/inmororsc/v_3a14_3ay_3a2003_3ai_3a3_3ap_3a227-243.htm" target="_blank" rel="noopener noreferrer">Denrell（2003）</a>，组织学习研究</td><td>成功者有某种共同做法，仍需了解采用同样做法而失败的情形。</td></tr><tr><td>亲自作出原先的决定，有时会影响人们在不利结果出现后是否继续投入</td><td><a href="https://doi.org/10.1016/0030-5073(76)90005-2" target="_blank" rel="noopener noreferrer">Staw（1976）</a>，模拟投资决策实验</td><td>实验操纵了责任归属和决策结果，不能推出经验越多的人越固执。</td></tr></tbody></table></div></div></div><a class="back" href="#c08">回到本章开头 ↑</a></div></details>
+<footer><a href="#toc">↑ 全书目录</a><a href="#c09">习惯是自动运行的程序 →</a></footer>
+</article>
+<article id="c09" class="wrap"><header><a class="eyebrow" href="#p2">第二篇　人的计算经济性</a><h2><span>第九章</span>习惯是自动运行的程序</h2></header>
+<section><h3 id="c09s1">一、为什么刷牙不需要每天重新做决定？</h3>
+<p>今天早上，你刷牙了吗？</p>
+<p>这件事大概不难回答。再问一个。</p>
+<p>你是在什么时候决定今天早上要刷牙的？</p>
+<p>你可能记得牙膏快用完了，记得刷牙的时候还在想，上午那场会能不能早点结束。</p>
+<p>唯独想不起自己做过这么一个决定。</p>
+<p>写文章也有类似的事。刚学用电脑时，总有人提醒你，“别忘了保存。”有一回，写了大半天，电脑突然死机，一个字没留下。</p>
+<p>从那以后，每写完一段，你就按一下保存键。后来，手指一敲完回车，顺手就把文件存了。有时你还在琢磨下一段该怎么写。</p>
+<p>我们借用电脑的说法，把习惯比作一段<strong>自动运行的程序</strong>。熟悉的情形一出现，就容易带出一个常做的动作。</p>
+<p>算上习惯，咱们已经讲了三种省力的办法。把它们放在同一家店里看，区别就很清楚了。</p>
+<div class="tablebox"><table><thead><tr><th>省力的办法</th><th>店里发生的事</th><th>省掉了什么</th></tr></thead><tbody><tr><td>标签</td><td>伙计说“这是位老顾客”</td><td>省去介绍过去几十次来往的细节</td></tr><tr><td>经验</td><td>老板知道，遇到大笔订餐，最好提前确认一次人数</td><td>省去从头琢磨哪些地方容易出错</td></tr><tr><td>习惯</td><td>每次接到订餐电话，老板挂断前总会把日期、人数复述一遍</td><td>省去每次提醒自己“这回记得再核对一下”</td></tr></tbody></table></div>
+<p>刚开始，你得记着去做。后来，事情到了这一步，你就顺手做了。</p>
+<p>至于电话那头的客人说的是十二个人，还是二十个人，老板照样得听清楚。</p>
+</section>
+<section><h3 id="c09s2">二、你只是想看一眼时间，怎么就刷起了手机？</h3>
+<p>你在等人，想知道现在几点了。</p>
+<p>拿出手机，屏幕上有条消息。点进去回了两句，顺便看了朋友发来的一段视频。视频看完，下面还有一段。</p>
+<p>过了一会儿，你把手机揣回兜里。</p>
+<p>现在几点了？</p>
+<p>你又把手机掏了出来。</p>
+<p>你拿手机的用意很清楚，手指却走了平时最熟的那条路。</p>
+<p>等人的时候掏手机，看看消息，再点开一段视频。反复做了许多回，光是点亮屏幕，就容易顺着这套动作往下做。</p>
+<p>有人说，自己看了三个月的书，还是得提醒自己每天读几页。倒是睡前刷手机，没特意练过，很快就养成了习惯。</p>
+<p>算算次数就知道。睡前翻一次书，一天只练一回。醒来、等车、排队、等电梯，没到中午，拿起手机看消息的动作可能已经练了十几遍。</p>
+<p>点一下，朋友回了什么，马上就知道。翻开书，昨天读到哪一段，前面那个人物是谁，你可能得往回翻两页才接得上。</p>
+<p>一段视频结束，下一段接着就播。你要是想停下来，倒得动一下手。</p>
+<p>不过，换成一本你正读得入迷的小说，结果可能就反过来了。手机响了两回，你都嫌它吵。</p>
+<p><strong>一件事对你十年以后有多大好处，和今天你愿不愿意再做一遍，是两个问题。</strong></p>
+</section>
+<section><h3 id="c09s3">三、道理已经想明白了，为什么还是改不过来？</h3>
+<p>昨晚十一点，你决定从明天开始，睡觉以前不再看手机。</p>
+<p>今天晚上，你洗完澡，关了灯，往枕头上一靠，顺手从床头柜上摸过手机。屏幕一亮，你才想起昨晚的决定。</p>
+<p>你把手机放了回去。</p>
+<p>你遵守了昨晚的决定。可关灯以后往床头柜伸手的动作，一回也没少。</p>
+<p>改习惯的难处在于，今天晚上，你得在手伸出去的时候想起这件事。明天晚上，那部手机还摆在老地方，你可能还得再想起一次。</p>
+<p><strong>一个决定，你只做了一回。接下来，它得赶上多少次伸出去的手？</strong></p>
+<p>有一天晚上，卧室里的充电器坏了。你把手机拿到客厅充电。</p>
+<p>关灯，躺下，手往床头柜上一摸，空的。</p>
+<p>这回得起床，走到客厅，再把手机拿回来。你翻了个身，睡了。</p>
+<p>昨天还得亲自拦住那只手，今天床头柜上空着，伸了手也接不上下一步了。</p>
+<p>还有一种情形更有意思。东西就放在手边，伸手也一样方便。你觉得不好吃，会不会就少吃一点？这可能还得看你坐在哪儿。</p>
+<p>有几位研究人员做过这样一个实验。他们给每位参加者发了一盒爆米花。有的人拿到的是一个小时前刚做的，有的人拿到的，已经放了七天。</p>
+<p>一组人在电影院看电影预告片，另一组人在附近的会议室看音乐短片。研究人员事先称过每盒爆米花有多重，结束后再称一次，看看各人吃掉了多少。</p>
+<p>咱们只看其中平时看电影经常吃爆米花的那些人。</p>
+<p>在电影院里，拿到新鲜爆米花的和拿到放了七天的，两边吃掉的比例没有显著差别。到了会议室那一组，拿到放了七天的爆米花的人，明显吃得少些。</p>
+<p>电影开了场。旁边的人问这盒爆米花怎么样。你说“不怎么样”。说这句话的时候，手已经伸进盒里去拿下一颗了。</p>
+</section>
+<section><h3 id="c09s4">四、阅读成了习惯，读书就不用动脑子了吗？</h3>
+<p>有两个人约好，每天晚上八点，各自读半小时书。</p>
+<p>七点五十分，第一个人看了看时间。今天挺累的，要不歇一天？昨天已经歇过了。那就先看十分钟？可十分钟也看不了几页。要不等这集电视剧看完再说？</p>
+<p>第二个人吃完饭，收拾好桌子，泡上一杯茶，坐到老位置，翻开了书。</p>
+<p>最后，第一个人也关了电视，翻开了书。没读几页，就被一笔账难住了。</p>
+<p>他给第二个人发了条消息，问这笔账是怎么算的。</p>
+<p>第二个人也没看懂。</p>
+<p>他把那一页来来回回读了三遍，又拿出纸笔算了一遍，才弄明白作者为什么把那笔钱算进了成本。</p>
+<p>把书翻开，和把书读懂，是两件事。</p>
+<p>第二个人每天晚上省下来的，是坐在电视机前反复说服自己去看书的那番工夫。等他翻开书，书里的问题有多难，还是有多难。<strong>省下来的这点心力，正好可以留给书里那笔算不明白的账。</strong></p>
+<p>可是，假如有一天，他顺手翻开书，顺手往后翻了十页，顺手夹好书签。</p>
+<p>你问他，“今天读的那一段，你觉得作者说得对吗？”</p>
+<p>他愣了一下。</p>
+<p>“我还真没想过。”</p>
+</section>
+<section><h3 id="c09s5">五、我们会不会连反驳别人都养成了习惯？</h3>
+<p>还记得前面几章里，开会时问报价含不含运费的小周吗？</p>
+<p>这次轮到你拿着自己做的报价单开会。</p>
+<p>小周翻到第二页，说，“这里的运费，我觉得……”</p>
+<p>“不对，运费我算进去了。你看，最后一行。”</p>
+<p>“我看见了。”</p>
+<p>“那你还说我没算？”</p>
+<p>“我是想说，第一页的进货价已经含运费了。你在最后一行又算了一遍。”</p>
+<p>你把报价单翻回了第一页。</p>
+<p>刚才小周只说到“这里的运费，我觉得……”，剩下的半句话是你替他补的。连同反驳那句话的理由，一块儿补齐了。</p>
+<p>假如你每次听到不同意见，都能马上说出几条自己的理由，大家也许会觉得，你这个人挺有主见。</p>
+<p>原来，连一句反驳，也能像关灯以后往床头摸手机一样，抢在你想清楚以前就出来了。</p><p>这一章开头，我问过你一句话。今天早上，你是在什么时候决定要刷牙的？</p>
+<p>想不起来，大概也没什么要紧。</p>
+<p>现在，换一个问题。</p>
+<p><strong>刚才，你是在什么时候决定不同意小周的？</strong></p>
+</section>
+<details class="notes" id="notes9"><summary>研究注释与出处<span>第九章</span></summary><div class="notebody"><div><p>“自动运行的程序”是本书的比喻，指熟悉的情境可能引出常做的动作。人可以中途察觉、停下或改变做法。除了爆米花实验，正文的生活场景均为举例。</p>
+<div><div class="tablebox"><table><thead><tr><th>正文主张</th><th>出处与证据类型</th><th>证据边界</th></tr></thead><tbody><tr><td>在相似情境中反复做同一件事，熟悉的线索可能逐渐引出相应的行为</td><td><a href="https://www.annualreviews.org/content/journals/10.1146/annurev-psych-122414-033417" target="_blank" rel="noopener noreferrer">Wood 与 Rünger（2016）</a>，研究综述</td><td>经常做一件事，不足以说明它已自动化。偶尔忘了看时间也可能只是分心。</td></tr><tr><td>反复查看手机上的新内容，有时会带出其他使用行为</td><td><a href="https://doi.org/10.1007/s00779-011-0412-2" target="_blank" rel="noopener noreferrer">Oulasvirta 等（2012）</a>，三项研究</td><td>研究讨论查看手机的习惯与快速获得的信息回报。“忘了看时间”是本章的例子。</td></tr><tr><td>行为带来的愉快感可能有助于习惯形成</td><td><a href="https://doi.org/10.1186/s40359-018-0270-z" target="_blank" rel="noopener noreferrer">Judah 等（2018）</a>，探索性纵向研究</td><td>研究考察使用牙线和服用维生素C片的行为，不能据此认定坏习惯普遍比好习惯容易养成。</td></tr><tr><td>熟悉情境可能影响一个人吃多少爆米花</td><td><a href="https://doi.org/10.1177/0146167211419863" target="_blank" rel="noopener noreferrer">Neal 等（2011）</a>，研究一</td><td>影院和会议室是两批参加者，观看的内容也不同。习惯强弱按自报的观影时吃爆米花的频率衡量。影院中未发现显著差异，不等于两边吃得完全一样。</td></tr><tr><td>开始做一件事和具体怎样做，可以分别形成习惯</td><td><a href="https://pubmed.ncbi.nlm.nih.gov/26148187/" target="_blank" rel="noopener noreferrer">Phillips 与 Gardner（2016）</a>，运动习惯追踪研究</td><td>研究区分启动与执行。阅读是类比，研究没有测量读者节省了多少心力。</td></tr><tr><td>心理学研究也讨论某些反复出现的思考方式</td><td><a href="https://pubmed.ncbi.nlm.nih.gov/17352607/" target="_blank" rel="noopener noreferrer">Verplanken 等（2007）</a>，八项研究</td><td>研究考察习惯性的负面自我思考。把脱口而出的反驳与伸手拿手机放在一起比较，是本书的延伸类比。仅凭一次对话不能认定当事人有固定的思维习惯。</td></tr></tbody></table></div></div></div><a class="back" href="#c09">回到本章开头 ↑</a></div></details>
+<footer><a href="#toc">↑ 全书目录</a><a href="#c10">为什么人不愿意独立思考 →</a></footer>
+</article>
+<article id="c10" class="wrap"><header><a class="eyebrow" href="#p2">第二篇　人的计算经济性</a><h2><span>第十章</span>为什么人不愿意独立思考</h2></header>
+<section><h3 id="c10s1">一、你说“当然”的时候，想过多久？</h3>
+<p>小周的话还没说完，你就觉得他不对。</p>
+<p>散会以后，你们一块儿下楼。等电梯的时候，小周跟你说，他妹妹最近找工作，有两家公司都愿意要她。家里人说，还是回老家吧，稳定一点。</p>
+<p>“你觉得呢？”</p>
+<p>“那当然，回老家稳当。”</p>
+<p>电梯到了。小周走进去，接着问你。</p>
+<p>“你怎么也觉得老家那份更稳定？”</p>
+<p>这可把你问住了。</p>
+<p>你连他妹妹找的是什么工作都不知道。</p>
+<p>几分钟前，在会议室里，你脱口而出的是“不对”。几分钟后，在电梯口，你脱口而出的是“当然”。</p>
+<p>一句反对，一句赞成。两回倒有一件事很像。</p>
+<p><strong>答案已经有了，事情还没来得及弄清楚。</strong></p>
+<p>现成的答案，随口就能说。要把事情想清楚，得自己去找消息、辨真假。即使想清楚了，选一条家里人都不赞成的路，还得准备好听那句“当初怎么劝你的”。</p>
+<p>这两笔代价，咱们分开算。</p>
+</section>
+<section><h3 id="c10s2">二、一句“回老家稳当”，自己去查要多久？</h3>
+<p>小周的妹妹学的是会计。</p>
+<p>一份工作在老家县城，一家开了二十多年的食品厂，月薪六千。另一份在大城市，一家开了三年的公司，月薪九千。</p>
+<p>父亲觉得食品厂稳当。</p>
+<p>假如她真想自己弄清楚，头一个问题就不太好问。</p>
+<p>“爸，你说的稳定，是厂子不容易倒，还是我不容易丢工作？”</p>
+<p>厂子可以再开二十年。可假如明年总部把几家分厂的账收回去统一做，厂里的会计还要留几个？</p>
+<p>再看那家年轻的公司。万一干了两年，公司没了，她能不能凭这两年学到的本事，在附近找到下一份工作？</p>
+<p>她得打听上一任会计为什么走，看看新公司干满两年的人每天在做什么，还得把两地的房租、通勤和日常花费算一遍。</p>
+<p>忙了一个星期，她也不敢保证自己选得对。两家公司明年的事，连各自的老板都未必说得准。</p>
+<p>现在你就知道，在电梯口说一句“回老家稳当”，有多省事了。</p>
+<p>厂里有熟人，托他打听当然省事。不过，下面这两句话差得很远。</p>
+<p>“我去问问他，厂里这几年走了几个会计。”</p>
+<p>“我去问问他，我该不该去。”</p>
+<p>头一句，问的是厂里的事。后一句，问的是自己的事。</p>
+<p>厂里那位熟人，也许连上一个会计为什么辞职都知道。可他知道这姑娘最想从第一份工作里得到什么吗？</p>
+</section>
+<section><h3 id="c10s3">三、已经拿定了主意，为什么还盼着家里人说一句“我也赞成”？</h3>
+<p>小周的妹妹打听了一圈，想去大城市那家公司。</p>
+<p>她跟哥哥说，自己算过了，付完房租，每个月剩的钱两边差不多。可那家公司愿意让她跟着做全套账，这正是她眼下最想学的。</p>
+<p>“那就去呗。”</p>
+<p>她没接话。过了一会儿，问了哥哥一句。</p>
+<p>“你能不能回去跟爸说，你也觉得我该去？”</p>
+<p>小周说，“刚才你跟我讲的那些，回去照着跟爸讲，不就行了？”</p>
+<p>“我讲了。爸说，路是你自己选的，以后别后悔。”</p>
+<p>也许她只是希望哥哥能帮她把话说清楚。也有一种可能，她想的是万一自己选错了，以后怎么面对父亲。</p>
+<p>假如她留在食品厂，三年以后，发现自己还是天天做着刚进厂时的那点事。哪天在家里说起这件事，她心里多少还有一句话。</p>
+<p>“当初是你们都让我留下来的。”</p>
+<p>假如她去了大城市，没过半年，公司关了门。拎着行李回到家，她也许还没进门，就已经替父亲把那句话想好了。</p>
+<p>“当初怎么劝你的？”</p>
+<p>同样一份工作没选好，后面要过的日子都得自己过。可想到有一天得向家里人交代，当初为什么这么选，两条路的分量就有点不一样了。</p>
+<p>心里觉得自己该去，是一件事。</p>
+<p>在饭桌上，当着全家人的面说“我想去”，又是一件事。</p>
+<p>第二天一早，给食品厂回电话，谢绝家门口那份工作，还得再下一个决心。</p>
+<p>有时候，一个人反复问你“换了你，你怎么选”，你以为他还有哪笔账没算明白。</p>
+<p>他等的可能就一句话。</p>
+<p>“我也觉得你可以去试试。”</p>
+</section>
+<section><h3 id="c10s4">四、出主意的人和你，算的是同一笔账吗？</h3>
+<p>有些时候，给你出主意的人，知道的情况一点都没错，账也算得比你仔细。</p>
+<p>小周的父亲就是这样。</p>
+<p>他特意骑车去了一趟食品厂，把门口招人的告示拍下来。又问了厂里几个熟人，哪天发工资，平时加不加班，食堂一顿饭多少钱，打听得清清楚楚。</p>
+<p>女儿周末回来，他甚至把家里那辆闲了两年的电动车送去换了电池。</p>
+<p>“骑到厂里十二分钟。我替你跑了一趟。”</p>
+<p>小周跟父亲说，“爸，我倒觉得她出去干两年也好。学点东西，将来再回来。”</p>
+<p>父亲说，“学会计在哪儿不能学？再说了……”</p>
+<p>他停了一下。</p>
+<p>“你一年也回不来几趟。她再一走，往后这张桌子就剩我跟你妈了。”</p>
+<p>这件事，父亲打听得再仔细，食品厂的招聘告示上也不会写。</p>
+<p>听完这句话，女儿完全可能愿意留下来。她也喜欢一推门就吃上热饭，喜欢吃完晚饭陪母亲出去走走。</p>
+<p>只是，这时候，她终于知道自己在两份工作之间，究竟还要比较什么。</p>
+<p>“这份工作更适合你。”</p>
+<p>“我希望你离我近一点。”</p>
+<p>这两句话，父亲说哪一句都是真心的。可要是只听见第一句，女儿可能一直以为，父亲那么坚持，是因为他更了解那家厂。</p>
+<p>父亲可以替她把那条路跑一遍，告诉她要骑十二分钟。</p>
+<p><strong>至于每天晚上能跟父母坐在一张桌子旁边吃饭，值得拿什么去换，这笔账，得由她自己算。</strong></p>
+</section>
+<section><h3 id="c10s5">五、每天查两小时资料，就算独立思考了吗？</h3>
+<p>有两个人，最近每天晚上都要花两个小时研究房价。</p>
+<p>一个刚买了房，一个刚卖了房。巧得很，买卖的就是同一套房子。</p>
+<p>他们都看成交记录，查附近的新楼盘，研究周围的学校、商场和交通。碰到两篇文章说法不一样，还会把里面的数字抄下来，自己验算一遍。</p>
+<p>要知道他们这两个小时各自在忙什么，有个简单的办法。看看他们在搜索框里打的第一行字。</p>
+<p>刚买房的那位在搜索框里敲下“为什么好地段的房子还会涨？”</p>
+<p>刚卖房的那位敲下“房价还要跌多久？”</p>
+<p>第一位认定自己买的房子地段好，连涨跌的方向也定了，只等别人来解释为什么。</p>
+<p>第二位更干脆，方向不用讨论了，剩下的是时间问题。</p>
+<p>一个月后，两人各收藏了五十篇文章。买房的没留一篇让自己担心买贵了的。卖房的把提到房价可能回升的都跳过去了。</p>
+<p>不妨请他们各自挑出一篇最有说服力的文章，交换着读一读。</p>
+<p>昨天晚上，他们花了两个小时才算明白的一张表，今天到了对方手里，五分钟就被挑出了毛病。</p>
+<p>“你怎么光看挂牌价，不看最后多少钱成交的？”</p>
+<p>“你拿去年的房子跟今年比，怎么不看看今年卖的都是多大的户型？”</p>
+<p>两个人挑毛病的本领都不差。可昨天夜里看自己那张表时，谁也没用上。</p>
+<p><strong>花两个小时替一个答案找理由，跟花两个小时看看这个答案站不站得住，是两回事。</strong></p>
+</section>
+<section><h3 id="c10s6">六、相信别人的判断，还算独立思考吗？</h3>
+<p>回到会上你拿出来的那张报价单。</p>
+<p>小周说，进货的运费算了两遍。你翻回第一页，进货价旁边果然写着“含运费”。</p>
+<p>你多问了一句。</p>
+<p>“他们包送到哪儿？”</p>
+<p>小周打电话给供货商，对方把原来的报价邮件重新发了一遍。你们找到其中一句。</p>
+<p>“以上价格已含从我厂送到贵公司仓库的运费。”</p>
+<p>你再看最后一行，列的也是从供货商的厂里送到你们仓库的运费。同一趟路，果然算了两遍。你把这一行删了。</p>
+<p>这笔运费，确实是小周先发现的。你没跟他争到底，最后还照他说的改了。</p>
+<p>假如邮件写的是“送到货运站”，从货运站到仓库还有三十公里，要自己找车，那最后一行就得留着。</p>
+<p><strong>你知道自己为什么同意小周，也知道哪一条情况变了，你就得改主意。</strong></p>
+<p>你信了仓库给的地址、供货商发的邮件，把自己的工夫花在了最能改变结论的那一句上。</p>
+<p>“包送到哪儿？”</p>
+<p><strong>一个人能说清自己为什么采纳别人的答案，也知道什么情况一变，就得重新考虑。这已经是在独立思考了。</strong></p>
+<p>还记得你为讨钱跑的那六趟路吗？后来有个朋友也要跟那位老相识合伙。你劝他别接，他却多问了一句。</p><p>“你们那时候，钱先到谁手里？”</p><p>他听进去了你吃过的亏，接下来要查的是，这回收钱的办法跟上回一不一样。他能省下你跑过的六趟路，又不必连你的结论也一块儿收下。</p></section>
+<details class="notes" id="notes10"><summary>研究注释与出处<span>第十章</span></summary><div class="notebody"><div><p>“独立思考”在本章里有一个具体的用法。一个人听取别人的意见后，能说清自己采纳它的依据，也知道什么情况值得重新考虑。正文用小周、两份工作和房屋买卖来说明这种判断，情节及数字均为举例。</p>
+<div><div class="tablebox"><table><thead><tr><th>正文主张</th><th>出处与证据类型</th><th>证据边界</th></tr></thead><tbody><tr><td>思考所需的努力会影响人们选择哪种做法</td><td><a href="https://pubmed.ncbi.nlm.nih.gov/20853993/" target="_blank" rel="noopener noreferrer">Kool 等（2010）</a>，六项行为实验</td><td>沿用第六章的研究。实验没有测量选择工作有多费力，也不能说明所有采纳建议的人都想省事。</td></tr><tr><td>人们选择信息时，有时偏爱与既有立场一致的材料</td><td><a href="https://pubmed.ncbi.nlm.nih.gov/19586162/" target="_blank" rel="noopener noreferrer">Hart 等（2009）</a>，元分析</td><td>总体倾向随动机和情境而变。单看一次搜索，无法断定一个人只想证明自己对。</td></tr><tr><td>人会偏向自己的立场来寻找、评估证据，一般智力较高也未必能避免</td><td><a href="https://www.psychologicalscience.org/journals/current-directions/0963721413480174/" target="_blank" rel="noopener noreferrer">Stanovich、West 与 Toplak（2013）</a>，研究综述</td><td>所综述的多种任务中，这种偏向与智力的关系较弱。不能推出人越聪明，偏向就越强。</td></tr><tr><td>预期要向别人解释自己的决定，可能影响判断过程和表达方式</td><td><a href="https://pubmed.ncbi.nlm.nih.gov/10087938/" target="_blank" rel="noopener noreferrer">Lerner 与 Tetlock（1999）</a>，研究综述</td><td>综述讨论不同问责条件怎样影响判断和表态。妹妹是否想让家人分担后悔，是故事里的一种猜测，研究没有直接检验这个家庭情境。</td></tr><tr><td>判断他人信息是否可靠时，可以分别考察对方的能力、意图和说法本身</td><td><a href="https://doi.org/10.1111/j.1468-0017.2010.01394.x" target="_blank" rel="noopener noreferrer">Sperber 等（2010）</a>，理论文章</td><td>出主意的人和听者在意的事情可能不同。这不等于对方有意误导，也无法替听者决定各种得失有多重要。</td></tr></tbody></table></div></div></div><a class="back" href="#c10">回到本章开头 ↑</a></div></details>
+<footer><a href="#toc">↑ 全书目录</a><a href="#p3">从众与借用他人的算力 →</a></footer>
+</article>
+<section id="p3" class="wrap part"><p class="eyebrow">第三篇</p><h2>认知外包</h2><h3>走一条没走过的路，能借谁的眼睛？</h3><p>有些事，你原本得亲自打听、比较、试一试。现在你可以借用别人已经摸清的情况，也可以把一部分活儿交给工具。这一篇，咱们把这种做法叫作“认知外包”。</p><p>朋友替你吃过一次亏。听他讲上十分钟，你也许就能省下好几个月的工夫。可要把他的经验用在自己身上，得先弄清楚，他当年碰上的事跟你今天这件事，究竟像在哪儿。</p><div class="steps"><a href="#c11"><small>11</small>人多的时候，先看谁真正探过路</a><a href="#c12"><small>12</small>从每箱都查到一句“老样子”</a><a href="#c13"><small>13</small>行家的经验在哪件事上管用</a><a href="#c14"><small>14</small>一碗面的功夫，分给了多少人</a><a href="#c15"><small>15</small>拿到答案以后，还要看得出漏了什么</a></div></section>
+<article id="c11" class="wrap"><header><a class="eyebrow" href="#p3">第三篇　认知外包</a><h2><span>第十一章</span>从众与借用他人的算力</h2></header>
+<section><h3 id="c11s1">一、别人一句话没说，你也能跟着改主意</h3>
+<p>还是那个来请教你的朋友。他已经跟那位老相识谈妥了合同。临签字，听说对方在找他以前，还找过三个人，三个人都没答应。</p><p>合同上的字一个没改，朋友却又把它拿起来看了一遍。</p><p>“他们三个，是不是知道点什么？”</p>
+<p>有时，光看别人怎么选，我们就会改主意。这是从众的一种情形。另有些时候，我们心里有数，只是当着大家的面，没把自己的答案说出来。</p></section>
+<section><h3 id="c11s2">二、为什么到了陌生的地方，吃饭喜欢挑人多的店？</h3>
+<p>中午，你从车站出来，街对面有两家小饭馆。</p>
+<p>隔着玻璃看过去，一家坐了七八桌，另一家只有老板坐在门口看手机。</p>
+<p>你进了人多的那一家。</p>
+<p>店里的人比你早来，说不定知道哪家好吃。</p>
+<p>坐下来没多久，旁边一桌站起来一个人，冲着厨房喊了一声。</p>
+<p>“老板，明天别忘了给我留条鱼。”</p>
+<p>刚才只知道这七八桌人选了这家店，说不定他们也跟你一样刚下车。这位客人已经吃过一顿，明天还愿意来。</p><p>用这本书的说法，你借了一点别人的算力。人家花了时间，做了比较，尝过了好坏。你从他最后的选择里，捡到了一点现成的经验。</p>
+<p>当然，你要是也点了那条鱼，上来一尝，辣得吃不下去，那位客人可没骗你。</p>
+<p>鱼他替你尝过了。辣不辣，还得问你自己的舌头。</p>
+</section>
+<section><h3 id="c11s3">三、心里明明不同意，为什么手也举起来了？</h3>
+<p>小周所在的公司准备换一家送货的车队。</p>
+<p>新车队报价便宜。会上，经理问大家，同意换的举一下手。</p>
+<p>你刚调来，没跟这两家车队打过交道。仓库的人举手了，管采购的人也举手了。你想，天天跟司机打交道的几个人都觉得行，那就换吧。</p>
+<p>你也举了手。</p>
+<p>再看坐在你旁边的小周。</p>
+<p>他上星期刚问过新车队，星期天能不能照常发车。对方说，周末的车得提前两天定。偏偏公司有个大客户，经常星期六晚上才报第二天要的货。</p>
+<p>他想把这件事提出来。抬头一看，桌子两边的手都举得差不多了。</p>
+<p>上回换包装，他多问了几句，散会以后就有人笑他，怎么一到你这儿，什么事都办不成了？</p>
+<p>他把手也举起来了。</p>
+<p>散了会，你问小周，新车队周末发车没问题吧？</p>
+<p>他说，有问题啊。</p>
+<p>“那你刚才怎么还同意？”</p>
+<p>“我看你们都同意了。”</p>
+<p>你有点冤。你刚才还特意往他那边看了一眼。见他最后也举了手，你心里就更有底了。</p>
+<p>咱们把这两只手放在一起看看。</p>
+<p>你举手的时候，心里的想法跟着别人变了。小周举手的时候，心里的想法一点儿也没变。他只是觉得，为了这件事再让人说一回，犯不上。</p>
+<p>还有人想得更远一点。大伙儿一块儿换，出了岔子，开会再商量。今天要是自己坚持把老车队留下来，往后老车队每误一次事，恐怕都得有人来找自己。</p>
+<p>同样是跟着大家走，有人想知道怎么走才对，有人已经看见了路上的坑，只是担心自己站出来要付多少代价。</p>
+<p>这两种情形一凑到一块儿，就出现了一件挺麻烦的事。</p>
+<p><strong>你想借小周的判断。恰恰在你最需要他那点消息的时候，他看了看你，把消息咽回去了。</strong></p>
+</section>
+<section><h3 id="c11s4">四、一百个人排队，究竟有多少人尝过？</h3>
+<p>再回到车站对面。</p>
+<p>饭馆门口刚排起队的时候，第一位客人是来等那条鱼的。第二位路过，看见有人等，就在后面站了一会儿。第三位从街对面过来，想的跟第二位差不多。</p>
+<p>等你走到门口，前面已经排了十个人。</p>
+<p>你挨个儿问。第一个人说，这家的鱼我吃过，好吃。</p>
+<p>后面九个人都说，看前面有人排。</p>
+<p>你是第十一个。即便只有排头那个人吃过，你也许仍愿意跟着他试一试。</p>
+<p>可这时候，第十二个人来了。</p>
+<p>你还没拿到菜单，这个人已经在数前面有多少人了。</p>
+<p>在他眼里，这家店又多了一个愿意等的客人。</p>
+<p><strong>你走进这支队伍，原本是想从别人那儿打听点消息。刚站进去，你自己就成了消息。</strong></p>
+<p>一项网上听歌的实验，把四十八首歌放在不同的人群里。有人只能看见歌名和乐队名，有人还能看见前面的人下载过多少次。能看见次数的人又随机分成八组，每组单独计数。</p>
+<p>好比把这条街复制了八遍，每条街上的人只能看见自己这边的队伍。</p>
+<p>原本就很受欢迎的歌，通常也差不到哪儿去。夹在中间的许多歌，到了不同的组，名次却能差得很远。研究者把下载次数直接排成榜单，热门和冷门之间的差距还拉大了。</p>
+<p>排在第一首的歌，你顺手就点开了。第四十六首，你连前奏都没听过。觉得第一首还不错，点了下载，第一首就又多了一票。</p>
+</section>
+<section><h3 id="c11s5">五、什么时候，大家的选择值得跟？</h3>
+<p>再回到那份合同。朋友在签字以前，找到了先前没答应合伙的三个人。</p><p>头一个就是当年跑过六趟路的你。你把月底分账的事讲了一遍。</p><p>第二个说，“我听说的也是这件事，所以没敢接。”</p><p>第三个说，“我倒没听说钱的事。我去他店里看过，手上还有两笔订单没交，哪来的人手接你这笔活儿？”</p><p>三个人都摇头。朋友记下了两件要查的事。钱由谁收，货能不能按时交。</p><p>第二个人复述了第一桩事。第三个人没跟他合伙过，倒提醒了这位朋友，哪怕客户肯分开付款，也得去车间走一趟。</p><p><strong>看多数人怎么选，先数数这些人各自知道多少新情况。</strong></p>
+<p>咱们再把换车队的那场会重开一遍。这回，先不忙着举手。主持人请每个人只说一件自己打听到的事。</p><p>轮到小周，他说起那通电话。</p><p>“我问过了，他们星期天临时派不出车。”</p>
+<p>这么一来，桌上就多了个办法。平常的货交给新车队，周末的急单先留给老车队。两边肯不肯接，还得分别去问。</p><p>刚才数举起来的手，小周那一票算在了赞成里。听他把话说完，大伙儿才借到了他真正知道的那点东西。</p></section>
+<details class="notes" id="notes11"><summary>研究注释与出处<span>第十一章</span></summary><div class="notebody"><p>“借用他人的算力”是本书对利用他人已有判断的一种比喻。正文把借助别人了解情况和顾虑别人如何看待自己分开讲，两种动机可能同时存在。除音乐市场研究外，人物、对话和排队过程均为举例。</p><div><div class="tablebox"><table>
+<thead>
+<tr>
+<th>正文主张</th>
+<th>出处与证据类型</th>
+<th>证据边界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>人可能把别人的判断当作信息，也可能为了符合别人的期待而改变表态</td>
+<td><a target="_blank" rel="noopener noreferrer" href="https://pubmed.ncbi.nlm.nih.gov/13286010/">Deutsch 与 Gerard（1955）</a>，经典实验</td>
+<td>这一区分有助于理解两种影响。仅凭举手无法认定某个人的动机。</td>
+</tr>
+<tr>
+<td>依次作选择时，后面的人有时会跟随前面的判断，自己的信息未必表现在行动上</td>
+<td><a target="_blank" rel="noopener noreferrer" href="https://ideas.repec.org/a/aea/aecrev/v87y1997i5p847-62.html">Anderson 与 Holt（1997）</a>，实验研究</td>
+<td>实验使用特定抽球规则和奖酬。饭馆的队伍是类比，不能据此推算现实中有多少人在跟随。</td>
+</tr>
+<tr>
+<td>看到前人的下载次数，可能改变流行程度的分布与可预测性</td>
+<td><a target="_blank" rel="noopener noreferrer" href="https://www.princeton.edu/~mjs3/salganik_dodds_watts06_full.pdf">Salganik、Dodds 与 Watts（2006）</a>，两次在线实验</td>
+<td>两次实验共14,341人，每次的社会影响条件各有八个独立组。研究以独立选择时的表现衡量受欢迎程度，不等同于艺术价值。正文中的第四十六名是举例。</td>
+</tr>
+</tbody>
+</table></div></div><a class="back" href="#c11">回到本章开头 ↑</a></div></details>
+<footer><a href="#toc">↑ 全书目录</a><a href="#c12">信任与验证成本 →</a></footer>
+</article>
+<article id="c12" class="wrap"><header><a class="eyebrow" href="#p3">第三篇　认知外包</a><h2><span>第十二章</span>信任与验证成本</h2></header>
+<section><h3 id="c12s1">一、假如你谁都不相信</h3>
+<p>假如你还不放心，又给新车队打了个电话。接电话的人也说，星期天临时派不出车。</p><p>这一遍，你核实了小周的话。接电话的人熟不熟悉周末的安排，你又得找谁核实？</p>
+<p>看看你今天已经放心交给别人的那些事。</p>
+<p>在楼下买了两个包子，你没跟着老板去进肉。坐电梯下楼，你没上楼顶看过机器。工资打进银行卡，你看了一眼余额，觉得数目对，就把手机收起来了。</p>
+<p>你甚至很难说清楚，早上那趟电梯，自己究竟信了谁。</p>
+<p>你不认识安装电梯的人，也没见过上一次来检修的师傅。可要等你把这些人的本事和当天干的活儿全都查个明白，早上那两个包子，恐怕得留到很久以后才能吃上了。</p>
+<p>我们平时说起信任，容易想起认识了多少年的朋友。</p>
+<p>其实，<strong>一个人每天的日子能照常过下去，要在许多从来没见过的人身上，放下不少心。</strong></p>
+</section>
+<section><h3 id="c12s2">二、说一句话只要几秒钟，核实它要多久？</h3>
+<p>你打算租房子，问房东离地铁站远不远。</p>
+<p>“走路五分钟。”</p>
+<p>房东一边下楼，一边就把这句话说完了。</p>
+<p>你为了核实这五分钟，星期六坐了四十分钟地铁，从车站出来，开着手机计时，一直走到那套房子的门口。</p>
+<p>十六分钟。</p>
+<p>你有点生气，打电话把房东叫了过来。他说，怎么会呢，我天天走，哪用得了那么久？</p>
+<p>两个人一起下楼，走了一遍。走到小区东门，他才掏出手机开始计时。</p>
+<p>房东从小区东门走到车站，确实只用了五分钟。你还得下楼、等电梯、穿过小区。两个人都说了真话，相差十一分钟。</p>
+<p>房东说这句话，花了几秒钟。你要弄清楚它究竟靠不靠谱，花了半个上午，还搭进去一笔车费。要是这套房子在外地，光是跑这一趟就够你折腾的了。</p>
+<p>为了弄清一件事是真是假、准不准、放到你这里管不管用，你额外花掉的这些工夫和钱，本书统称为<strong>验证成本</strong>。</p>
+<p>下回问房东，你会先问一句，“从哪儿开始算？”</p>
+<p>有些钱，恰恰花在弄明白自己该问什么上。</p>
+</section>
+<section><h3 id="c12s3">三、为什么合作了五年，一句话就能做成一笔生意？</h3>
+<p>开面馆的那对兄弟，头一回向厂里订外卖用的纸碗时，哥哥要了三种样品。</p>
+<p>倒上热汤，扣上盖子，装进袋子。弟弟骑着车，在外面转了二十分钟。回来把袋子往桌上一放，兄弟俩低下头，先看袋子底下有没有汤。</p>
+<p>试完样品，还得谈一箱多少只，盖子包不包括在里面，压坏了怎么算，最晚哪天能送到。</p>
+<p>第一笔生意，来来回回谈了一个星期。</p>
+<p>五年以后，哥哥有一天收摊，发现库房里只剩下两箱碗了，拿起手机给对方发了一条语音。</p>
+<p>“老样子，再来十箱。”</p>
+<p>对方回了个“好”。</p>
+<p>十箱碗的生意就做完了。</p>
+<p>那一星期的事都到哪儿去了？</p>
+<p>有些已经记在了厂里的订单上。面馆的名字一点开，尺寸、型号、送货地址都在。</p>
+<p>还有一些，订单上找不着。</p>
+<p>第三年，有批碗在路上压扁了两箱。哥哥拍了张照片发过去，对方没让他先把坏碗寄回去，第二天补货的车就到了。</p>
+<p>有一回，面馆月底忙，弟弟忘了打款。厂里提醒了一声，十分钟以后钱就到了账。</p>
+<p>头一次遇到这种事，双方都不知道对方会怎么处理。过了五年，彼此心里都有了数。</p>
+<p>这时候再回头看，“老样子”三个字能说得这么轻松，靠的是两样东西。</p>
+<p>双方都知道，过去是怎么做的。</p>
+<p>双方也都相信，这一回还会照着做。万一出了岔子，有人肯管。</p>
+<p>信任能值多少钱？咱们换个地方看一看。</p>
+<p>有几位研究者找来一位在网上卖老明信片的商家。他经营了很久，积累了很好的信誉。研究者把条件相近的成批明信片配成一对一对，一批用他的老账号卖，另一批用新账号卖。背后经营这些账号的，都是这位商家。</p>
+<p>同一个人卖东西，换个新账号，买家愿意出的价钱就低了些。</p><p>明信片还在，老账号上那一笔笔好评，新账号可带不走。</p></section>
+<section><h3 id="c12s4">四、头一回做生意，能不能也省点事？</h3>
+<p>假如有一天，给面馆供货的纸碗厂关了门。</p>
+<p>哥哥找到一家新厂。两边从来没有打过交道，难道非得再花五年，才能放心做生意？</p>
+<p>新厂的业务员过来，问他以前用哪种碗。</p>
+<p>哥哥从柜台底下拿出一只，连盖子一块儿递给他。业务员翻过来看了看，又带回厂里试了一遍，第二天拿来两套样品。双方挑定一种，各留一套，在箱子上写好型号。</p>
+<p>弟弟把第一批货的数量、交期、验收办法和不合格怎么处理，写进了订单。</p>
+<p>现在，请你想一想，那两只留下来的碗有什么用？</p>
+<p>一个月以后，送来的碗盖不紧。厂里说，你当初挑的就是这一款。</p>
+<p>要是手里什么也没留，两边得先争半天，上个月各自说过什么。</p>
+<p>现在，把新送来的碗跟上个月留下的样品摆到一起，换着试试盖子，至少知道接下来该查哪儿了。</p>
+<p>日常生活中，有很多安排都在帮我们省这样的工夫。</p>
+<div class="tablebox"><table>
+<thead>
+<tr>
+<th>手里多了什么</th>
+<th>原先得自己做的什么事，有了着落</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>双方留的样品</td>
+<td>出了分歧，有件东西可以拿来比较</td>
+</tr>
+<tr>
+<td>写清楚的合同</td>
+<td>当初答应过什么、出了问题谁负责，有地方可查</td>
+</tr>
+<tr>
+<td>可以追溯的交易记录</td>
+<td>想了解一个陌生卖家，可以先看看他过去怎样处理退换货</td>
+</tr>
+<tr>
+<td>对应具体产品和批次的检测报告</td>
+<td>有些自己做不了的检查，可以先看别人检过什么、结果如何</td>
+</tr>
+</tbody>
+</table></div>
+<p>你买一件熟悉品牌的东西，也是在借过去的经验。哪怕买完以后出了问题，至少你还知道该去找谁。</p>
+<p>当然，报告检的是哪一批，评价是谁写的，贴着老牌子的产品有没有换过做法，都还有可能出岔子。</p>
+<p>这么一看，验证的工夫有时被省掉了，有时是转给了更有条件做这件事的人。还有些工夫，只要在前面多花一点，后面许多人就能少花一点。</p>
+</section>
+<section><h3 id="c12s5">五、建立信任用了五年，毁掉它要多久？</h3>
+<p>刚才咱们假定老厂关了门。现在回到哥哥说“老样子，再来十箱”的那天。老厂还开着，这十箱碗也准时送到了。</p><p>伙计拆开一箱纸碗，顺手拿了一摞放进柜台，发现比过去矮了一截。</p><p>一数，四十五只。袋子上印着五十只。</p>
+<p>弟弟又拆了几箱，都少。找去厂里，才知道厂里为了压低成本，已经让人改了装袋的数量，给面馆结账却还按原来的数算。</p>
+<p>厂里同意把这批少的碗补齐。</p>
+<p>弟弟翻出上个月的单子。哥哥想了半天，想不起上回亲手数一包碗，究竟是哪一年的事了。</p>
+<p>过去五年里让兄弟俩省了许多事的那句话，忽然成了个麻烦。</p>
+<p>老样子。</p>
+<p>到底从哪一天起，已经不是老样子了？</p>
+<p>更麻烦的还有明天。就算厂里换了负责人，价格也便宜了，往后每来一车货，店里总得有人放下手上的活儿，拆箱、清点、拍照、核对。要是换一家，又得重新试样、谈价、试着合作。</p>
+<p>有些买卖，赔得出少装的那几只碗，却很难赔得起以后每一回收货，别人都得多花的那份工夫。</p>
+<p>这一次，兄弟俩决定换个供货商。他们照前面说的办法留了样品，又跟新厂约好，每批货都留着批号。送货时店里临时挑几包数一数。碰上不对的，再扩大范围查。</p><p>这点工夫他们愿意花。哪一批有问题，至少还有地方往回找。</p>
+<p>过了一阵子，伙计问了弟弟一个问题。</p>
+<p>“每包五十只，我会数。可厂里说这回换了种纸，薄一点，装热汤照样能用。这个我怎么看？”</p>
+<p>弟弟捏了捏碗沿，也拿不准。</p>
+<p>有些事，你肯花时间，一只一只数，总能数明白。另一些事，就算把十箱碗全拆开摆在你面前，你也看不出来。</p>
+<p>弟弟把一只新碗连着盖子装进包里，打算请个懂行的人看看。</p><p>信得过一家厂，十箱碗送来，能省下挨包清点的工夫。留住样品和批号，哪天心里犯了嘀咕，还知道从哪儿查起。</p></section>
+<details class="notes" id="notes12"><summary>研究注释与出处<span>第十二章</span></summary><div class="notebody"><p>本章把日常判断中为查明情况所花的工夫统称为“验证成本”。经济学中的交易成本还包括协商、监督和执行等开销。纸碗、租房和车队均为举例，抽查情节用来说明保留核查途径的意义。</p><div><div class="tablebox"><table>
+<thead>
+<tr>
+<th>正文主张</th>
+<th>出处与证据类型</th>
+<th>证据边界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>合作伙伴被认为更可信时，交易成本可能较低，信息分享也更多</td>
+<td><a target="_blank" rel="noopener noreferrer" href="https://doi.org/10.1287/orsc.14.1.57.12806">Dyer 与 Chu（2003）</a>，企业关系实证研究</td>
+<td>研究考察美国、日本和韩国的344组汽车厂商与供应商关系。行业样本不能用来估算一家面馆能省多少钱。</td>
+</tr>
+<tr>
+<td>已经建立的卖家信誉会影响买家愿意支付的价格</td>
+<td><a target="_blank" rel="noopener noreferrer" href="https://presnick.people.si.umich.edu/papers/postcards/PostcardsFinalPrePub.pdf">Resnick 等（2006）</a>，网上拍卖对照实验，作者稿</td>
+<td>8.1%是该实验估算的支付意愿差额相对于售价的比例。实验使用配对的老明信片，无法把差额全部归给节省验证的时间。</td>
+</tr>
+
+</tbody>
+</table></div></div><a class="back" href="#c12">回到本章开头 ↑</a></div></details>
+<footer><a href="#toc">↑ 全书目录</a><a href="#c13">权威与判断权的外包 →</a></footer>
+</article>
+<article id="c13" class="wrap"><header><a class="eyebrow" href="#p3">第三篇　认知外包</a><h2><span>第十三章</span>权威与判断权的外包</h2></header>
+<section><h3 id="c13s1">一、同一句话，换个人说，你怎么就信了？</h3>
+<p>弟弟把那只新纸碗带到了饭桌上。</p>
+<p>有人拿起来看了看。</p>
+<p>“这个碗，光捏碗沿没用。你把前后两批的盖子也拿来看看。”</p>
+<p>说这话的人，就坐在靠门那把椅子上，是今晚来给大家送酒的。你肯为他这句话，专门跑回店里取几只盖子吗？</p>
+<p>再补一句。这个人是替他女儿过来送酒的。他自己在纸制品厂干了二十年，过去天天跟来退货的客户打交道。</p>
+<p>这时候，弟弟已经在掏钥匙了。</p>
+<p>从头到尾，那个人只说过一句跟碗有关的话。后来多出来的消息，全都跟他这个人有关。</p>
+<p>这二十年，让他见过许多纸碗漏汤的情形。桌上这只碗哪儿值得多看一眼，他很可能比你清楚。</p>
+<p>我们把一个人说的话听得格外重，往往因为相信他在这件事上比自己更有判断力。这就给了他在这件事上的权威。</p>
+<p>原本得自己琢磨的事，有一部分你愿意听他的，照他指的地方去查。这就是判断权的外包。先说清楚肯把哪一件事交给他，后面才知道该听到哪儿。</p></section>
+<section><h3 id="c13s2">二、请教一个行家，究竟借来了什么？</h3>
+<p>弟弟把旧碗和两种盖子带了回来，老师傅把它们摆在桌上。</p>
+<p>“你们上次试，怎么试的？”</p>
+<p>“拿送来的新盖，扣到新碗上，挺紧。”</p>
+<p>“库房里还剩多少老盖子？”</p>
+<p>“两大箱。碗用得快，有些客人端着就走了，没要盖。”</p>
+<p>“那明天早上，伙计用哪一箱？”</p>
+<p>弟弟没说话。他拿了只老盖子，往新碗上一扣，一边扣上了，另一边翘起来一点。</p>
+<p>原先他们想的是，新买来的这一套好不好用。</p>
+<p>老师傅多想到了一件事。新货进了店，旧货可没答应当天就走。</p>
+<p>他过去接过一次退货电话，客户说，一箱里有的盖得住，有的盖不住。厂里用自己留的样品试，怎么试都好好的。后来跑到人家店里，见柜台下两摞盖子混着放，才弄清楚是怎么回事。</p>
+<p>这一回，他连面馆的门都没进，就想起了那两摞盖子。</p>
+<p>第八章里，经验丰富的面馆老板听见“一百份面全卖完了”，会多问一句，几点卖完的？</p>
+<p>现在，弟弟请了个行家来，自己头一回换碗，就有机会问出一个吃过几次亏的人才想得到的问题。</p>
+<p>这就是把一部分判断交给行家的好处。过去几十年里，成百上千件小事陆续教会了他，碰上今天这种情况，先看哪儿。</p>
+<p>有些事情，他告诉你看哪儿，你自己一试就明白了。至于换过的纸究竟有什么不同，适不适合长时间盛热汤，他看了一眼包装。</p>
+<p>“这个得看材料和相应的检测结果。我过去管的是尺寸和配套，这个你得另外找人问。”</p>
+<p>他只替弟弟弄清了一件事。</p>
+<p>有意思的是，听他这么说完，弟弟以后再碰到碗盖的问题，反倒更愿意去找他了。</p>
+</section>
+<section><h3 id="c13s3">三、开了四十家店的人，说这里能开店，你听不听？</h3>
+<p>有一天，朋友领你去看一间空铺子。</p>
+<p>你们在门口站了十分钟，拿不定主意。朋友告诉你，昨天有个开了四十家餐馆的人来过，看完说这地方能开。</p>
+<p>你马上问，他怎么说的？</p>
+<p>朋友给他打了个电话，开了免提。</p>
+<p>“后门能卸货，厨房有地方放，楼上那几栋写字楼，中午下来吃饭的人也够。我们有两家店，跟这儿差不多。”</p>
+<p>他说的这几样，你都记了下来。尤其是后门。你刚才光顾着看门口过了多少人，连楼后面还有条路都不知道。</p>
+<p>接着他又说，这一片的商铺，能买就别租。过几年，你光靠铺子升值就赚回来了。</p>
+<p>你在本子上写到一半，停住了。</p>
+<p>前面那几句话，你知道该拿哪四十家店去衡量。后面这句话呢？</p>
+<p>你问了问。他那四十家店，三十九家是租的。唯一买下来的那一间，是他父亲早年买的。</p>
+<p>他对铺子升值的判断当然也可能对。只是刚才让你那么看重他的那条消息，到了这里，能帮上多少忙？</p>
+<p>平常我们介绍一个人，很少把他懂的那一小块地方说得那么细。</p>
+<p>说他是做餐饮的，后来成了做生意的高手。再后来，人家请他去给年轻人讲，什么样的人值得结婚，孩子该读什么专业。</p>
+<p>那四十家店，一家也没增加。它们能替他说上话的地方，倒是越来越多了。</p>
+<p><strong>一个人的本事有它管用的范围。我们给他的那份信任，有时会走得比他的本事远得多。</strong></p>
+</section>
+<section><h3 id="c13s4">四、为什么我们喜欢听把话说满的人？</h3>
+<p>假如那间铺子你真看上了，房东催你今晚给个准话。你找了两位开过店的朋友来看。</p>
+<p>头一位说，能做。我明天就敢签。</p>
+<p>第二位说，先等一等。写字楼里有多少人中午下来吃，得分清楚。今天是星期三，你看看星期一和星期五，这几栋楼还有多少人来上班。再问问物业，楼里那块围起来的地方，是不是要开食堂。</p>
+<p>这两个人走了以后，你更想给谁回电话？</p>
+<p>假如做生意的是朋友，你在旁边出主意，大概还肯提醒他，第二个人说的几件事，最好去问问。</p>
+<p>可今天，房东等的是你的电话。你已经跑了一个月，家里人天天问，铺子到底定了没有。明天还得上班。</p>
+<p>头一位朋友那句“我明天就敢签”，可真让人松了一口气。</p>
+<p>第二位朋友走了，倒给你留下三件活儿。</p>
+<p>几项实验请大学生比较两位虚构的投资顾问。一位说自己有多大把握，跟后来猜中的次数大致相称。另一位话说得更满，实际却没那么准。三次实验里，参加者总体上都更偏爱后一位。</p>
+<p>你花了这么多工夫找行家，盼着他帮你把问题想清楚。等得久了，心里可能又多了一个愿望。</p>
+<p><strong>求你帮我把这件事想完吧。</strong></p>
+<p>这两个愿望平常挨得很近。直到有人告诉你，这事还缺一条要紧的消息，今天恐怕想不完，你才有机会分清，自己眼下更想要哪一个。</p>
+<p>当然，痛快话也有痛快话的道理。那位老师傅扣了两回盖子，告诉你这两批不能混用，何必非让他再说半天“也不一定”？</p>
+<p>他有多大把握，最好连着另一件事一起听。他凭什么有这么大的把握？</p>
+</section>
+<section><h3 id="c13s5">五、装修房子，哪一笔账得留给自己？</h3>
+<p>你请了两位设计师来改房子。</p>
+<p>第一位说，客厅别再隔了。家里人多的时候，放张大桌子，一家人坐在一起吃饭，多好。</p>
+<p>第二位说，靠窗隔一间小书房。家里有人在家办公，关上门，客厅里看电视也不碍事。</p>
+<p>两个人都看过图纸，尺寸也量得一样准。你还想再请第三位来，看看前两位究竟谁说得对。</p>
+<p>这时候，小孩抱着一摞作业本，从饭桌这头挪到了那头。</p>
+<p>菜端上来了，他又抱着本子站起来，问了一句。</p>
+<p>“我今天放哪儿写？”</p>
+<p>你忽然想起，去年那张桌子坐满过三回。孩子吃晚饭前抱着作业本找地方，倒是大半个学期了。</p>
+<p>也有人家正好相反。孩子早就搬出去住了。老两口一到星期天，七八个人回来吃饭。看房子的时候，他们专门带了把卷尺，量的就是那张圆桌摆不摆得下。</p>
+<p>设计师会告诉你，隔出书房以后还能放多大的桌子，窗户怎么开，工程得花多少钱。你跟他聊得越细，他也越能帮你想出两全的做法。</p>
+<p>可要是地方实在不够，两样只能留一样，决定这张桌子去留的那个人，可能是全家最不会看图纸的那一个。</p>
+<p>两家人最后请的是同一位设计师。</p><p>他在一张图上画了靠窗的书桌，在另一张图上画了一张坐得下八个人的圆桌。</p><p>桌子离墙多远，椅子才拉得开，两家都信他的。至于该给哪张桌子腾地方，得问每天在这屋里过日子的人。</p></section>
+<details class="notes" id="notes13"><summary>研究注释与出处<span>第十三章</span></summary><div class="notebody"><p>本章把“权威”用于他人在某件事上的判断为何更有分量。纸碗、店铺、装修均为设想。碗盖能否配套与材料是否适用是两个独立问题，故事里的试扣只能说明前者。</p><div><div class="tablebox"><table>
+<thead>
+<tr>
+<th>正文主张</th>
+<th>出处与证据类型</th>
+<th>证据边界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>有规律可学、能够获得有效反馈的环境，更有利于形成可靠的专业直觉</td>
+<td><a target="_blank" rel="noopener noreferrer" href="https://doi.org/10.1037/a0016755">Kahneman 与 Klein（2009）</a>，理论综述</td>
+<td>沿用第八章。熟悉某类问题不能保证跨领域判断同样可靠。</td>
+</tr>
+<tr>
+<td>表达得更有把握，有时会增加意见被采纳的机会</td>
+<td><a target="_blank" rel="noopener noreferrer" href="https://onlinelibrary.wiley.com/doi/10.1002/bdm.460">Price 与 Stone（2004）</a>，三项实验</td>
+<td>大学生评价虚构顾问的概率判断。正文把想尽快结束纠结作为一种可能的解释，实验没有直接检验这种动机。</td>
+</tr>
+
+</tbody>
+</table></div></div><a class="back" href="#c13">回到本章开头 ↑</a></div></details>
+<footer><a href="#toc">↑ 全书目录</a><a href="#c14">社会分工与分布式计算 →</a></footer>
+</article>
+<article id="c14" class="wrap"><header><a class="eyebrow" href="#p3">第三篇　认知外包</a><h2><span>第十四章</span>社会分工与分布式计算</h2></header>
+<section><h3 id="c14s1">一、你说自己会做饭，谁替你做了那把刀？</h3>
+<p>搬家头一天，朋友问你会不会做饭。你说会，转身进了厨房。</p>
+<p>把刀洗干净，切好菜，拧开燃气灶。要是从铁矿石开始，先给自己打把菜刀，这顿饭什么时候吃得上，可就难说了。</p>
+<p>你说“我会做饭”的时候，根本没想过自己会不会炼铁。你很有把握，早有人把这一步做好了。</p>
+</section>
+<section><h3 id="c14s2">二、一碗牛肉面，背后有多少人在动脑子？</h3>
+<p>你到楼下面馆，要了一碗牛肉面。哥哥揭开锅盖，伙计往锅里下面。咱们趁这几分钟，往回走一走。</p>
+<p>柜台后面靠墙放着几袋面粉。</p>
+<p>你问哥哥，面粉厂怎么把小麦磨成粉的？</p>
+<p>他去过厂里，大致知道。可要问磨粉机里那两根辊子该隔多远，他就说不上来了。</p>
+<p>你再去问厂里调机器的师傅。他能给你讲半天，一批麦子换了，机器该怎么调。可要问地里这茬麦子当初为什么选这个品种，哪块地该晚几天播，他会让你去问种麦子的人。</p>
+<p>顺着面粉往回走，能走到种子、农机、肥料。顺着锅里那几片牛肉走，又是另一群人。就连那只装面的纸碗，咱们前两章已经碰上了做碗的、做盖的、送货的，还有一个专门处理退货的老师傅。</p>
+<p>这里面有些活儿，你给哥哥添两双手，他照样干不了。得有人花许多年，把其中一件事琢磨明白。</p>
+<p>再往回走一趟。这回，请那位调磨粉机的师傅站到灶台前来。</p>
+<p>十二点刚过，十七八位客人的面等着下锅。有两碗要硬一点，有一碗不要葱，外卖骑手催着要走，下一锅水还没开。先下哪几碗？</p>
+<p>这回轮到他请教伙计了。</p>
+<p>咱们平常讲分工，最容易看到的是，有人种地，有人磨面，有人做饭。</p>
+<p>还有一层分工，隔着柜台看不见。</p>
+<p>每个人都有一小块地方要拿主意。什么时候播种，机器怎么调，哪一锅面先下。这些判断散落在许许多多的人手里，最后合到了一碗面里。</p>
+<p>计算机里有个说法，叫分布式计算。一件大事，可以拆开交给许多台机器分别处理，再把各处的结果合起来用。</p>
+<p>借这个说法来看一碗面，有一点尤其有意思。</p>
+<p>种麦子的人今年换了个品种，可能压根儿没想到你。调机器的师傅把这批面粉磨好时，你甚至还没决定今天早上吃什么。</p>
+<p>等你说出“来一碗牛肉面”，为了做成这碗面需要拿的许多主意，早就有人替你拿过了。</p>
+</section>
+<section><h3 id="c14s3">三、做一碗面用不着大家开会，为什么一家公司却天天开会？</h3>
+<p>面馆老板跟种麦子的人，这辈子可能一次面也没见过。</p>
+<p>他们怎么配合得这么好？</p>
+<p>你听听哥哥平常是怎么订面粉的。</p>
+<p>“还是上回那个型号，二十五公斤一袋，来四袋，明早九点前送到。”</p>
+<p>两边把价钱一对，这事就算说完了。</p>
+<p>至于厂里明早谁上班，用哪台机器，路上哪辆车顺道把这四袋面送过来，哥哥用不着知道。厂里也用不着知道，明天店里要卖多少碗牛肉面，多少碗鸡蛋面。</p>
+<p>中间那一袋面粉，把两边需要商量的事情缩到了很少几样。</p>
+<p>为了让同一个型号的面粉今天和下个月用起来差不多，厂里得安排人检验、调配。包装上那几行字能让人放心用，背后也有人花了许多工夫。只不过，这些事做妥了，送到几百家店，就用不着跟几百位老板各商量一遍。</p>
+<p>现在，咱们只把这笔生意改一点。</p>
+<p>附近一家单位来电话，想从下周开始，每天中午订一百份面，十二点整送到。问哥哥能不能便宜两块钱。</p>
+<p>这回有意思了。哥哥跟种麦子的人不用商量，跟同一个店里天天见面的几个人，倒从下午两点商量到了四点。</p>
+<p>负责接单的伙计说，每天多卖一百份，便宜两块也划算。</p>
+<p>后厨师傅问，十一点半到十二点，店里那些客人的面，谁来下？</p>
+<p>送货的说，十二点送到，十一点四十就得装完车。第一碗面几点出锅？到了那边还能不能吃？</p>
+<p>弟弟又问了一句，对方月底一起结账，头一个月多出来的肉钱、面钱、工钱，店里拿不拿得出来？</p>
+<p>你要是只听他们一个一个说，每个人手上的账都算得挺明白。</p>
+<p>合在一起，麻烦就出来了。</p>
+<p>接单的伙计可以把送达时间往前答应十分钟。为了兑现这十分钟，后厨可能得多买一口锅，送货的人得多跑一趟，堂食的客人还可能多等一刻钟。</p>
+<p>换成大一点的公司，要是接单的奖金只看卖了多少份，后厨的奖金却要看有多少客人嫌等得久，两个人恐怕还得多商量一会儿。</p>
+<p>多一个人，多一双手。可他几点接单、谁来改数、改完通知谁，都得安排。分工能省掉多少工夫，还得扣掉彼此协调花的工夫。</p>
+<p>一起干久了，单子上有个数不对，大家都知道该找谁。眼下最熟悉这件事的人要是走了呢？</p>
+</section>
+<section><h3 id="c14s4">四、人走了，他琢磨出来的办法能不能留下来？</h3>
+<p>那一百份面，兄弟俩没有当天下决定。</p>
+<p>他们先跟对方商量，挑一天，试送二十份。汤和面分开装。弟弟请负责分餐的人帮个忙，把第一份和最后一份各是几点发出去的，记在一张便条上。</p>
+<p>头一回，车准点到了收货处。弟弟跟着送餐的人往里走，这才发现，还得绕过两栋楼，再挨层分送。等最后一份面递出去，已经十二点二十了。</p>
+<p>第二回，他们试着按楼层分箱，在外面写上几楼、多少份、谁下来拿。到了门口，几个人各提一箱就走。最后一份比上回早到了十几分钟。</p>
+<p>后来，他们接下了这笔生意。伙计在订餐本上添了一行。</p>
+<p>“车到以后，还要走多远？”</p>
+<p>过了两年，伙计离开面馆，回老家去了。</p>
+<p>新人来接班，头一回碰见大笔订餐，顺着本子问到这一行。对方说，我们在院子最里面，车开不进来。新人一听，就跟人家约好了在哪儿接，谁来拿。</p>
+<p>他上班才三天。两年前那二十份面，他一份也没送过。</p>
+<p>最早跑那趟路的伙计已经走了。他花在路上的那段时间，新人还能接着用。</p>
+<p>你把订餐本翻到第一页，也许是一本印好的普通单据。上面那些你从来没觉得稀奇的格子，日期、数量、地址、联系人，最初又是哪些人在什么地方吃过亏，才想到要添上去的？</p>
+<p>有些办法留在一张单子上。有些留在图纸、书、工具和程序里。还有些留在师傅带徒弟时，那句“你过来，看看我是怎么做的”里面。</p>
+<p>有了分工，同一天里，千千万万的人可以各想一件事。能把想明白的办法留下来，后来的人才有机会从那一步接着往下走。</p>
+</section>
+<details class="notes" id="notes14"><summary>研究注释与出处<span>第十四章</span></summary><div class="notebody"><p>“分布式计算”在本章只取分散完成、彼此配合这一层含义。社会成员有各自的目标，会协商、竞争和改变做法。面馆、团餐与订餐本都是举例。</p><div><div class="tablebox"><table>
+<thead>
+<tr>
+<th>正文主张</th>
+<th>出处与证据类型</th>
+<th>证据边界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>专业分工可以提高效率，协调各项工作的成本也会限制分工</td>
+<td><a target="_blank" rel="noopener noreferrer" href="https://doi.org/10.2307/2118383">Becker 与 Murphy（1992）</a>，经济学理论研究</td>
+<td>面粉与团餐用于说明交接条件的差异，不能据此推断某种公司规模最合适。</td>
+</tr>
+
+<tr>
+<td>后来者可以利用前人留下的做法和成果，在连续传递中积累改进</td>
+<td><a target="_blank" rel="noopener noreferrer" href="https://pubmed.ncbi.nlm.nih.gov/19891752/">Caldwell 与 Millen（2009）</a>，纸飞机实验</td>
+<td>研究比较观察动作、参考成品和接受指导等学习条件。实验只涉及特定任务，不能涵盖文明积累的全部过程。</td>
+</tr>
+</tbody>
+</table></div></div><a class="back" href="#c14">回到本章开头 ↑</a></div></details>
+<footer><a href="#toc">↑ 全书目录</a><a href="#c15">AI 与人类能力的边界 →</a></footer>
+</article>
+<article id="c15" class="wrap"><header><a class="eyebrow" href="#p3">第三篇　认知外包</a><h2><span>第十五章</span>AI 与人类能力的边界</h2></header>
+<section><h3 id="c15s1">一、能把事情做出来，跟自己会做，差在哪儿？</h3>
+<p>兄弟俩开着两家店，又常年给附近的单位送团餐。单子一年比一年多，弟弟早把订餐的日期、份数、送达时间都记进了电脑。</p><p>弟弟请 AI 帮忙，把面馆这两年的团餐记录整理成一份交接说明。屏幕上写着，头一回试送，十二点整，准时送达。</p>
+<p>这四个字让他想起了最后一个拿到面的人。</p>
+<p>“我十二点半就得回去接班。你们能不能给我留点吃饭的工夫？”</p>
+<p>车是十二点到的。最后那份面递到手里，已经十二点二十。这个时间当年记在一张便条上，没进订餐本。</p>
+<p>他把当年的事讲给 AI，问以后该怎么记。它建议添两栏，最后一份饭几点交到手里，下一班几点开工。</p>
+<p><strong>机器能帮你发现表里缺了一栏。那天究竟几点吃上饭，光靠旧表，谁也补不回来。</strong></p>
+<p>这里就能看见一道边界。AI 可以根据已有的记录帮你推想遗漏了什么。要知道那天实际发生了什么，还得找当时留下的凭据。</p><p>弟弟觉得有用，又让它照着旧表做一张新的，顺便把送餐的注意事项整理成一页，给新伙计看。</p>
+<p>哥哥从旁边经过，瞧了一眼。</p>
+<p>“你问问它，能不能给咱们写个订餐的东西。客人在手机上填完，一楼几份，二楼几份，厨房这边直接出张单子。省得你天天晚上抄。”</p>
+<p>那天下午，弟弟做出了一个能填、能点的订餐页面。客人改了人数，厨房能不能及时收到，手快点了两回会不会出两份单，还得一项项试。</p>
+<p>查记录、改表格、写交接说明、做订餐页面。昨天要是问弟弟会不会干这些活儿，他有几样恐怕会摇头。今天关店时再问，他想了想。</p>
+<p>“你是问我会不会，还是问我能不能给你弄出来？”</p>
+</section>
+<section><h3 id="c15s2">二、从纸笔到人工智能，我们把哪些事交了出去？</h3>
+<p>过去想知道给哪家单位送饭最挣钱，你得先决定怎么算。今天可以把问题直接交给能分析表格的 AI。它还可能反问一句，“送餐用的是店里自己的车吗？账里怎么没看见运费？”</p>
+<div class="tablebox"><table>
+<thead>
+<tr>
+<th>你手里的工具</th>
+<th>拿面馆这笔账来说，它能帮上什么忙</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>纸笔</td>
+<td>记下今天收了多少钱，免得明天忘了</td>
+</tr>
+<tr>
+<td>计算器</td>
+<td>按你选好的算法，把数算出来</td>
+</tr>
+<tr>
+<td>电子表格</td>
+<td>你把算式设好，以后添一行订单，就能跟着重算</td>
+</tr>
+<tr>
+<td>AI</td>
+<td>你先说想弄清楚什么，它可以帮你想一套算法，也可能提醒你还缺什么</td>
+</tr>
+</tbody>
+</table></div>
+<p>两位研究者请四百五十三名专业人士完成跟各自职业有关的写作任务。随机分出的一部分人可以使用ChatGPT。在这项实验里，使用工具的一组平均少花了约四成时间，交出来的文字，平均质量评分也更高。</p>
+<p>要是你平常得花一个小时写封信，现在三十几分钟就能写好，省下的这段时间，你当天下午就能用。</p>
+<p>可要是这封信里有一句，“从下月起，每份午餐降价两元”，省下来的二十几分钟，够不够你弄清楚这两块钱能不能降？</p>
+</section>
+<section><h3 id="c15s3">三、问的是同一个 AI，为什么两个人得到的帮助差那么多？</h3>
+<p>老店有两天的午市记录，星期二和星期五都备了一百份，卖了一百份。</p>
+<p>头一个人问，“把这两天的销售情况整理一下。”</p>
+<p>机器说，两天各售出一百份，售完率都是百分之百。算得很准。</p>
+<p>第二个人问，“假如星期五有一百五十个人想吃，我这张表会跟现在有什么不同？”</p>
+<p>一处也没有。</p>
+<p>第二个人接着问，“那我明天得多记些什么，才能知道自己少做了多少生意？”</p>
+<p>问到这里，哪怕机器没见过那两页旧账，也有机会帮他想到，记下几点卖完，有多少人进来问过，偶尔多备几份试试。</p>
+<p>没开过店的人也可以直接请它挑毛病，“这张表上，哪些事根本看不出来？”</p>
+<p><strong>你懂得越多，越能告诉它哪儿值得往下查。你还不懂的时候，也可以请它帮你找出第一件值得去弄懂的事。</strong></p>
+<p>至于那个星期五，是不是附近哪家厂的食堂停了伙，问到最后，还得有人走出去，把食堂门口那张通知带回来。</p></section>
+<section><h3 id="c15s4">四、事情交给 AI 做了，经验留给了谁？</h3>
+<p>再来看两个刚学备料的伙计。店里有个工具，能根据过去的记录，建议明天该备多少份。</p>
+<p>这天早晨，屏幕上写着九十五份。两个伙计照着备了九十五份。</p>
+<p>到了晚上，剩下十五份。第一个伙计把十五填进去，收拾东西下班了。</p>
+<p>第二个伙计在早上看屏幕之前，自己先猜了一回。他猜七十份。</p>
+<p>这一天只卖了八十份。</p>
+<p>第二个伙计挺好奇。自己少算了十份，机器多算了十五份。两边的估计为什么差了整整二十五份？</p>
+<p>他把这星期的订单翻了一遍，发现自己漏了附近诊所订的十份午饭。再去问哥哥，才知道过去每周都有的一笔十五份的订餐，这星期刚停，电脑里的旧记录还在，新消息却没人填进去。</p>
+<p>同一锅面，剩下同样的十五份。第二天要是电脑打不开，两个伙计手里能拿来做决定的东西，已经不一样了。</p>
+<p>一项高中数学课堂研究也把两次表现分开看。平时练习，有 AI 帮忙的学生做得更好。拿走工具独立考试，先前用普通对话式 AI 的那组，平均成绩反而低于一直独立练习的那组。另一组用的工具主要给提示，留着步骤让学生自己做，这种不利影响就小得多。</p>
+<p>今天有它帮忙，你能做成什么？明天换一道题，你自己还能做多少？</p>
+<p>有些本事，我很乐意一辈子都借着用。店里那张订餐表，字体怎么换，格子怎么画，我过两个月又忘了，也没什么可惜。</p>
+<p>可要是以后每天都得由我决定备多少份面，我就有点舍不得把“昨天怎么会多出十五份”也顺手交出去。</p>
+<p><strong>那十五份面已经剩下了。钱是店里花的，经验总得想办法留一点在店里。</strong></p>
+</section>
+<section><h3 id="c15s5">五、几秒钟就能写完的报告，为什么你要看半天？</h3>
+<p>弟弟要拿面馆的准时送餐记录去谈新客户。AI 写的报告上有一句话。</p>
+<p>“过去三个月，所有团餐订单均准时送达。”</p>
+<p>伙计花了一个下午，把每一行都跟订餐本对过。一笔也没抄错。</p>
+<p>可新客户关心的是，工人换班以前，能不能坐下来好好吃顿饭。</p>
+<p>核对数字，机器也能帮上忙。要核实这句话能不能拿去跟客户作保证，得去食堂门口站一回。</p>
+<p>生成报告越容易，这两种检查就越值得分开。你可以让 AI 把几百行数字再对一遍，把十页报告压成一页。可明早开会，老板只来得及听一件事。</p>
+<p>下面两条消息，你替他挑一条。</p>
+<p>一条是，过去三个月，送餐的车没有迟到过。</p>
+<p>另一条是，昨天有家厂来电话，说下个月起，他们不订了。</p>
+<p>“你们车来得挺准，十二点零五分，饭就分完了。可我们最近改了班，原来十二点半接班，现在十二点一刻就得回去。大伙儿哪还来得及吃？”</p>
+<p>两年前那家单位，最后一个人十二点二十才拿到面。这家厂十二点零五分就分完了。可把换班时间往旁边一填，两边最后拿到面的人，都只剩十分钟吃饭。</p>
+<p>报告几秒钟就写好了。省下来的半个小时，正好够把电话拨回去。</p>
+<p>“我们要是提前一刻钟送，赶得上你们换班吗？”</p>
+</section>
+<section><h3 id="c15s6">六、假如 AI 比你聪明一万倍</h3>
+<p>最后，咱们再去找一回第五章里那台电脑。</p>
+<p>这一次，你把它能想到的困难都替它解决了。它知道你过去做过什么，知道你家里的情况，知道每一种选择要花多少钱，甚至连十年以后会发生什么，它也算得很准。</p>
+<p>你说，帮我把往后这十年安排一下，看看怎么活才算成功。</p>
+<p>它问，你说的成功，是什么样子？</p>
+<p>假如坐在电脑前的是面馆老板，他可能随口就说了。</p>
+<p>“把店开到十家。”</p>
+<p>电脑很快给他排出一份计划。第三家店开在哪一年，什么时候招店长，哪几年最忙，哪一年能把欠款还清，清清楚楚。</p>
+<p>老板翻到最后，问它，十年以后我一个星期能歇几天？</p>
+<p>“照这份安排，大概能歇一天。”</p>
+<p>“那我要是就守着现在这两家呢？”</p>
+<p>电脑重新算了一遍。</p>
+<p>“把两家店的排班调一调，再添一个人。从下个月起，你每星期就能歇两天。”</p>
+<p>老板坐了一会儿，想起自己当年开第一家店的时候，跟家里人许过一个愿。等生意做起来，往后每个星期天，咱们就能一起出去走走了。</p>
+<p>他当然也可能还是想开十家店。他喜欢看一间空铺子慢慢坐满人，喜欢带出来的徒弟有一天也能独当一面。就算得少歇一天，他觉得值。</p>
+<p>可电脑上那两份计划摆在一起，他突然有点好奇。</p>
+<p>当初开第一家店，自己还认真算过，一天得卖多少碗，才够一家人过日子。</p>
+<p>后来开第二家，为什么选那条街，他也记得清清楚楚。</p>
+<p>倒是刚才，电脑一问什么叫成功，自己脱口而出的那个“十”，是从哪儿来的？</p>
+<p>他想起有一年回去参加同学聚会。见了面，大家听说他开面馆，都问了他同一个问题。</p>
+<p>“现在开了几家了？”</p>
+<p>后来见到同行，他也这么问人家。</p>
+<p>这么多年，好像还真没几个人问过他，星期天能不能跟家里人一块儿出去走走。</p>
+<p>第三篇开头，咱们站在街对面，看看哪家饭馆人多，想借别人的眼光，替自己挑一碗好吃的面。</p>
+<p>现在，你已经有了一台比自己聪明一万倍的电脑。它能替你把十家店的排班都算好。值不值得为此交出自己的星期天，得你自己想。</p><p>可你是什么时候，连自己想过什么样的日子，也先往人群里看了一眼？</p></section>
+<details class="notes" id="notes15"><summary>研究注释与出处<span>第十五章</span></summary><div class="notebody"><p>面馆的记录、人物、AI回答与经营报告均为情境举例，文中的AI回答没有作为实测结果使用。最后一节沿用第五章的思想实验。实际工具能做哪些事，与可用资料、功能、任务和使用方式有关。</p><div><div class="tablebox"><table>
+<thead>
+<tr>
+<th>正文主张</th>
+<th>出处与证据类型</th>
+<th>证据边界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>在一些职业写作任务中，生成式AI可以缩短完成时间、提高平均评分</td>
+<td><a target="_blank" rel="noopener noreferrer" href="https://pubmed.ncbi.nlm.nih.gov/37440646/">Noy 与 Zhang（2023）</a>，随机实验</td>
+<td>453名受过大学教育的专业人士，实验中平均用时下降约40%。研究不涉及核实面馆经营数据，也不能把这一比例用于所有工作。</td>
+</tr>
+<tr>
+<td>借助AI完成练习时的表现，与失去辅助后的独立表现，可能出现差别</td>
+<td><a target="_blank" rel="noopener noreferrer" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/">Bastani 等（2025）</a>，高中数学课堂随机实地实验</td>
+<td>两种辅助设计均改善了练习表现。普通对话辅助组在独立考试中表现较差，专门的辅导设计大幅减轻这一影响。不能推广为长期使用AI必然削弱智力。<a target="_blank" rel="noopener noreferrer" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12403119/">期刊更正</a>涉及作者单位。</td>
+</tr>
+
+<tr>
+<td>现有记录能回答什么，受最初记录方式的限制</td>
+<td><a target="_blank" rel="noopener noreferrer" href="https://www.psychologicalscience.org/journals/current-directions/0963721415591878/">Hogarth、Lejarraga 与 Soyer（2015）</a>，学习环境理论文章</td>
+<td>沿用第八章的反馈问题。车到与人吃上饭的区别、核实报告的办法，均为本书的延伸说明。</td>
+</tr>
+</tbody>
+</table></div></div><a class="back" href="#c15">回到本章开头 ↑</a></div></details>
+<footer><a href="#toc">↑ 全书目录</a><a href="#p4">谁在给我们安装程序 →</a></footer>
+</article>
+<section id="p4" class="wrap part"><p class="eyebrow">第四篇</p><h2>社会对个人的塑造</h2><h3>轮到你给自己打分，手里的尺子从哪儿来？</h3><p>听别人说哪条路好走，你知道自己在问路。等到你觉得走上这条路才算有出息，就不容易想起，头一回听见这句话是在什么时候了。</p><div class="steps"><a href="#c16"><small>16</small>一句夸奖怎样变成给自己打分的标准</a><a href="#c17"><small>17</small>人人照办的规矩，未必人人都赞成</a><a href="#c18"><small>18</small>一句准话为什么能让两家人都省心</a><a href="#c19"><small>19</small>五秒钟的通知，占住了谁的半天</a><a href="#c20"><small>20</small>学来的喜欢，今天还愿意为它付出什么</a></div></section>
+<article id="c16" class="wrap"><header><a class="eyebrow" href="#p4">第四篇　社会对个人的塑造</a><h2><span>第十六章</span>谁在给我们安装程序</h2></header>
+<section><h3 id="c16s1">一、“我开了两家店”和“我才开了两家店”</h3>
+<p>同学聚会上，有人问面馆老板，“现在开了几家了？”</p>
+<p>“嗨，才两家。”</p>
+<p>要是请你从这句话里挑出一个最有意思的字，我挑那个“才”。</p>
+<p>同学问他开了几家，他把数报出来，这个问题就答完了。可他顺嘴又把另一件事也交代了。</p>
+<p>两家，有点少。</p>
+<p>有个同学来晚了，没听见前面的话。听说他在开面馆，隔着桌子问了一句。</p>
+<p>“你还在原来那个路口吧？有一年我去找你，咱俩还得轮流坐那张凳子。”</p>
+<p>“还在。后来又开了一家。”</p>
+<p>“哟，都开两家了！”</p>
+<p>你看，刚才还嫌少的两家店，到了这位同学嘴里，倒有点多了。</p>
+<p>老同学见面，说个“才”也许只是客气。可那天饭前饭后，老板自己算了两回账。</p>
+<p>吃饭以前，他刚接过弟弟的电话。分店这个月把前一阵子添设备的钱挣回来了，账上还有结余。他挺高兴，跟弟弟说，“收了摊别急着走，等我回去，咱俩商量商量这笔钱怎么花。”</p>
+<p>后来桌上有人说，当年跟他学做面的一个小伙子，已经开到第六家了。</p>
+<p>那天晚上，他回到店里，弟弟还在等他，账本就摊在柜台上。</p>
+<p>他脱下外套，说了一句。</p>
+<p>“你说，咱俩这些年是不是干得慢了点儿？”</p>
+<p>账是下午算好的。中间隔了一顿饭，一分钱也没少。</p>
+<p><strong>下午，他拿自家的生意跟前几个月比。晚上，他拿自家的两家店跟人家的六家店比。</strong></p>
+<p>店里挣了多少钱，他知道去哪儿查。干到这个年纪，手上有几家店才算干得不错，这个标准是哪儿来的？</p>
+<p><strong>别人拿一把尺子量你。过些日子，周围一个人也没有，你还在拿它量自己。</strong>这本书把这个过程叫作“安装程序”。</p>
+</section>
+<section><h3 id="c16s2">二、家里没说过修收音机没用，孩子怎么就不提了？</h3>
+<p>有一年，快过年了，一个孩子碰上两件高兴事。</p>
+<p>期末考试，他考了全班第一。</p>
+<p>放寒假第三天，他把爷爷那台坏了好久的收音机修好了。</p>
+<p>其实毛病很小，电池盒里有一片弹簧生了锈。他拆了半天，把铁锈一点一点刮掉，装回去，拧开开关，屋里突然有人报起了天气。</p>
+<p>他高兴得不得了。爷爷也高兴。吃饭的时候还特意把收音机拿到桌边，又开了一回。</p>
+<p>初二，一家人去走亲戚。</p>
+<p>孩子刚坐下，舅舅问他，放假这几天在家干什么？</p>
+<p>“我把我爷爷那个收音机修好了。”</p>
+<p>“行啊，都会修东西了。”</p>
+<p>孩子正想说，自己怎么发现是弹簧坏了，母亲在一旁插了句嘴。</p>
+<p>“他这回期末还考了个第一。”</p>
+<p>坐得挺远的姨妈也听见了，扭过头来。</p>
+<p>“全班多少人？”</p>
+<p>“四十六个。”</p>
+<p>“数学考了多少？”</p>
+<p>“你上次说老写错的那几道题，后来都会了？”</p>
+<p>连刚进门的舅妈也问了一遍。孩子只好把数学考了多少分，从头又讲了一回。</p>
+<p>过了几天，家里来了客人。又有人问他，最近怎么样啊？</p>
+<p>这回，他先说了考第一的事。</p>
+<p>家里谁也没说过修收音机没用。孩子自己看出了区别。</p>
+<p>讲到收音机，接下来得靠自己努力把弹簧的事讲完。讲到考第一，大家会替他把话往下问。</p>
+<p>这件事大概用不着父母专门教。他坐在桌边，看看谁把脸转了过来，谁肯放下筷子听他讲，就能摸出一点门道。</p>
+<p>这样的事从饭桌上到班会上，一年碰上几十回，他渐渐就能猜到，哪件事做得好，容易让人高看一眼。</p>
+<p><strong>最初，他学会的是见了人挑哪件事讲。后来，轮到他安排自己的时间了。</strong></p>
+</section>
+<section><h3 id="c16s3">三、起初只想听一句夸奖，后来怎么真想考第一了？</h3>
+<p>星期天下午，孩子有两个小时空闲。</p>
+<p>爷爷那儿有台旧录音机，磁带转得一会儿快一会儿慢。他想拆开看看。</p>
+<p>书桌上还有一套练习题。老师说了，愿意做的可以带回家，星期一讲。</p>
+<p>两件事他都想干。掂量了一会儿，他先去做了那套题。上回跟第二名只差一分，下一次，谁知道呢？</p>
+<p>到这里，咱们已经看见两次选择了。头一回，他选先讲哪件事。第二回，他选先做哪件事。</p>
+<p>再往后看。</p>
+<p>卷子发下来了，九十六分。老师还没公布名次，父母更不知道成绩。他把卷子翻过来，往同桌那边瞟了一眼。</p>
+<p>同桌九十四。他松了一口气。</p>
+<p>假如同桌那张卷子上写的是九十八呢？</p>
+<p>他自己做对了多少道题，哪几道还不会，两种情况下完全一样。可这张九十六分的卷子，带回家去，一路上的心情都可能不一样。</p>
+<p>头一回，他还得等亲戚们开口，才知道大家觉得他考得怎么样。</p>
+<p>现在，同桌把卷子往桌上一放，就够了。</p>
+<p>有两位心理学家请五年级的孩子做题。做完以后，有些孩子听到的是夸他聪明，有些听到的是夸他用功。接下来，孩子可以自己挑题做。</p>
+<p>在第一项实验里，受夸聪明的孩子大约三分之二选了容易表现出自己本事的题。受夸用功的孩子，十个里有九个左右愿意试试能学到新东西的题。</p>
+<p>那只是选下一道题。放到日子里，有件事值得我们留意。别人给一次反应，你就多一点经验。先学会挑大人爱听的讲，再学会挑容易受夸的事做。到后来，连打分的活儿也接过来了。</p>
+<p><strong>当初你盼着别人因为这件事喜欢你。后来，这件事做不好，你自己就先不喜欢自己了。</strong></p>
+<p>也可以想想另一种情形。那天，爷爷逢人就讲孙子修好了收音机。邻居抱着一台小风扇上门，说，“听你爷爷讲，你会修这个。”到了星期天，孩子兴许会先去拆那台旧录音机。</p></section>
+<section><h3 id="c16s4">四、没人再发成绩单，为什么还在给自己排名？</h3>
+<p>离开学校这么多年，面馆老板早就不领成绩单了。同学聚会那天，他心里还排着名次。没过多久，他又给别人排上了。</p><p>有个老同学开了家小厂。老板挪了把椅子坐过去，随口就问。</p>
+<p>“你现在手底下多少人了？”</p>
+<p>“原来三十来个，现在十二个。”</p>
+<p>“怎么少了这么多？”</p>
+<p>“换了两台机器。现在干的活儿比原来多，晚上也不用守着了。”</p>
+<p>老板琢磨了一下，笑了。</p>
+<p>“那你这买卖干得好啊。”</p>
+<p>他刚才一听人少了，怎么先替人家担起心来了？</p>
+<p>要是从头问这家厂干得怎么样，产品好不好卖，货款好不好收，一年下来能挣多少，哪一件都得聊上好一阵子。问多少人，几秒钟就有个数。问开了几家店，也一样。</p>
+<p>再加上饭桌上你来我往，谁说了个大数，旁边总有人接一句，“行啊，越干越大了。”</p>
+<p>时间久了，这个好问、好记、又好比较的数，渐渐有了给人打分的用处。</p>
+<p>等到下一回聚会，那位开厂的同学也许会抢在别人开口以前，先解释一句。</p>
+<p>“我那厂子现在人是少了，换机器了。”</p>
+<p>刚才还坐在桌子这头，琢磨别人怎么老问自己开了几家店。换了把椅子，老板自己就把差不多的问题问了出去。</p>
+<p>小时候，别人问你考了第几。后来你心里有了名次，顺口也会问问别人。那把尺子，就是这样从一个人手上递到另一个人手里的。</p></section>
+<details class="notes" id="notes16"><summary>研究注释与出处<span>第十六章</span></summary><div class="notebody"><p>“安装程序”用来描述一个人怎样从周围人的反应中学习，逐渐把一些外部标准用在自己身上。饭桌、收音机和同学聚会是设想，三次选择是一种可能的过程。</p><div class="tablebox"><table>
+<thead>
+<tr>
+<th>正文主张</th>
+<th>出处与证据类型</th>
+<th>证据边界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>表扬所强调的内容可能影响儿童随后偏好的任务</td>
+<td><a rel="noopener noreferrer" target="_blank" href="https://pubmed.ncbi.nlm.nih.gov/9686450/">Mueller 与 Dweck（1998）</a>，六项研究</td>
+<td>正文取研究一。夸聪明组约67%选表现目标，夸努力组约92%选学习目标。原题有四个选项，前三个归为表现目标。这里写的是选择偏好，不能预测成年志向。</td>
+</tr>
+<tr>
+<td>家庭日常表扬的侧重点与孩子后来的一些动机观念有关</td>
+<td><a rel="noopener noreferrer" target="_blank" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3655123/">Gunderson 等（2013）</a>，家庭观察与追踪</td>
+<td>样本为53名儿童。早期过程性表扬与日后相信能力可以发展等观念有关，不能从观察结果断定因果，更没有直接比较分数与动手能力。</td>
+</tr>
+<tr>
+<td>同伴的整体表现可能影响学生对自身学业能力的评价</td>
+<td><a rel="noopener noreferrer" target="_blank" href="https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2018.01569/full">Fang 等（2018）</a>，元分析</td>
+<td>研究关心在个人成绩相近时，不同比较环境与学业自我评价的关系。看同桌的卷子、数店铺都是日常类比。</td>
+</tr>
+<tr>
+<td>外界的要求可能逐渐变成给自己的压力，也可能成为自己认同的目标</td>
+<td><a rel="noopener noreferrer" target="_blank" href="https://pubmed.ncbi.nlm.nih.gov/10620381/">Ryan 与 Deci（2000）</a>，动机理论综述</td>
+<td>想听表扬与自己喜欢钻研可以同时存在。不能凭一次选题就断定孩子以后会怎样评价自己。</td>
+</tr>
+</tbody>
+</table></div><a class="back" href="#c16">回到本章开头 ↑</a></div></details>
+<footer><a href="#toc">↑ 全书目录</a><a href="#c17">社会共识是如何形成的 →</a></footer>
+</article>
+<article id="c17" class="wrap"><header><a class="eyebrow" href="#p4">第四篇　社会对个人的塑造</a><h2><span>第十七章</span>社会共识是如何形成的</h2></header>
+<section><h3 id="c17s1">一、头一个随五百的人，给谁定了规矩？</h3>
+<p>开几家店才算有出息，同学们没商量过。前些日子，小周他们公司有个人结婚，大家倒真为另一件事商量了半天。</p>
+<p>“咱们随多少？”</p>
+<p>问这句话的是个刚来不久的小伙子。请帖拿到手里，头一个想找的人就是小周。</p>
+<p>两百，怕少了。五百，这个月已经收了三张请帖。要是有人告诉他，同事之间一般随三百，他大概当场就把钱装进红包，安心干活去了。</p>
+<p>这时候，有个大家都知道的规矩，多省事。</p>
+<p>小周说，你先别急，我帮你问问。</p>
+<p>转了一圈回来，问到了。</p>
+<p>“咱们这儿一般五百。”</p>
+<p>小伙子松了口气。有个行情，省得自己掂量半天。</p>
+<p>不过，“大家都给五百”“我以为大家赞成给五百”“大家心里真觉得五百合适”，得分开看。</p>
+<p>咱们今天有工夫，跟着小周往回问问。这个“五百”是从哪儿来的？</p>
+<p>有人说，去年财务小刘结婚，我们那桌都是五百。再往前，仓库小赵结婚，也是五百。问到办公室的老陈，他想起来，几年前公司刚成立那阵子，头一个办喜事的是跟他一块儿长大的朋友。</p>
+<p>那天，老陈去得早，帮着摆桌子、贴喜字。记礼的人刚坐下来，他就把红包递了过去。</p>
+<p>“五百，写我名字。”</p>
+<p>接下来到的是两位同事。一个来之前装了三百，见礼簿上老陈给了五百，趁着上洗手间，又往里添了两张。</p>
+<p>另一个省心。他来的时候，簿子上两个人都给了五百。</p>
+<p>老陈后来听说了，挺意外。</p>
+<p>“我俩上小学就坐一条板凳。他结婚，我随五百。你们跟着我干什么？”</p>
+<p>礼簿上有地方记“伍佰元整”，没留地方记“从小一块儿长大”。</p>
+<p>后来的人照着抄，最容易抄走的偏偏是那个数。</p>
+</section>
+<section><h3 id="c17s2">二、“大家都给五百”怎么变成了“你就该给五百”？</h3>
+<p>到这里，咱们还只能说，这几个人凑巧给得一样多。</p>
+<p>假如下一个人来了，随了三百。记礼的写上三百，收钱的道声谢，几个人坐在一块儿吃饭。往后再有人问小周，他可能就会说，三百五百都有人给，你看着办。</p>
+<p>现在，只改一处。</p>
+<p>那个人刚走开，旁边有位同事瞅了一眼礼簿，小声嘀咕了一句。</p>
+<p>“他跟新郎天天在一间办公室坐着，怎么才给这些？”</p>
+<p>又是那个“才”字。</p>
+<p>后面等着随礼的人，手里揣的也是三百。他现在既知道前面的人给了多少，也听见了给得少会落下什么话。</p>
+<div class="tablebox"><table>
+<thead>
+<tr>
+<th>你听到的话</th>
+<th>你从中知道了什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>“上回我们那桌都是五百。”</td>
+<td>别人做过什么</td>
+</tr>
+<tr>
+<td>“他俩关系那么好，三百有点少吧。”</td>
+<td>说话的人觉得应该怎么做</td>
+</tr>
+<tr>
+<td>“你包五百吧，省得回头有人说。”</td>
+<td>说话的人猜别人会怎么看</td>
+</tr>
+</tbody>
+</table></div>
+<p>第三句话尤其有意思。劝你包五百的人，自己很可能也嫌多。</p>
+<p>他看你初来乍到，怕你吃亏，好心提醒你一句。你照着做了。他听说你也给了五百，回头再劝下一个人，手上就又多了一个例子。</p>
+<p>一开始，人们翻礼簿，想知道人情该怎么随。过了几年，同事里有些人连礼簿都没见过，已经能张口告诉你，少于多少不合适。</p>
+</section>
+<section><h3 id="c17s3">三、自己嫌五百多，为什么还以为别人嫌三百少？</h3>
+<p>这家公司里，小周跟小刘最熟。</p>
+<p>有一天，吃午饭的时候，小周问他。</p>
+<p>“要是当初你结婚，我就随两百，你会不会心里不舒服？”</p>
+<p>“你特意请了一天假帮我跑前跑后，我还嫌你给得少？”</p>
+<p>“那我结婚，你就给两百，行不行？”</p>
+<p>“那哪好意思。你给了我五百。”</p>
+<p>小周一想，也是。两个人有旧账，换两个没办过喜事的问问。</p>
+<p>一个说，“同事嘛，来坐坐，热闹热闹就挺好。谁给我两百我都不嫌少。”</p>
+<p>“那你下回就随两百？”</p>
+<p>“别人都是五百，就我一个人给两百，人家能怎么想？”</p>
+<p>另一个听了直点头。</p>
+<p>“我也不在乎这个。可你不能指望人人都跟咱俩一样吧。”</p>
+<p>你听，饭桌上已经坐了好几个不在乎的人。大家嘴里那位特别在乎的“人家”，还没找着。</p>
+<p>两位研究者在大学校园里问过学生，他们自己对学校里喝酒的风气感到多自在，又觉得其他同学有多自在。结果，学生普遍以为别人比自己更能接受这种风气。把比较对象换成自己的朋友，这种差距仍然存在。</p>
+<p>咱们平常了解自己和了解别人，用的材料本来就不一样。</p>
+<p>你知道，自己包那五百块以前，先看了一眼银行卡余额，又跟家里人商量了半天。你还知道，自己原本只想包三百，临出门怕难看，才往里面添了两百。</p>
+<p>隔壁桌那个人呢？</p>
+<p>你只看见他给了五百。</p>
+<p>他看你也一样。</p>
+<p><strong>两个人都把犹豫留在了家里，把五百块带到了饭桌上。</strong></p>
+<p>所以，光看礼簿，推不出人人都赞成。光听这几个人抱怨，也推不出人人都反对。</p>
+</section>
+<section><h3 id="c17s4">四、大家把话说开了，规矩怎么还改不动？</h3>
+<p>过了些日子，有人在群里提议。</p>
+<p>“以后同事办喜事，咱们凑钱买束花，热热闹闹吃顿饭，别一个个随礼了，怎么样？”</p>
+<p>这回群里倒挺热闹。有人说早就该这样，还有人马上找了一家花店。</p>
+<p>平常最爱接话的小许一直没吭声。</p>
+<p>下个月轮到他结婚。</p>
+<p>晚上，他把从进公司到现在参加过的婚礼列了一下。一共八场，每场五百，四千块。</p>
+<p>他也觉得小伙子一个月接三张请帖，负担太重。可要是这条规矩从他这一场开始改，有件事别人可能没想到。</p>
+<p>去年小刘办婚礼的时候，他刚交完房租，那五百块还是找姐姐借的。</p>
+<p>第二天吃午饭，小许请大伙儿帮他算算。</p>
+<p>“咱们以后都不随，我赞成。可怎么偏偏到我这儿，前面的钱就算送了，后面的钱就算省了？”</p>
+<p>这话一出口，昨天提议买花的人也犹豫了。他自己刚办完婚礼，小许的红包他也收过。在小许眼里，由他出来提议这件事，怎么听都有点占便宜。</p>
+<p>有人出了个主意。</p>
+<p>“这样吧，以前收过谁的，照原数还谁。往后新来的人，咱们就不收了。”</p>
+<p>小周说，那得先把以前送过的钱一笔笔理出来。有人离了职，有人搬了家，还有两个人当年合送了一台洗衣机，那又怎么算？</p>
+<p>刚才大伙儿还以为，找一个肯先开口的人，事情就解决了。</p>
+<p>现在看来，这条规矩能走到今天，前后有好几拨人在推它。</p>
+<p>头一个人跟着随，图个省心。后面有人接着随，怕别人说自己小气。再往后，有人已经照这套办法花出去好几年的钱，安排自己办喜事的时候，也把可能收回来的那一份算进去了。</p>
+<p>当初那些互相不敢说的话，今天都说出来了。可前几年真花出去的钱，还在小许那张纸上。</p>
+<p>这也让“大家都同意”这句话，变得值得再听一遍。</p>
+<p>大家都同意以后轻松一点。至于从谁那一场开始，过去的往来怎么办，还得坐下来慢慢商量。</p>
+<p>老陈拿起小许那张纸，看了一会儿。</p>
+<p>“我当年给我那老同学的五百块，给了就给了。哪有非得还我的道理？”</p>
+<p>同桌有人笑了。</p>
+<p><strong>“老陈，上星期我借给你的五百，可别也这么算啊。”</strong></p>
+</section>
+<details class="notes" id="notes17"><summary>研究注释与出处<span>第十七章</span></summary><div class="notebody"><p>本章用“社会共识”讨论一个小群体中共同的做法、对彼此的预期和真正的赞同。三者可以重合，也可能分开。公司、礼簿的起点、金额和对话都是假设情境，不代表普遍随礼标准。</p><div class="tablebox"><table>
+<thead>
+<tr>
+<th>正文主张</th>
+<th>出处与证据类型</th>
+<th>证据边界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>观察别人通常怎样做，和感到别人赞成怎样做，可能产生不同影响</td>
+<td><a rel="noopener noreferrer" target="_blank" href="https://doi.org/10.1037/0022-3514.58.6.1015">Cialdini、Reno 与 Kallgren（1990）</a>，现场实验</td>
+<td>文献区分描述性规范和指令性规范，原研究涉及乱扔垃圾等行为。礼金从参考数变成约束是本章的推演。</td>
+</tr>
+<tr>
+<td>群体成员可能误判其他人对一项做法的接受程度</td>
+<td><a rel="noopener noreferrer" target="_blank" href="https://pubmed.ncbi.nlm.nih.gov/8433272/">Prentice 与 Miller（1993）</a>，四项研究</td>
+<td>这种误判称为“多元无知”。研究针对特定校园的饮酒风气。两位同事都不好意思少给，还不足以断定整个群体都误判。</td>
+</tr>
+<tr>
+<td>长期礼簿能呈现礼物往来的关系及变化</td>
+<td><a rel="noopener noreferrer" target="_blank" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4128647/">Xi Chen（2014）</a>，《PLOS ONE》发表的中国农村家庭调查与礼簿研究</td>
+<td>研究地区和公司同事圈有差异。记录可以显示谁给过谁多少，不能仅凭金额还原当事人想法，或断定礼金上涨只有一种原因。</td>
+</tr>
+</tbody>
+</table></div><a class="back" href="#c17">回到本章开头 ↑</a></div></details>
+<footer><a href="#toc">↑ 全书目录</a><a href="#c18">道德与社会运行成本 →</a></footer>
+</article>
+<article id="c18" class="wrap"><header><a class="eyebrow" href="#p4">第四篇　社会对个人的塑造</a><h2><span>第十八章</span>道德与社会运行成本</h2></header>
+<section><h3 id="c18s1">一、随礼的五百和借来的五百，差在哪儿？</h3>
+<p>老陈赶紧摆手。</p>
+<p>“你那个我记着呢。说好星期五还，今天才星期三。”</p>
+<p>同桌的人笑了，接着吃饭。</p>
+<p>朋友办喜事，你随三百，另帮着开车接了两趟人。朋友可能觉得，这份人情比五百还厚。</p>
+<p>可老陈要是只还三百，顺便说“昨天替你搬了两趟东西，剩下两百就算了吧”，听着就有点别扭。</p>
+<p>那两趟活儿也许真值两百。可先前两人已经说好了。</p>
+<p>“这五百，我星期五还你。”</p>
+<p>借钱给老陈的同事，星期六打算去买一辆二手自行车。卖车的人说，另有一个人也想要，问他到底定不定。</p>
+<p>他想了想，星期五老陈那五百就回来了。</p>
+<p>“定了。你给我留到星期六早上。”</p>
+<p>你看，老陈还没还钱，他那句话已经让人家用上了。</p>
+<p><strong>你给别人一句准话，别人就敢拿这句话，去给第三个人一句准话。</strong></p>
+<p>星期五要是实在周转不开呢？老陈星期三就知道，赶紧过去跟同事说一声。对方兴许能改个日子，兴许能从别处挪点钱，也兴许真有难处，两个人得再想个办法。</p>
+<p>同样是迟两天还，星期三说和星期六等人站在卖车的摊子前打电话来问，给人添的麻烦可差远了。</p>
+</section>
+<section><h3 id="c18s2">二、你说“今天我来接”，替邻居省了什么？</h3>
+<p>咱们把钱拿掉，换一句更平常的话。</p>
+<p>星期二一早，对门邻居碰见你，说，“今天放学，两个孩子我一块儿接回来。”</p><p>你们两家的孩子在同一个班。头一回在校门口碰见，你俩就乐了。</p><p>从一个楼道出来，去同一所学校，两家早就说好轮流接。轮到邻居，从来没让你操过心。</p><p>星期二中午，你接到一笔活儿，去给人家装几扇柜门。对方问，今天下午能不能装完？</p>
+<p>“能。”</p>
+<p>你把工具装上车就走了。下午四点半，柜门装好了，邻居也把两个孩子接了回来。</p><p>现在把这个星期二重过一遍。只改一件事。邻居以前有过几回，早上答应得痛快，临放学才打电话说，“今天走不开了，你自己去一趟吧。”</p><p>中午，装柜门那家又问你，今天下午能不能装完？</p><p>你得先问装柜门那家离学校多远。再打电话问问孩子的姑姑，万一赶不回来，她能不能去。姑姑说可以，下午本来想出门办点事，那就先不出去了。</p>
+<p>到了四点半，邻居照约定接回了两个孩子。你的柜门也按时装好了。</p><p>把两种情形摆在一起看，邻居今天都守了约，孩子也都按时到家了。</p><p>只在第二种情形里，孩子的姑姑白白在家等了一下午。</p><p>要是邻居爽约十次，你多跑十趟，这笔账好算。最容易漏掉的，是他只爽过几次，后来好些回，哪怕他准时到了，仍得有个人替他做着准备。</p>
+<p>第十二章算过，跟信得过的老供货商做生意，能少查多少东西。现在咱们往前算一步。</p>
+<p><strong>有个人肯把答应你的事放在心上，你才敢把那件事从自己心里放下来。</strong></p>
+<p>章名里说的“社会运行成本”，听着挺大。把两个孩子从学校接回家，到底得有几个大人空出下午，这里头就有一笔。</p>
+</section>
+<section><h3 id="c18s3">三、对方都记错了，为什么还要提醒他？</h3>
+<p>星期五到了。咱们回去看看老陈。</p>
+<p>同事要出门，经过他桌边，拍了拍他的肩膀。</p>
+<p>“想起来了，上回借你的四百五，转我手机上就行。”</p>
+<p>“五百。”</p>
+<p>“有五百吗？”</p>
+<p>“有。你从取款机里取了五张新的，还说怎么一张都不连号。”</p>
+<p>两人说笑两句，钱就转过去了。</p>
+<p>现在咱们给老陈出道难题。</p>
+<p>上回借的是现金，没写借条，旁边也没别人。你要是顺着他的话转四百五，他还会觉得你挺守信用。你为什么非得多转五十？</p>
+<p>老陈兴许觉得这道题才问得奇怪。</p>
+<p>“我借了人家五百啊。”</p>
+<p>你再问，“可他又不知道。”</p>
+<p>“我知道啊。”</p>
+<p>有意思的地方就在这儿。上一章，有人参加婚礼，担心的是自己走了以后，旁边的人会怎么说。这一回，知道少了五十块的人，可能就剩下老陈自己了。</p>
+<p>人会顾念交情，会想到当初对方二话没说就借了钱。也有人只要一想到自己占了这点便宜，心里就别扭。还有人压根儿没起过少还的念头，一听数不对，顺口就给纠正了。</p>
+<p>有一群研究者拿钱包做过一次规模很大的试验。他们在四十个国家的三百五十五座城市，先后把一万七千多个看上去是别人遗失的钱包，交到银行、旅馆等处的工作人员手里。钱包里有能联系到失主的名片，有些装了钱，有些没装。</p>
+<p>研究者等着看，有多少人会给失主发邮件。</p>
+<p>钱包里多了钱，经手的人要是把它留下，自己也就能多得些钱。可在几乎所有受调查的国家里，装了钱的钱包，反倒更常有人联系失主。</p>
+<p>老陈那句“我知道啊”，放到平常日子里，能替两个人省不少事。账有一方记错了，另一方会帮他改过来，哪怕算错了对自己有利。</p>
+<p>身边有这样的人，谁都愿意少计较一点。可“别算那么细”这句话，也有让人吃亏的时候。</p>
+</section>
+<section><h3 id="c18s4">四、“这星期我来接”怎么成了“以后都归我接”？</h3>
+<p>再回到那两家轮流接孩子的邻居。最近对门赶工，连着几天都够呛。你看他一边打电话一边翻日历，干脆把手一挥。</p><p>“这星期都归我接。咱俩谁跟谁，别算那么细。”</p>
+<p>下个星期一，邻居那批货还差一点没交。</p>
+<p>“再替我接两天？”</p>
+<p>“行。”</p>
+<p>星期三本来就轮到你。星期四下午，你正好去学校附近量柜子，顺道又把两个孩子接了回来。</p>
+<p>再往后，两家人有好一阵子没翻过那张轮班表。</p>
+<p>你手上的活儿，时间通常能跟人商量。客户问什么时候方便，你就约上午。真要下午去，也尽量挑近一点的地方。好几回，邻居下了班来领孩子，看见你正坐在家里吃水果。</p>
+<p>“还是你这活儿好，自由。”</p>
+<p>这也难怪。你跟客户在电话里怎么商量的，他又没听见。</p>
+<p>他那批货早就交完了。厂里问他，往后下午能不能固定留到六点？他想了想，最近几个月，接孩子这件事一直挺顺，就答应了。</p>
+<p>有一天，有家人新房装柜子，约你星期四下午上门。房主特意请了假，改不了时间。这笔活儿你挺想接。</p>
+<p>晚上你敲开对门。</p>
+<p>“那个……星期四能不能帮我个忙？”</p>
+<p>话说到这儿，你停了一下。</p>
+<p>原来两个人轮流做的事，怎么现在请他做一回，倒成了他帮你的忙？</p>
+<p>邻居连忙解释，厂里排好了班，临时换得找人。商量了好一阵，他终于换成了。你松了口气，赶紧说谢谢。</p>
+<p>他也挺不好意思。</p>
+<p>“早知道你这边这么难安排，我就不接那个班了。我看你每天都能回来。”</p>
+<p>这句话倒把事情说清楚了。</p>
+<p>你为了能去接孩子，一回回把活儿往别的时间挪。他见你一回回都能去接孩子，就放心把那个时间用在了别处。</p>
+<p>起初两家人肯彼此体谅，谁临时有事，打声招呼就能调开，省了多少麻烦。后来，只有一家的日子还在跟着另一家调。最初那句“别算那么细”，又让你每次想把旧事提起来，都先觉得自己有点计较。</p>
+<p>邻居一直觉得，你反正也得去学校，多领一个孩子，顺手的事。</p>
+<p>多领一个孩子，确实费不了多少事。可你原来一个星期只去两三趟。</p>
+<p><strong>两家轮流接，省下的是两家重复跑的路。后来一家天天接，另一家省下的路，都让你跑了。</strong></p>
+</section>
+<details class="notes" id="notes18"><summary>研究注释与出处<span>第十八章</span></summary><div class="notebody"><p>本章只讨论守约、诚实与体谅对合作成本的影响。道德还有许多别的意义。借款、买车和接孩子的故事用来比较不同安排，不涉及法律义务的判定。</p><div class="tablebox"><table>
+<thead>
+<tr>
+<th>正文主张</th>
+<th>出处与证据类型</th>
+<th>证据边界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>承诺本身可能影响人随后怎样做</td>
+<td><a rel="noopener noreferrer" target="_blank" href="https://ideas.repec.org/a/ecm/emetrp/v76y2008i6p1467-1480.html">Vanberg（2008）</a>，经济学实验</td>
+<td>实验尝试区分守诺偏好与不愿辜负他人预期。自行车和备用接送人的例子是对日常合作的推演。</td>
+</tr>
+<tr>
+<td>金钱诱惑与诚实行为的关系可能和直觉不同</td>
+<td><a rel="noopener noreferrer" target="_blank" href="https://pubmed.ncbi.nlm.nih.gov/31221770/">Cohn 等（2019）</a>，跨国现场实验</td>
+<td>研究记录工作人员有无联系失主，不能等同于钱包及金额完整归还。研究也考察了利他与不愿把自己视为小偷等解释，无法据此判断老陈的动机。</td>
+</tr>
+<tr>
+<td>关系类型可能影响人有多在意记清各自的贡献</td>
+<td><a rel="noopener noreferrer" target="_blank" href="https://pubmed.ncbi.nlm.nih.gov/6491869/">Clark（1984）</a>，三项实验</td>
+<td>实验考察不同关系预期下记录贡献的倾向。两家接孩子的分工如何变化是故事推演，不能据此认定不计较必然吃亏。</td>
+</tr>
+</tbody>
+</table></div><a class="back" href="#c18">回到本章开头 ↑</a></div></details>
+<footer><a href="#toc">↑ 全书目录</a><a href="#c19">谁的便利，谁的代价 →</a></footer>
+</article>
+<article id="c19" class="wrap"><header><a class="eyebrow" href="#p4">第四篇　社会对个人的塑造</a><h2><span>第十九章</span>谁的便利，谁的代价</h2></header>
+<section><h3 id="c19s1">一、只叫了一个人来上班，为什么三个人都没敢出门？</h3>
+<p>星期六晚上，面馆老板在群里发了条消息。</p>
+<p>“小马、小孙、阿杰，明早先别走远，九点等我通知。”</p>
+<p>三个人都回了“好”。</p>
+<p>附近有个周末培训班，想请面馆给学员送午饭。带班的老师说，几个班加起来有一百二十来人，也许只有三四十个人订餐。等明早签到，挨个儿问一遍就准了。</p>
+<p>平常工作日给附近单位送的那一百份，几个人切菜，几点下锅，几辆车送，店里早就安排好了。星期天店里有自己的生意，另外加上这一单，得从两家店轮休的人里往回叫。</p>
+<p>三四十份，回来一个人帮忙就行。一百二十份，得回来三个。</p>
+<p>老板答应得挺痛快。</p>
+<p>“没事，你明天九点以前把准数给我，吃多少，咱就做多少。”</p>
+<p>老师高高兴兴地走了。这下不用挨个打电话问学员，也不用担心多订几十份，最后剩一堆饭没人吃。</p>
+<p>到了星期天，八点五十八分，数报来了。四十份。</p>
+<p>老板在群里点了小马的名，让他九点半到店。又给小孙和阿杰发了四个字。</p>
+<p>“不用来了。”</p>
+<p>午饭准时送到。下午结账，弟弟翻了翻出勤记录，给小马记上了这半天的工钱。</p>
+<p>小孙和阿杰呢？</p>
+<p>“他俩今天休息，没来。”</p>
+<p>可要是头天晚上就有人问阿杰，明天休息，能不能出趟门，他可不敢答应。</p>
+</section>
+<section><h3 id="c19s2">二、通知只看了五秒钟，等它花了多久？</h3>
+<p>阿杰原本打算带女儿去看外婆。</p>
+<p>去外婆家有一趟直达的车，早上七点半开。坐这趟，到了还能陪老人去赶集。下一趟得等到下午一点。</p>
+<p>头天晚上，女儿把要带给外婆看的几张画卷好了，搁在门口。阿杰收到老板的消息，叫她明天不用起那么早了。</p>
+<p>“你明天要上班？”</p>
+<p>“还不知道。”</p>
+<p>“那咱们先上车，路上再问问？”</p>
+<p>车开出去一个半小时，老板要是说九点半到店，怎么往回赶？</p>
+<p>第二天九点，手机响了。阿杰看完那四个字，转身告诉女儿，今天可以去看外婆了。</p>
+<p>女儿问，“那咱们坐哪趟车？”</p>
+<p>打开手机，看一眼，五秒钟都用不了。等通知的时候，阿杰还煮了面，洗了衣服，给女儿削了两支铅笔。</p>
+<p>要算他损失了什么，得找出一件昨晚通知还能办、今早通知就办不成的事。</p>
+<p>那趟早班车。</p>
+<p><strong>同样四个字，昨天晚上发，能让父女俩赶上今天的车。今天早上发，就只能让他们知道，刚才那趟车原本是可以坐的。</strong></p>
+<p>等通知容易让人心神不宁。可哪怕阿杰把铃声调大，心里很踏实，一次也没走神，照样赶不上那班车。</p><p>小孙本想约朋友打球，头天晚上看见群里的消息，约人的话打到一半，删了。月底再翻工作记录，找得到小马来上过半天班，找不到小孙那场没约成的球。</p>
+<p>咱们再从头看看，星期六晚上那几条消息是怎么传的。</p>
+<p>学员想等到明天再决定在哪儿吃。老师答应了，转头问老板能不能明天再报数。老板也答应了，转头让三个伙计先别走远。</p>
+<p>前面几个人，明天吃什么、订多少、叫谁上班，都可以睡一觉起来再定。</p>
+<p><strong>到了阿杰这儿，他得在今晚就告诉女儿，明早那班车，咱们不坐了。</strong></p>
+</section>
+<section><h3 id="c19s3">三、如果等通知也得付钱，这笔生意还接不接？</h3>
+<p>第二个周末，培训班还想订饭。</p>
+<p>弟弟说，咱们先算算上回那笔生意。假如头天晚上让谁答应了，明早九点接到电话，九点半就得到店，咱就给谁三十块钱。真来干活，工钱照算。</p>
+<p>三十块是弟弟随口报的，咱们也拿它试算一下。</p>
+<p>上回四十份饭，扣掉食材、餐盒、送餐、额外的水电和小马那半天工钱，多做这笔生意，店里能多留八十块。</p>
+<div class="tablebox"><table>
+<thead>
+<tr>
+<th>上回那四十份饭</th>
+<th>店里这笔账</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>只给到店的人算工钱</td>
+<td>多留八十元</td>
+</tr>
+<tr>
+<td>三个人都等通知，另给每人三十元</td>
+<td>倒贴十元</td>
+</tr>
+<tr>
+<td>要是只需一个人等，另给他三十元</td>
+<td>多留五十元</td>
+</tr>
+</tbody>
+</table></div>
+<p>老板看了最后一行。</p>
+<p>“上回我要是头天晚上就知道只有四十份，还等什么通知？直接跟小马说好几点来不就完了？”</p>
+<p>说完他自己拿起电话，给带班老师打了过去。</p>
+<p>“上回你说有一百二十人。真有可能一百二十个人全订吗？”</p>
+<p>“哪儿啊。有两个班中午就结课了，大部分人要回去的。”</p>
+<p>“那你今晚能不能先问一遍，愿意订的报上来，明早再添几份？”</p>
+<p>老师说，能问。上回他在群里问了一句，好多人没回。他怕算漏，才想等当面问。</p>
+<p>两人商量了一下。这次老师在班里提前登记，散课前又凑了四十份。面馆照这个数安排人手，明早临时想吃的，还能再加五份。再多，老师得另想办法。</p>
+<p>小马愿意挣这半天工钱，星期六就跟店里把班定了。小孙约上了球。阿杰带女儿赶上了七点半的车。</p>
+<p>这回连最后一行那三十块也用不着给了。小马事先知道自己来上班，照常拿工钱。</p>
+<p>不过，老师得多花一阵子登记。学员得早一点拿主意。临时想订饭的第六个人，可能还得自己出门去吃。</p>
+<p>有些活动，人数真得到第二天才知道。那就商量好留到几点，给多少钱，谁愿意等。</p>
+<p>钱能让阿杰掂量一下值不值，能让老板掂量一下用不用留三个人。可要把早班车还给阿杰，得有人早点拿主意。</p>
+<p>上回账本里没有这笔钱，老板连那通电话都没想到要打。</p>
+<p>咱们前面花了好几章，讲人怎么想办法省时间、省算力。现在再听见有人说“这样多省事”，这句话后头，还可以接着问半句。</p>
+<p>省了谁的事？</p>
+<p>有时候，像两家人轮流接孩子，两趟路并成一趟，两家都省了。有时候，一个人省下了挨个问的麻烦，另几个人把上午空了出来。还有时候，谁也没想到要占谁的便宜，只因账本上留了个地方记到店时间，没地方记昨晚谁答应了先不出门。</p>
+<p>又过了几天，弟弟给下个月排班，在表格最下面添了一行，写上“替班人”。哪天有临时的事，找谁替，先跟本人说好。</p>
+<p>哥哥接过笔，把这一行的空格一一填上。弟弟从头看到尾，又把那张纸递给哥哥，指了指最后一行。</p>
+<p><strong>“哥，怎么哪天缺人，后头写的都是你？”</strong></p>
+</section>
+<details class="notes" id="notes19"><summary>研究注释与出处<span>第十九章</span></summary><div class="notebody"><p>培训班、车次和金额均为设例。表格比较同一笔四十份订单在不同待命安排下的增量收支，不是净利润表。三十元只是为了观察决策是否改变而设的试算值，不是对时间的定价或报酬标准。</p><div class="tablebox"><table>
+<thead>
+<tr>
+<th>正文主张</th>
+<th>出处与证据类型</th>
+<th>证据边界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>一些求职者看重事先确定的工作时间</td>
+<td><a rel="noopener noreferrer" target="_blank" href="https://www.aeaweb.org/articles?id=10.1257%2Faer.20161500">Mas 与 Pallais（2017）</a>，招聘现场实验</td>
+<td>研究比较多种工作安排。由雇主临时安排的班次也可能包含晚上或周末，不能把工资取舍全部解释为对临时通知的反感。</td>
+</tr>
+<tr>
+<td>不稳定的排班与工作、家庭生活之间的冲突有关</td>
+<td><a rel="noopener noreferrer" target="_blank" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7730535/">Schneider 与 Harknett（2019）</a>，美国服务业计时员工调查</td>
+<td>观察性数据，无法据此断定某次排班造成了某种后果。文中的早班车说明时间安排受到限制，即便没有明显焦虑也可能发生。</td>
+</tr>
+<tr>
+<td>休息时仍须随时能联系到，可能影响人对空闲时间的掌控感</td>
+<td><a rel="noopener noreferrer" target="_blank" href="https://pubmed.ncbi.nlm.nih.gov/26236956/">Dettmers 等（2016）</a>，日记研究</td>
+<td>132名参与者分别在需要和不需要随时保持联系的日子里报告日常体验。研究没有给每次等待折算统一时长或金额。</td>
+</tr>
+</tbody>
+</table></div><a class="back" href="#c19">回到本章开头 ↑</a></div></details>
+<footer><a href="#toc">↑ 全书目录</a><a href="#c20">你的欲望真的是你的吗 →</a></footer>
+</article>
+<article id="c20" class="wrap"><header><a class="eyebrow" href="#p4">第四篇　社会对个人的塑造</a><h2><span>第二十章</span>你的欲望真的是你的吗</h2></header>
+<section><h3 id="c20s1">一、两个月前才决定缓一缓，今天怎么又动心了？</h3>
+<p>“那后头还能写谁？等新招的那个人能顶班，我就能歇了。”</p>
+<p>星期六，哥哥把排班表搁在柜台上，掏出手机给弟弟看一间铺子的照片。厨房、后门、下水道，连门口那棵树离台阶有多远，都拍了。</p>
+<p>“你又去看店了？”</p>
+<p>“这间不一样。”</p>
+<p>两个月前，跟那台聪明得不得了的电脑算完账，哥哥就跟弟弟商量，先守着这两家，把人手添齐。第三家，缓缓再说。</p>
+<p>两个月过去，能独自接下午市的人还没带出来。另请个有经验的店长，开头几个月的钱又有点紧。</p>
+<p>前几天，同行聚餐，有人说起这间铺子。原来也是做吃食的，灶台、水电都能接着用。店主要回老家，急着转手，要的转让费比他上次看的那间低了一半。</p>
+<p>最要紧的是地方好。前门对着几栋办公楼，后门出去是一大片住家。他连着去了三天。头一回赶上午饭，第二回专门挑了个下雨的晚上，第三回，一大早就去数过路口卖早点的摊子。</p>
+<p>房东说，最晚给他留到星期一。</p>
+<p>弟弟把照片翻完，看看柜台上那张还没排妥的班表。</p>
+<p>“你上回不还说，咱们犯不着为了跟同学说个好听的数，把自己忙成这样吗？”</p>
+<p>哥哥愣了一下。</p>
+<p>“可这间铺子，它是真好啊。”</p>
+<p>要说全为了同学聚会上那几分钟，他觉得冤枉。要说跟别人怎么看自己一点关系都没有，他也不敢打包票。</p>
+</section>
+<section><h3 id="c20s2">二、跟别人学来的喜欢，后来能不能真成了自己的？</h3>
+<p>弟弟问他，“你还记得，你头一回煮面是为了什么？”</p>
+<p>哥哥笑了。</p>
+<p>“为了让咱爸说一句，行，比我强。”</p>
+<p>小时候，父亲在灶台前忙，兄弟俩都想过去搭把手。父亲捞起一筷子面，尝一下，说“早了”。过一会儿，让哥哥再捞一筷子。</p>
+<p>有一回，父亲坐在小板凳上剥蒜，让他自己看着办。哥哥掐着点儿，把面捞起来，端了一碗过去。</p>
+<p>父亲吃到碗底才说，“明天你来煮吧。”</p>
+<p>那天晚上他兴奋得睡不着。后来回忆，父亲到底有没有说过“比我强”，他倒记不准了。</p>
+<p>前些天，店里有人说，最近的汤喝到最后有点腻。哥哥收了摊，把同一锅汤分成两份，撇掉其中一份上面的油，另拿了个小碗，来回尝。</p>
+<p>弟弟要关灯了，他说你先走，等汤凉一点，我再试试。</p>
+<p>“热的时候都挺好喝。人家吃到碗底，汤早就不烫了。”</p>
+<p>要是当年父亲没让他站在灶台边上，今天他未必喜欢琢磨这碗汤。可要是因为这份喜欢最初跟父亲的一句夸奖有关，就说他今天留在厨房里那半个钟头，都是过给父亲看的，你大概也不信。</p>
+<p>咱们试着把自己喜欢的东西挨个往前推一推。</p>
+<p>你最爱听的那首歌，兴许是朋友头一回放给你听的。钓鱼是舅舅带你去河边学的。连你觉得最合口味的那碗面，也有小时候家里人常做的味道。</p><p>要把跟别人学来的喜欢全挑出去，最后还能剩多少？</p>
+<p><strong>一个愿望是怎么来的，和今天你还愿不愿意为它花时间，得分开问。</strong></p>
+<p>不过，愿意花时间，这一条也还不够。</p>
+<p>有人晚上留下来试汤，越试越来劲。还有人明明早就想回家了，一看隔壁店的灯还亮着，自己这盏就不好意思先关。</p>
+<p>站在马路对面看，两家店的灯都亮到夜里十一点。</p>
+</section>
+<section><h3 id="c20s3">三、同一间好铺子，拿来搬店，你还这么高兴吗？</h3>
+<p>弟弟把照片又翻了一遍，忽然想出个主意。</p>
+<p>“咱们分店的租约快到期了。房东上回还说要涨租。要不，咱把分店搬过来？”</p>
+<p>“那不还是两家吗？”</p>
+<p>这句话出来得太快，快到弟弟后半句“人手也都是现成的”还没来得及说完。</p>
+<p>哥哥伸手把手机拿了回来。</p>
+<p>搬店当然有搬店的麻烦。分店刚做顺了，老客人未必肯跟着走。到了新地方，生意还得从头做。</p><p>这几条，弟弟都想过。</p><p>可哥哥刚才脱口而出的那句话，担心的却是搬完以后，自己还得报“两家”这个数。</p><p>弟弟倒来了兴致。</p>
+<p>“哥，你再跟我说说，昨天看完铺子，回来路上都想什么了？”</p>
+<p>哥哥头一个想起的是午饭。那几栋楼里的人要是赶在十二点一块儿下来，门口得开两个出餐的窗口。少排一会儿队，一中午兴许就能多做一轮生意。</p>
+<p>还有那间厨房。两家老店都是接手的时候灶台就定好了，下面的人捞了面，得端着碗绕过配菜的人。他早想把厨房重新排一回。面条下锅，出锅，浇汤，端上柜台，伙计一步回头路都不用走。</p>
+<p>“还有呢？”</p>
+<p>“还有，我想好新店开张那天，怎么拍照了。”</p>
+<p>他想把三家店的门头并在一张图上。头一家是从旧相册里翻出来的，招牌都晒白了。第二家是弟弟开门那天拍的。右边空出来的地方，刚好放这间。</p>
+<p>照片下面写什么，他在回来的路上也想好了。</p>
+<p>“第三家，今天开门。”</p>
+<p>你看，光是这一路上，他已经把那间铺子用过好几回了。</p>
+<p>拿它多做生意。拿它试一试自己琢磨了好几年的办法。还想拿它告诉一些人，自己这些年，走到哪儿了。</p>
+<p>搬过去，厨房一样可以重排。钱能不能多赚，得把两家老店和新铺子的账放到一块儿再算。那张照片下面的“第三家”，倒是肯定写不成了。</p>
+<p>想到这里，哥哥还有点舍不得。</p>
+<p>他想给同学看，也想给父亲看。头一家店开张那天，父亲蹬着三轮车给他送来了第一口大锅。那张旧照片的左下角，还露着半个车轮子。</p>
+<p>那句“那不还是两家吗”，让他发现自己挺在意那个“三”字。为了多出这个字，他愿意掏多少钱，肯交出去多少个星期天，得把日历摊开看。</p>
+</section>
+<section><h3 id="c20s4">四、开业头一个星期天，谁去顶班？</h3>
+<p>“开头半年，辛苦点就辛苦点。半年我还扛不下来？”</p>
+<p>弟弟说，“行。那就照你说的，咱们排排看。”</p>
+<p>他抽了张白纸，照着日历画了张表。假定装修顺利，新店下个月第一个星期天开张。新招的人跟着老伙计学，头一个月的午市，得有个能独当一面的人在场。</p>
+<p>两家老店的班照旧。弟弟把自己能去的日子填上，剩下的空格，挨个儿画了圈。</p>
+<p>开业头一个星期天，哥哥提笔就填上了自己的名字。</p>
+<p>“开张那天就算有人替我，我也得去看看。我那两个窗口到底够不够用，得赶上人最多的时候看。”</p>
+<p>第二个星期天，他写了个姓，停了。</p>
+<p>那天答应陪家里人去河边。上个月去过一次，孩子见有人在河滩上放风筝，回来就找了两根细竹条，要自己扎一个。日子是他亲自挑的，告诉孩子，等那天爸爸歇班，咱们一早就去。</p>
+<p>“换个星期天呢？”</p>
+<p>笔尖往下挪了一行。那一格也画着圈。</p>
+<p>他把纸翻过来，又翻回去。</p>
+<p>刚才说“半年我还扛不下来”的时候，他想的是自己早起两个钟头，腰酸一点，晚饭凉一点。这几样他都受过，知道是什么滋味，也知道自己受得了。</p>
+<p>孩子在家把风筝搁上半年，这一项，他刚才没往里算。</p>
+<p>还有一件小事。每逢他星期天去店里，家里另一个大人就得把自己的安排挪开。过去偶尔有事，打个电话，家里总说行。刚才他说“半年我还扛不下来”的时候，连家里人往后半年的“行”都替他们答应了。</p>
+<p>弟弟问，“你跟家里说过了？”</p>
+<p>“还没。”</p>
+<p>一句“我愿意辛苦半年”，里面有好几个星期天，得问问别人愿不愿意。</p>
+<p>当天晚上，他把那张纸带回家。家里人看完说，开张那天，大伙儿都想去看看。孩子指着表上第二个星期天，问了一句。</p>
+<p>“那要是我把风筝带到店里去，你几点能跟我走？”</p>
+<p>他本想说，两点。话到嘴边想起，上一回答应两点走，一直忙到快五点。孩子在靠窗的桌子上睡着了，脸底下还压着一张菜单。</p>
+<p>“现在我还说不准。”</p>
+<p>有两格，他倒是填得很明白。</p>
+<p>头一个星期天，他真想去店里。第二个星期天，他真想去河边。</p>
+<p>两个愿望都算他自己的。弄明白这一点，那一天也没变成两天。</p>
+</section>
+<section><h3 id="c20s5">五、决定这次不签了，为什么还是放不下？</h3>
+<p>这天晚上，等孩子睡了，哥哥给房东回了电话。</p>
+<p>“您不用给我留到星期一了。”</p>
+<p>原来那家分店的租金，弟弟已经谈下来一些。可第三家店一开，头几个月的午市，还是得哥哥自己去顶。把代价一格格填到日历上，他决定这回先不签。</p><p>他跟弟弟说，咱们先把眼下两家店的人带出来。以后有合适的铺子，还看。</p>
+<p>他是真喜欢那间铺子，也真舍不得接下来这几个星期天。推掉一份机会，用不着先说服自己那份机会一文不值。</p><p>电话挂了，他心里轻松了不少。</p>
+<p>第二天正好是星期天。按两家店现在的排班，有人替他当班，一家人照常出门走走。路上，介绍铺子的同行给他发来一条消息。</p>
+<p>“你没要啊？昨晚跟我吃饭那个人，今天一早就去跟房东谈了。”</p>
+<p>那个人他认识，做面有一手，就是出餐慢。要是在门口开两个窗口，中午一到，两边都得排队。</p>
+<p>一路上，他已经替人家把队排到那棵树底下了。</p>
+<p>昨晚自己算账，还怕开张头三个月没客人。今天换了个人去租，他心里连开张头一天的空座都没给人家留。</p><p>“爸，你说呢？”</p>
+<p>“啊？”</p>
+<p>“我刚才说的那两种，你觉得哪种好？”</p>
+<p>他低头看了看孩子。孩子一只手还牵在他手里，另一只手在空中比画着两种风筝的样子。</p>
+<p>“你再给我讲一遍。”</p>
+<p>孩子叹了口气。</p>
+<p>“刚才你也这么说的。”</p>
+<p>为了腾出这么个星期天，他添了人，跟弟弟调了班，昨晚还推掉了一间自己连着看了三天的铺子。</p>
+<p>从出门到现在，店里一个电话都没打来。</p>
+<p><strong>那天店里有人替他当班。他脑子里那一班，几点才能下？</strong></p>
+</section>
+<details class="notes" id="notes20"><summary>研究注释与出处<span>第二十章</span></summary><div class="notebody"><p>本章延续第十五章的思想实验。两个月后的看铺、搬店、排班和出游都是故事。换一种用法来试探自己在意什么，是一种自问的方法，没有把它当成能鉴定“真实欲望”的测验。</p><div class="tablebox"><table>
+<thead>
+<tr>
+<th>正文主张</th>
+<th>出处与证据类型</th>
+<th>证据边界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>从外界接触到的要求和价值，也可能逐渐得到个人认同</td>
+<td><a rel="noopener noreferrer" target="_blank" href="https://pubmed.ncbi.nlm.nih.gov/10620381/">Ryan 与 Deci（2000）</a>，自我决定理论综述</td>
+<td>受压力驱使、认同一件事的价值、享受过程本身，可以有不同组合。故事里的熬汤不用于判定动机类型。</td>
+</tr>
+<tr>
+<td>与个人兴趣和重视的价值更一致的目标，可能更容易得到持续投入</td>
+<td><a rel="noopener noreferrer" target="_blank" href="https://pubmed.ncbi.nlm.nih.gov/10101878/">Sheldon 与 Elliot（1999）</a>，三组纵向数据</td>
+<td>研究考察目标、努力、达成与幸福感之间的关系。不能凭投入时长反推出愿望的来源，也不能替当事人决定该不该开店。</td>
+</tr>
+<tr>
+<td>在结果未知时，人有时会高估放弃的选项本来能带来的好处</td>
+<td><a rel="noopener noreferrer" target="_blank" href="https://pubmed.ncbi.nlm.nih.gov/35060808/">Feiler 与 Müller-Trede（2022）</a>，四项预注册研究</td>
+<td>特定的不确定选择任务，并非开店研究。想象铺子排满人只是一种可能的联想，无法据此诊断走神或后悔的原因。</td>
+</tr>
+</tbody>
+</table></div><a class="back" href="#c20">回到本章开头 ↑</a></div></details>
+<footer><a href="#toc">↑ 全书目录</a><a href="#p5">资源不足与系统过载 →</a></footer>
+</article>
+<section id="p5" class="wrap part"><p class="eyebrow">第五篇</p><h2>系统失灵</h2><h3>明明知道该怎么做，怎么还会出错？</h3><p>一张送货单改了地址。先是几个人赶在同一分钟里找小周。后来人都走了，小周一个人坐在家里，倒比下午还忙。顺着这张单子，咱们看看，事情太多、心里没底、翻来覆去想同一句话，各自怎么让人忙个不停。最后再去面馆看看。徒弟请师父帮忙挑铺子，师父心里有两个愿望，只肯说出一个。那句没说出口的话，也能左右他的判断。</p><div class="steps"><a href="#c21"><small>21</small>几件小事挤进同一分钟</a><a href="#c22"><small>22</small>人已经下班，心里还等着一张回单</a><a href="#c23"><small>23</small>同一句话，怎么越想越难答</a><a href="#c24"><small>24</small>过去拦住错单的规矩，今天耽误了发车</a><a href="#c25"><small>25</small>一个说不出口的愿望怎样改变判断</a></div></section>
+<article id="c21" class="wrap"><header><a class="eyebrow" href="#p5">第五篇　系统失灵</a><h2><span>第二十一章</span>资源不足与系统过载</h2></header>
+<section><h3 id="c21s1">一、孩子讲了两遍风筝，爸爸就算过载了吗？</h3>
+<p>“刚才你也这么说的。”</p>
+<p>河边，孩子已经把风筝的事讲了两遍。要是这时候你问爸爸，那间没租下来的铺子，门口还能不能摆两张桌子，他兴许张口就来。</p>
+<p>“摆得下。可要真摆两张，送面的人往哪儿走？”</p>
+<p>连一张没摆过的桌子，他都看得清清楚楚。眼前孩子说了什么，倒没听见。</p>
+<p>同样是请人再说一遍，放到小周的办公室里，又有另一番缘故。</p></section>
+<section><h3 id="c21s2">二、一件件办都不难，怎么赶到一块儿就乱了？</h3>
+<p>还记得开会时看出运费算了两遍的那个小周吗？</p>
+<p>这阵子，主管让他带带组里新来的同事。碰上临时改订单、换收货地点这样的事，两个人一块儿办。</p>
+<p>这天下午，快四点了。小周正给一家老客户改报价。刚把一行运费删掉，电话响了。</p>
+<p>打电话来的是另一家客户。今天有两批货要发，他们临时腾出了一个新仓库，想换个地方收货。</p>
+<p>“你记一下，兴业路十六号，东门进去，三号库。”</p>
+<p>小周把电话夹在耳朵和肩膀中间，腾出手在纸上写。</p>
+<p>电脑右下角跳出一条消息。发货仓库问，第一辆车装好了，能放行了吗？</p>
+<p>他正要回，旁边伸过来一支笔。</p>
+<p>“周哥，这两张退货单你签一下，楼下人等着拿。”</p>
+<p>电话那头还在讲。小周听见了一句“照旧”，赶紧把笔推回去。</p>
+<p>“麻烦您再说一遍。”</p>
+<p>“兴业路十六号。记住啊，东门。西门进不去大车。”</p>
+<p>“东门，三号库。好，记下了。”</p>
+<p>对方听他连东门、三号库都说对了，放心挂了电话。</p>
+<p>仓库又催了一回。小周低头看看纸，十六号，东门，三号库。字挺清楚。</p>
+<p>可哪一车去？</p>
+<p>先别替他往下想。你刚才从头读下来，知道哪一车去吗？</p>
+<p>不知道的话，用不着往回翻。客户讲到这一句的时候，咱们正跟着小周看那支伸过来的笔。我只写了他听进去的两个字。</p>
+<p>照旧。</p>
+<p>第一批照旧，第二批送新仓库。或者，第一批赶紧改送新仓库，第二批照旧。</p>
+<p>两种说法，都有这两个字。</p>
+<p>把那支笔晚递半分钟，仓库的消息等他挂了电话再回。小周只消在地址前头写个“二”，就能接过笔签退货单了。</p>
+<p><strong>人会过载，有时候只因为几件容易办的事，偏要在同一刻办。</strong></p>
+<p>难就难在，客户说“第二批”的那一秒钟，仓库也想借他这一秒钟，新同事也想借他这一秒钟。</p>
+<p><strong>三个人找他，各自只耽误他一下。偏巧，大家要的是同一下。</strong></p>
+<p>第三章里，咱们把“脑子不够用”拆开讲过。电话那头的话一声接一声，来不及细听，是带宽的问题。刚记下新地址，还得把它跟两张发货单中的一张对上，这里又用得着内存。</p>
+<p>至于哪一车该去哪儿，等人家把话讲清楚，倒真费不了多少算力。</p>
+</section>
+<section><h3 id="c21s3">三、电话都挂了，怎么还没忙过来？</h3>
+<p>小周赶紧让仓库把两辆车都先留住，回拨客户。占线。</p>
+<p>他翻到两张发货单。一张二十箱，一张三十箱。原来写的都是老仓库。再翻客户群，早上发来的消息里有一句“新库今天下午能腾出来”。</p>
+<p>到底几点腾出来？够不够放三十箱？</p>
+<p>他已经开始替客户分配仓库了。</p>
+<p>要是这时候客户一直接不了电话，给小周换台快十倍的电脑，再找两个精明人坐在旁边，能不能替他把那句没听见的话算出来？</p>
+<p>大家可以猜。可只要猜错一回，就得有辆满载的车在两个仓库之间多跑一趟。</p>
+<p>过了几分钟，客户把电话打了回来。</p>
+<p>“第二批啊。第一批照旧。”</p>
+<p>小周这才在纸上写了个“二”。</p>
+<p>他通知仓库放走第一辆车，把第二张单子的地址改好，发给仓库。又核了两张退货单，签上字。等他回到报价表前，光标还停在他刚删掉运费的地方。</p>
+<p>他看了一会儿，把刚才删掉的那行又恢复了。</p>
+<p>你别急。小周也知道，运费算两遍要出错。</p>
+<p>他想不起来的是，删掉这行以前，自己有没有把另一处的运费加进去。只好先恢复原样，把两份报价拿出来，从头核一遍。</p>
+<p>有个实验让人按顺序做一套任务，中间偶尔插进一件小事。有一种打断平均只占 2.8 秒。回来接着做，弄错先后次序的比例却大约翻了一倍。跟次序无关的错误，倒没发现同样的变化。</p>
+<p>那几秒钟里，最容易丢的一样东西，小周很熟悉。</p>
+<p>“我刚才算过没有？”</p>
+<p>这时候，客户的电话挂了，仓库也不催了，拿单子的人已经下楼。你要是这时候走进办公室，看见小周一个人坐在那儿，可能还会想，正好，他现在有空。</p>
+<p>他正忙着收拾刚才那几分钟呢。</p>
+</section>
+<section><h3 id="c21s4">四、小周冲新人发火，真是因为催了那一声吗？</h3>
+<p>刚才还有件事没说。</p>
+<p>客户占线的时候，新同事又把退货单往前推了一下。</p>
+<p>“周哥，楼下又催了，就签个字。”</p>
+<p>“你就不能等一会儿吗！”</p>
+<p>声音大了点。隔壁两个人都抬起头来。</p>
+<p>新同事拿着单子站在那儿，也挺委屈。楼下的人刚跟他说过一遍差不多的话。</p>
+<p>“就上去签个字，怎么让人等这么久？”</p>
+<p>你要问小周，新人刚才到底提了个多过分的要求，他自己也说不出来。</p>
+<p>换成早上，同样两张单子拿过来，他兴许会把人叫到跟前，指着退货单的最后一栏，教他下回先看哪一项。</p>
+<p>早晨没睡醒，桌上只有一张单子，也可能看漏一行。下午精神挺好，三个人挤在一起催，也可能漏掉同一行。光看错在哪儿，分不清是人累了，还是事情撞在了一起。</p>
+<p>小周那句重话也一样。手头忙，或许能解释他为什么急。至于这一肚子火该谁挨，得听听门外那个人怎么说。</p>
+<p>等小周忙完，他过去找了那个新同事。</p>
+<p>“刚才我说话冲了点，对不住。楼下催你几回了？”</p>
+<p>“三回。我都跟他说了，你在打电话。”</p>
+<p>到这会儿，小周才知道，刚才那扇门外头，还有个人替自己挡了两回。</p>
+<p>再看河边那位爸爸。小周漏听了半句话，是眼前有几件事抢着要他答复。爸爸跟前只有一个孩子，抢着叫他回去的，却是心里那间早就决定不租的铺子。</p>
+<p>人离开了一个地方，心里那桩事还可以跟着走。</p>
+<p>那天傍晚，两批货都发了。小周收好桌子，背上包，按了电梯。</p>
+<p>电梯门开了，他却没进去。</p>
+<p>他忽然想起一个人。</p>
+<p><strong>仓库那边改了，第二辆车的司机知道吗？</strong></p>
+</section>
+<details class="notes" id="notes21"><summary>研究注释与出处<span>第二十一章</span></summary><div class="notebody"><p>小周的工作和面馆老板的走神是两种日常情境。“过载”在这里描述某段时间里人顾不过来手上的事。没有设定统一的算力总量，也不能凭一次漏听或发火判断原因。</p><div class="tablebox"><table>
+<thead>
+<tr>
+<th>正文主张</th>
+<th>出处与证据类型</th>
+<th>证据边界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>短暂打断可能让人接错步骤</td>
+<td><a rel="noopener noreferrer" target="_blank" href="https://pubmed.ncbi.nlm.nih.gov/23294345/">Altmann、Trafton 与 Hambrick（2014）</a>，任务中断实验</td>
+<td>平均约 2.8 秒的打断后，特定任务的顺序错误率约为基线的两倍。其他类型错误未见同样效应，不能据此估算日常工作的总损失。</td>
+</tr>
+<tr>
+<td>一晚睡眠受限可能影响持续注意</td>
+<td><a rel="noopener noreferrer" target="_blank" href="https://pubmed.ncbi.nlm.nih.gov/38759474/">Wüst 等（2024）</a>，44 项研究的系统综述与元分析</td>
+<td>汇总发现主观困倦增加，持续注意表现下降。工作记忆等指标未见显著变化，不能一概说各项能力都下降。</td>
+</tr>
+<tr>
+<td>想着别的事时，人对眼前信息的处理可能变弱</td>
+<td><a rel="noopener noreferrer" target="_blank" href="https://pubmed.ncbi.nlm.nih.gov/21684189/">Schooler 等（2011）</a>，综述</td>
+<td>研究讨论走神时的感知和自我觉察。不能凭老板一次没听见孩子说话，认定他焦虑或过载。</td>
+</tr>
+</tbody>
+</table></div><a class="back" href="#c21">回到本章开头 ↑</a></div></details>
+<footer><a href="#toc">↑ 全书目录</a><a href="#c22">焦虑与后台程序 →</a></footer>
+</article>
+<article id="c22" class="wrap"><header><a class="eyebrow" href="#p5">第五篇　系统失灵</a><h2><span>第二十二章</span>焦虑与后台程序</h2></header>
+<section><h3 id="c22s1">一、折回去看一眼，真是多余的吗？</h3>
+<p>电梯里有人替小周按着开门键。</p>
+<p>“走不走？”</p>
+<p>“你先走。我有个事忘了。”</p>
+<p>新地址他记得清清楚楚，仓库也回了“已改”。小周不放心的是，仓库改了，司机手里那张图，谁给他换？</p>
+<p>小周回到座位上，找出第二辆车的车牌号，点开发货群里下午的消息。</p>
+<p>三点四十，仓库把两辆车各自的送货单发到了群里。隔了一会儿，第二辆车的司机回了句，“截好图了。”</p>
+<p>那会儿，客户还没打电话来。</p>
+<p>四点多，小周把改好的单子单独发给仓库。仓库换了装车单，给他回了消息。再往下翻，群里只有几张货物捆扎好的照片和两辆车各自的出发时间。</p>
+<p>他在群里从下往上又找了一遍。没找着那张新单子。</p>
+<p>也许仓库单独发给了司机。</p>
+<p>他给仓库打电话。</p>
+<p>“下午我发你那张新单子，转给师傅了吧？”</p>
+<p>“你跟客户定的地址，我以为你发给他了啊。”</p>
+<p>这趟折返，真让他拦住了一张旧截图。</p>
+<p>有些差错，偏要等到第二天车开错了门，才知道前一天漏了哪一步。小周在电梯口先想到了。</p>
+<p>担心一件还没发生的事，有时能让人赶在事情发生以前做点什么。可把能做的都做了，这份担心会跟着停下来吗？</p>
+</section>
+<section><h3 id="c22s2">二、看第一遍和看第十遍，能多知道什么？</h3>
+<p>小周把新单子直接发给司机，特意加了一句，“收货地点有变，停好车方便时请回个电话。”</p>
+<p>仓库的人也联系上了车队。车队说，司机刚进服务区，两处仓库还得再往前走一大段才分路，来得及。</p>
+<p>没一会儿，手机亮了。</p>
+<p>“收到。”</p>
+<p>电话紧跟着打了过来。司机说刚才确实还照着老地址走，现在已经改好了。</p>
+<p>“师傅，麻烦您再帮我看一下，导航上现在是哪儿？”</p>
+<p>“兴业路十六号。你等会儿，这上头有个东门，有个西门。”</p>
+<p>“东门，东门。”</p>
+<p>“行，选好了。”</p>
+<p>临挂电话，司机又说，“我问过那边的收货人了。新仓库明早八点开门，卸完我就给你拍回单。”</p><p>到这里，小周才把椅子推进桌子底下，重新背起包。</p>
+<p>回家路上，车到半道，他掏出手机，点开司机的头像。</p>
+<p>新单子下面，两个字。</p>
+<p>收到。</p>
+<p>他把手机揣回去。过了几站，又拿出来看了一回。</p>
+<p>你要是从他身后看，这两回跟刚才在办公室那一回，动作都差不多。找到那个人，点开那张单子，往下翻。</p>
+<p>咱们把几回翻手机以前，他心里想知道的事挨个写下来。</p>
+<div class="tablebox"><table>
+<thead>
+<tr>
+<th>他想知道什么</th>
+<th>这回弄清了什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>新单子有人转给司机吗？</td>
+<td>问过仓库，知道两边都以为对方发了。</td>
+</tr>
+<tr>
+<td>司机按哪个地址走？</td>
+<td>通了电话，连从哪个门进也对上了。</td>
+</tr>
+<tr>
+<td>他刚才真的回我了吗？</td>
+<td>消息还在，确实回了。</td>
+</tr>
+<tr>
+<td>从服务区出来以后，他会不会又走错？</td>
+<td>翻到的还是那两个字。</td>
+</tr>
+</tbody>
+</table></div>
+<p>这两个字，头一回出现，告诉小周，消息送到人手里了。过了半个钟头再看，它们还管用。看到“收到”，他心里能松快一会儿。</p>
+<p>可这时候车开到哪儿了，只有司机知道。</p>
+<p>人有时候反复查一件事，也有点像这样。头一回想弄清一件事。后来又看一眼，想把刚才弄清那件事时的踏实劲儿，再找回来一回。</p>
+<p>这点踏实劲儿，能不能越查越足？</p>
+<p>有个实验让五十名大学生分组反复检查炉灶或水龙头。回想检查炉灶的情形时，反复查炉灶的人反倒觉得画面模糊了，对自己的记忆也没先前那么有把握。查水龙头的人回想炉灶，没出现同样的变化。</p>
+<p>小周倒有个方便。拿不准司机刚才回没回，打开手机就能看。可他后来惦记的事，发生在这条消息之后，甚至还没发生。</p>
+</section>
+<section><h3 id="c22s3">三、明早才有回单，约好几点回话有什么用？</h3>
+<p>假如司机挂电话时，换一句更省事的话呢？</p><p>“到了告诉你。”</p><p>跟他刚才那句比，省掉了“明早八点开门”，也省掉了“卸完就拍回单”。</p><p>两种说法，车都走一样的路。可要是夜里十点还没收到消息，小周心里就有两种想法了。</p><p>要是他只听到一句“到了告诉你”，又不熟悉这条线路，一时就能想出好几种可能。</p><p>还在路上。已经到了，忙着卸货。忘了给我回。难道真去了老地方，正在跟看门的人交涉？</p>
+<p>要是他知道，早上八点仓库才开门，夜里十点看不见回单，多正常。</p>
+<p><strong>有时，一句准话能帮人省下的，是在接下来十个钟头里，一遍遍判断“怎么还没来消息”的工夫。</strong></p>
+<p>小周知道几点该等消息，也把手机收了起来。</p><p>可这一车要是送错了，明早就得绕路。谁来跟客户交代，小周心里有数。</p>
+<p>晚饭时，母亲问他，“你妹妹明早来拿折叠椅，那把椅子还在阳台上吗？”小周听到“明早”，心里又过了一遍那辆车到仓库的时间。</p><p>过了一会儿，妹妹发来一条消息，“哥，明早我顺路去拿。”小周抬起头，“妈，她要拿什么来着？”</p><p>母亲看了他一眼。那把折叠椅，母亲刚刚才问过他。</p><p>一顿饭的工夫，小周也同家里人说笑。可窗外大车一倒车，他就想起新仓库的东门。</p><p>这就是咱们借“后台程序”来讲焦虑的地方。<strong>你可以暂时不想那件事，可身边一点动静，又能把你叫回去。</strong></p>
+<p><strong>明早八点以前，他还有很多次机会想起这趟货。可他能再替这趟货做点什么的机会，已经很少了。</strong></p>
+</section>
+<section><h3 id="c22s4">四、货送对了，心里那件事就完了吗？</h3>
+<p>第二天，八点零七分，司机发来一张照片。车停在三号库门口，卷帘门开了一半。</p>
+<p>八点四十六分，又来一张。右下角，红红的签收章。</p>
+<p>小周把照片放大，核了件数，转给客户，顺手把手机扣在桌上。</p>
+<p>十点多，隔壁同事来借充电线，他拿起手机，才发现车队又往群里发了十几张照片。往常也是这么多车，这么多照片。过去这一个多钟头，他倒没想起来点开一回。</p>
+<p>那张回单跟昨天的“收到”，到底差在哪儿？</p>
+<p>昨天那两个字，能告诉他司机看见了新地址。今天这个章，盖在了他一直等着知道的那件事上。</p>
+<p>货到了。</p>
+<p>小周昨晚翻来覆去看的是“收到”。心里一直等的，却是“送到”。差这一个字，那件事就还在后台挂着。</p><p>主管早上在外面办事，快到中午才回来。小周把昨天两边都没给司机发新单子的事讲了，连自己走到电梯口又折回去的事也讲了。</p>
+<p>主管听完，说了一句。</p>
+<p>“还好你回去看了一眼。”</p>
+<p>旁边有人递了份东西过来，主管接过去，两个人就说别的去了。</p>
+<p>一直到晚上，小周回家洗澡。水从头顶浇下来，他忽然又听见了这句话。</p>
+<p>这回，倒用不着他打开手机找了。</p>
+<p><strong>“还好你回去看了一眼。”他到底是在夸我仔细，还是嫌我差点闯了祸？</strong></p>
+</section>
+<details class="notes" id="notes22"><summary>研究注释与出处<span>第二十二章</span></summary><div class="notebody"><p>“后台”形容不在眼前的事仍会牵动注意。这里写日常的不安和牵挂，焦虑的成因与表现远比这个例子复杂。一次检查有用，不意味着越担心越好。查看消息的次数也不能用来判断一个人有没有心理障碍。</p><div class="tablebox"><table>
+<thead>
+<tr>
+<th>正文主张</th>
+<th>出处与证据类型</th>
+<th>证据边界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>对潜在威胁的预期和不确定性与焦虑有关</td>
+<td><a rel="noopener noreferrer" target="_blank" href="https://pubmed.ncbi.nlm.nih.gov/23783199/">Grupe 与 Nitschke（2013）</a>，综合性综述</td>
+<td>两种回话方式是本章的对照设想。约好时间可能减少一部分猜测，不能保证消除焦虑。</td>
+</tr>
+<tr>
+<td>反复检查同一对象后，对相关记忆的信心可能下降</td>
+<td><a rel="noopener noreferrer" target="_blank" href="https://pubmed.ncbi.nlm.nih.gov/15890313/">Radomsky、Gilchrist 与 Dussault（2006）</a>，炉灶与水龙头实验</td>
+<td>研究使用规定的重复检查任务。记忆信心与实际准确性有区别，实验没有研究翻看手机消息的动机。</td>
+</tr>
+
+</tbody>
+</table></div><a class="back" href="#c22">回到本章开头 ↑</a></div></details>
+<footer><a href="#toc">↑ 全书目录</a><a href="#c23">内耗与重复计算 →</a></footer>
+</article>
+<article id="c23" class="wrap"><header><a class="eyebrow" href="#p5">第五篇　系统失灵</a><h2><span>第二十三章</span>内耗与重复计算</h2></header>
+<section><h3 id="c23s1">一、哪一遍回想，能帮到下一趟车？</h3>
+<p>昨晚小周等的是一张回单。今晚回单到手了，他又想从主管那句话里听出来，自己在主管心里到底算个什么样的人。</p>
+<p>咱们平常说的“内耗”，有一种就发生在这儿。同一件事翻来覆去想了好几遍，心里的疑问却越想越多。</p>
+<p>不过，小周白天也把昨天的事从头过了一遍。那一遍很值。</p>
+<p>今天吃过午饭，小周去找仓库里负责发货的老梁。两个人各拿一部手机，并排搁在桌上，照着昨天的时间一条一条往下翻。</p>
+<p>翻到四点多，老梁指着自己发的那句“已改”。</p>
+<p>“你看，我当时手里就拿着你那张新单子，打印出来，旧的抽掉，新的夹进去。我还怕底下那联没换，特意又翻了一下。”</p>
+<p>“那你怎么没给司机发一份？”</p>
+<p>“我看你已经跟司机联系过了啊。”</p>
+<p>老梁把手机往上划了一截。昨天下午三点半，小周在群里问过司机，第二天能不能赶在八点到。司机说能。</p>
+<p>原来，老梁看见的是这两句。</p>
+<p>小周也把自己的手机往前翻。上个星期，同一个客户，临时换过一回收货人。那回给司机发新号码的，恰恰就是老梁。</p>
+<p>两个人把手机收起来的时候，心里都挺明白了。</p>
+<p>只要这套做法不变，下回哪怕换上两个比他俩还仔细的人，也有可能一个把新单子从头核到尾，一个把旧单子从上到下换个遍，最后，司机照着手机上那张旧图出发。</p>
+<p>回到座位，小周把交接单打开。原来最后一格叫“仓库已确认”。他在后面添了一格。</p>
+<p>“司机已确认新地址。经办人＿＿。”</p>
+<p>谁接到客户改地址的电话，谁负责跟司机核对，在这里签上自己的名字。司机还没回话，这一格就空着。哪怕轮到别人接班，扫一眼也知道还差哪一步。</p>
+<p>新同事看了看，问，“要是司机刚好在开车呢？”</p>
+<p>“那就先空着，等他停好车回话。你别替他填。”</p>
+<p>下午，第一张新交接单从打印机里出来。小周拿手机拍了张照，发到组里，提醒大家留意最后那一格。</p>
+<p>拿两部手机对着看，两个人才发现，各自都记得对方办过这件事，记的却是两次不同的事。再跑一趟车，交接单上就多了一格。</p>
+<p>晚些时候，小周又想起主管那句话。白天还能拿两部手机对一对。这回他想弄清那句话究竟是什么意思，连第二部手机都找不着。</p></section>
+<section><h3 id="c23s2">二、主管只说了一遍，怎么听出了两种口气？</h3>
+<p>请你帮个忙。下面有一句话，念两遍。</p>
+<p>第一遍，想象你刚听说，昨晚差一点有辆车要白跑好几个钟头，幸亏同事临走时想起来了。你长出一口气，拍拍他的肩。</p>
+<p>“还好你回去看了一眼。”</p>
+<p>第二遍，同一个人，这个月已经给你惹了三回麻烦。今天差一点儿又出事了。他站在你跟前，等着你说话。你把手里的笔往桌上一放。</p>
+<p>“还好你回去看了一眼。”</p>
+<p>不知道你刚才念出来的两句话，听着有没有点分别。</p>
+<p>要是有，咱们再问一句。</p>
+<p>那只拍在肩膀上的手，那支搁在桌上的笔，今天中午，你亲眼见到了哪一样？</p>
+<p>恐怕一样也说不准。咱们再翻回去看看。</p>
+<p>主管说完那句话，接过旁边递来的一份东西，就谈别的去了。连这个月闯了三回祸的事，也是我刚添上去的。</p>
+<p>有了前面几句话，读到同一句话，你也许连说话人的脸色都能想出来。</p>
+<p>小周晚上坐在床沿上，干起了差不多的事。</p>
+<p>他想起前几天，主管让他带新人时说，“你做事仔细，跟着你我放心。”</p>
+<p>这么一想，今天那句话听着挺亲切。</p>
+<p>可上个月另外一个组发错过一车货，主管在会上说过，“每回都得靠人最后救一下，前面那么多道手续，办给谁看？”</p>
+<p>这么一想，今天那句话后头好像还有半句，碍着旁边有人，没好意思说完。</p>
+<p>两个场面，他都亲身经历过。随便拎出哪一个，都比我刚才编的那支笔有说服力。</p>
+<p>最麻烦的地方也在这里。</p>
+<p><strong>主管只说了一遍。后来那几遍，换口气的人是小周自己。</strong></p>
+<p>昨晚，车在往前走。小周再怎么着急，至少知道，明早会有一张回单。</p>
+<p>今晚，他替主管换了好几回口气。<strong>主管一句新话也没说，小周倒像又听了好几遍批评。</strong></p>
+</section>
+<section><h3 id="c23s3">三、货都送对了，为什么还在替自己辩解？</h3>
+<p>这会儿，小周坐在床沿上，把手机里那张照片放大了些。</p>
+<p>要是主管明天再问，自己就把这个给他看。</p>
+<p>他想好头一句怎么说了。</p>
+<p>“那天下午，客户打进来的时候，我手里正改着另一家的报价。仓库也在催……”</p>
+<p>说到这儿，觉得不妥。事情一多就顾不过来，以后还能带人吗？</p>
+<p>换个说法。</p>
+<p>“当时我已经把新单子发给仓库了。上星期也是老梁通知的司机……”</p>
+<p>也不好。老梁跟自己搭了好几年班，出了事怎么能往人家身上推呢？</p>
+<p>人已经躺下了。床头灯关着。小周在心里又从“那天下午”讲起。</p>
+<p>这话到现在也没个合适的听众。</p>
+<p>主管没让他写经过。老梁下午把事情说清楚，还顺手给小周抓了把新茶，让他带回去尝尝。新同事下午就用上了新交接单。</p>
+<p>你看，小周给明天那场谈话准备得越周到，就越觉得，明天好像真有一场谈话在等着他。</p>
+<p>有研究发现，当众出了洋相的人，有时会把旁人对自己的评价想得更糟。小周又确实要由主管考核。主管究竟怎么看他，咱们也不知道。</p>
+<p>可你细听小周反复练的那几句解释。他已经好一会儿没提过那辆车该进哪个门了。</p>
+<p>下午在仓库，他想弄清楚，昨天哪一步没人管。</p>
+<p>到了晚上，他想让主管明白，这一步虽然漏了，我这个人向来是靠得住的。</p>
+<p>再往深里想，也许他最想说服的那个人，就是躺在床上的自己。</p>
+<p>“我这么仔细的一个人，怎么也能犯这种错？”</p>
+<p>这两道题，难处可差远了。</p>
+<p>哪一步没人管，找两部手机就能查个大概。至于我这人一向靠不靠得住，哪有一张回单，能替我把过去几年的事都签收了，还能保证往后再也不出岔子？</p>
+<p>原先只要解释昨天少发了一张图。想得越久，要交代的事越多。连主管刚交给他的那个新人，自己够不够格带，他都得从头想一想。</p>
+<p>单子上漏了一步，补一格就行。心里那道题却从“哪一步漏了”变成了“我这个人靠不靠得住”。难怪越算越累。</p><p>快睡着的时候，小周终于想出个让自己放心的办法。</p>
+<p>以后凡是改过的单子，自己都亲眼看一遍。真有人问起哪一张，他立刻就能说出是怎么回事。</p>
+<p>这回倒睡着了。</p>
+<p>第二天一早，打印机旁边还放着昨天新印的那叠交接单。上面已经多了一格。</p>
+<p>小周走过去，又给新同事加了一句话。</p>
+<p><strong>“往后改过的单子，发给司机前都给我看一眼。”</strong></p>
+</section>
+<details class="notes" id="notes23"><summary>研究注释与出处<span>第二十三章</span></summary><div class="notebody"><p>“内耗”用的是日常说法。本章挑出反复揣摩却越想越难自处的一种情形。等待、担忧、自我辩解和反复回想可能同时出现。故事没有交代主管真正的想法，读者换口气念句子只是一种体验。</p><div class="tablebox"><table>
+<thead>
+<tr>
+<th>正文主张</th>
+<th>出处与证据类型</th>
+<th>证据边界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>重复思考可能有帮助，也可能带来负担</td>
+<td><a rel="noopener noreferrer" target="_blank" href="https://pubmed.ncbi.nlm.nih.gov/18298268/">Watkins（2008）</a>，研究综述</td>
+<td>思考内容、处境和思考方式都值得区分。本章用交接单和辩解作对照，没有把“是否改变行动”当成唯一标准。</td>
+</tr>
+<tr>
+<td>回想同一类不愉快经历，采取的视角会影响感受</td>
+<td><a rel="noopener noreferrer" target="_blank" href="https://pubmed.ncbi.nlm.nih.gov/16137257/">Kross、Ayduk 与 Mischel（2005）</a>，两项实验</td>
+<td>实验研究回忆引发愤怒的人际经历时，不同视角与思考重点的作用。没有检验主管一句话的重音，也不能据此推断小周的动机。</td>
+</tr>
+<tr>
+<td>当事人可能高估旁人对自己失误的负面评价</td>
+<td><a rel="noopener noreferrer" target="_blank" href="https://pubmed.ncbi.nlm.nih.gov/11474724/">Savitsky、Epley 与 Gilovich（2001）</a>，四项研究</td>
+<td>研究包含设想的失态、当众表现不佳等特定情境。上下级有真实的考核关系，主管的看法仍须另行了解。</td>
+</tr>
+</tbody>
+</table></div><a class="back" href="#c23">回到本章开头 ↑</a></div></details>
+<footer><a href="#toc">↑ 全书目录</a><a href="#c24">旧程序与新环境 →</a></footer>
+</article>
+<article id="c24" class="wrap"><header><a class="eyebrow" href="#p5">第五篇　系统失灵</a><h2><span>第二十四章</span>旧程序与新环境</h2></header>
+<section><h3 id="c24s1">一、当初多看一眼，帮了多大的忙？</h3>
+<p>小周说，“往后改过的单子，发给司机前都给我看一眼。”</p>
+<p>新同事挺高兴。</p>
+<p>“我早想这么办了。有时候看你忙，没好意思老问。”</p>
+<p>规矩定下来的第三天，他拿着一张单子过来了。客户要把收货地点从总厂换到分厂。新地址已经发来，他照着填好，一字不差。</p>
+<p>小周看了两眼。</p>
+<p>“你问问他，这车是送包装箱，还是送里头那批配件？”</p>
+<p>“包装箱。怎么了？”</p>
+<p>“上个月我去过。分厂两个院子，包装箱搁在马路对面那个院里。你照这个地址去，大车进去了可不好掉头。”</p>
+<p>电话打过去一问，客户连声说对，刚才图省事，从通讯录里把分厂的地址复制过来了。又重新发了个定位。</p>
+<p>这一次，连客户自己都没发现有问题。小周看出来了。</p>
+<p>月底前，还有一批货，地址没错，收货人留的是上个月离职的老库管。小周也给认出来了。</p>
+<p>那时候两个人的桌子挨着，递张单子过去，小周看完，新人走回座位，前后不过几步路。两次差点送错的货都拦住了。</p>
+<p>要是有人劝小周省掉这一步，他大概还会问，“我看一眼，耽误谁了？”</p>
+</section>
+<section><h3 id="c24s2">二、单子还在等他点头，车怎么已经开走了？</h3>
+<p>半年以后，主管让小周正式带一个组。除了原来那个年轻人，又加了几个人，分头跟不同的客户。</p>
+<p>小周在办公室里的时候少了。有时上午出去，天黑才回来。</p>
+<p>要给他看的单子，倒比以前多了。几条线路都赶在下午四点左右发车。怕弄混了哪张看过、哪张还没看，大家在“司机已确认”前面又添了一栏。</p>
+<p>“周哥看过了没有？”</p>
+<p>表上写得正式些，叫“组长复核”。</p>
+<p>有一天，小周在客户那儿谈运费，手机搁在包里，调了静音。</p>
+<p>回来的路上，他看见一条三点四十发来的消息。还是那个跟他隔着一台打印机坐了半年的年轻人。</p>
+<p>“周哥，这批改送新仓库。地址和收货人都核过了，你看一下。”</p>
+<p>底下附了新单子，客户发来的定位，还有一张收货人确认的聊天截图。</p>
+<p>小周放大看了看，回了两个字。</p>
+<p>“可以。”</p>
+<p>手机上显示，四点半。</p>
+<p>对面很快回了电话。</p>
+<p>“周哥，车四点就走了。我刚跟车队核过，那辆车已经往老仓库那边开了半个钟头了。”</p>
+<p>“你三点四十不就知道改地方了吗？”</p>
+<p>“对啊。”</p>
+<p>“那你怎么还让他走？”</p>
+<p>“我没让他走。他手里有早上发的单子，装完货，按原来的时间就走了。”</p>
+<p>小周一下子想起半年前那张交接单。</p>
+<p>“最后一格填了没有？”</p>
+<p>“没有。你没回，我还没给司机发，怎么填？”</p>
+<p>车队赶紧联系司机改道。咱们把钟拨回四点，看看那时候办公室里的交接单。</p>
+<div class="tablebox"><table>
+<thead>
+<tr>
+<th>到了下午四点</th>
+<th>单子上有没有人确认</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>客户确认过新地址没有</td>
+<td>有</td>
+</tr>
+<tr>
+<td>小周看过新单子没有</td>
+<td>没有</td>
+</tr>
+<tr>
+<td>司机确认过新地址没有</td>
+<td>没有</td>
+</tr>
+</tbody>
+</table></div>
+<p>有两格还空着。坐在办公室里的人一眼就能看出，这件事没办完。</p>
+<p>司机看得见哪一格？</p>
+<p>一格也看不见。</p>
+<p>他手里那张旧单子上，地址、电话、收货人，填得满满当当。仓库也没接到先扣住这辆车的通知。</p>
+<p><strong>办公室里有张新单子在等。路上有张旧单子还在管用。</strong></p>
+<p>以前小周就在旁边，屏幕一转，他的那一眼就看完了。两张单子上写着不同地址的那段时间，短得让人想不起，还得专门安排一下，在这段时间里，司机听谁的。</p>
+<p>今天这段时间有五十分钟。发车的钟点，刚好落在中间。</p>
+<p>仓库后来问，哪怕新地址一时半会儿定不了，先给我们发一句“这车等等”，不行吗？</p>
+<p>小周也想问这句话。</p>
+</section>
+<section><h3 id="c24s3">三、“离了我就是不行”，这话怎么一天比一天像真的？</h3>
+<p>“地址你都对过了。怕我看了要改，先让车等一下，总可以吧？”</p>
+<p>年轻人看着他，想了一会儿。</p>
+<p>“上回我打过。”</p>
+<p>“哪回？”</p>
+<p>“月初，姓孙那个客户。那天你去吃饭了，我怕来不及，先给仓库打了个电话，说等一等再装。后来你回来问我，谁让你做主的？”</p>
+<p>小周想起来了。</p>
+<p>那天仓库门口排了好几辆车。头一辆不装，后面的进不来。老梁着急，打电话找小周。小周端着碗跑回来，才发现客户说的“换地方”，只要把车从一号门开到二号门。照常装货，来得及。</p>
+<p>他当时确实问过一句，“谁让你做主的？”</p>
+<p>他以为自己说清楚了，下回碰到换个门这样的小事，别叫一排车都等着。</p>
+<p>年轻人记住的，偏偏是下回要让车等，得先问过周哥。</p>
+<p>这半年里，还有好几件类似的小事。</p>
+<p>起初，年轻人把单子发给小周，后面总跟着半句话。</p>
+<p>“我看还是让他从北门进，上回南门排了一个多钟头。”</p>
+<p>“这家收货人中午换班，要不我先问问晚班的电话？”</p>
+<p>有时小周在外头，走着路回消息，嫌他一件事发四五条，干脆说，“你把单子发来就行，等我看完再说。”</p>
+<p>慢慢地，发来的东西越来越整齐。一张单子，一句“周哥，看一下”。</p>
+<p>小周跟主管说起组里几个人，叹了口气。</p>
+<p>“活儿都熟了。就是碰上点事，没一个肯自己拿主意的。”</p>
+<p>翻开手机，光是等他点头的消息，一屏都翻不完。再往上翻几个月，倒能看见年轻人原先拿过多少主意。</p>
+<p><strong>有些证据，是你先教会别人怎么跟你打交道，再从别人身上收回来的。</strong></p>
+</section>
+<section><h3 id="c24s4">四、别人已经核对过了，为什么我还得亲眼看一遍？</h3>
+<p>那天回到办公室，小周把车开错方向的经过写了下来。</p>
+<p>写到“我当时在客户那里，未能及时回复”，他停了一阵，在下面添了一句。</p>
+<p>“以后外出见客户，随时留意手机。”</p>
+<p>国际象棋高手碰上熟悉的棋局，有时嘴里说着还在找更好的走法，眼睛却总往老办法用得上的那几格看。</p>
+<p>小周一落笔写了“未能及时回复”，往下想的全是开会怎么留意消息，出门怎么找人代看。还有个问题，倒让这几个字给挡住了。</p>
+<p>这辆车，为什么非得等到小周有空看手机，才有人告诉仓库地址变了？</p>
+<p>要说清这件事，恐怕得再回到半年前，小周在床上翻来覆去的那个晚上。</p>
+<p>从那天下午到第二天早上，他一共想出了两个办法。</p>
+<p>一个写在纸上。司机确认了新地址，经办人才能在最后那一格签字。</p>
+<p>另一个留在自己心里。万一主管再问起来，我得能说，这一张，我亲眼看过。</p>
+<p>头一个办法，别人一样能办。第二个，有谁能替小周亲眼看上一回呢？</p>
+<p>“改过的单子都得给我看一眼。”这就是小周沿用的旧程序。当初两张桌子挨着，它帮着拦过错单。如今小周人在外头，它把纠错的消息也拦住了。</p><p>这条规矩写清了什么时候必须等他，唯独漏写了一件事。</p><p><strong>往后，日子变成什么样，这条规矩就可以歇一歇了？</strong></p>
+<p>再回到办公室。小周把“以后外出见客户，随时留意手机”那行字读了一遍，抬起头，问对面那个年轻人。</p>
+<p>“今天这张单子，要是从头到尾都找不着我，你打算怎么办？”</p>
+<p>年轻人把椅子挪过来。</p>
+<p>“我先跟你说个事。你那一栏，我觉得可以拿掉。”</p>
+<p>小周下意识地说，“那怎么行？”</p>
+<p>两个人都没接话。</p>
+<p>盼了半年，好容易等到他肯自己拿主意了。他一开口，小周却先想把他拦回去。</p>
+<p>小周没再往下说。他把笔递过去，让年轻人把那一栏折到背面，试试看，拿掉自己的名字，车还能不能发对。</p>
+</section>
+<details class="notes" id="notes24"><summary>研究注释与出处<span>第二十四章</span></summary><div class="notebody"><p>“旧程序”比喻人学会后反复沿用的一套做法，包括做事的步骤和使自己放心的条件。发车和审批都是情境推演。小周在意主管评价是一条可能的解释，岗位责任、时间压力和现实风险也会影响判断。</p><div class="tablebox"><table>
+<thead>
+<tr>
+<th>正文主张</th>
+<th>出处与证据类型</th>
+<th>证据边界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>熟悉的可行解法可能让人较难转向更好的解法</td>
+<td><a rel="noopener noreferrer" target="_blank" href="https://pubmed.ncbi.nlm.nih.gov/18565505/">Bilalić、McLeod 与 Gobet（2008）</a>，国际象棋解题与眼动研究</td>
+<td>证据来自特定棋局。小周盯着回复速度，是借这个发现帮助理解生活中的情形。</td>
+</tr>
+
+
+</tbody>
+</table></div><a class="back" href="#c24">回到本章开头 ↑</a></div></details>
+<footer><a href="#toc">↑ 全书目录</a><a href="#c25">当多个目标相互冲突 →</a></footer>
+</article>
+<article id="c25" class="wrap"><header><a class="eyebrow" href="#p5">第五篇　系统失灵</a><h2><span>第二十五章</span>当多个目标相互冲突</h2></header>
+<section><h3 id="c25s1">一、盼了几年，徒弟终于出师了，师父怎么笑不出来？</h3>
+<p>自打老板推掉那间门口有棵树的铺子，又过了一年。两家店里，总算带出个能独自撑过午市的徒弟。</p>
+<p>教人下碗面，用不了这么久。难的是柜台上压着十几张单子，门口又有人催，手上捞着这一碗，心里已经排好了后面那几碗。</p>
+<p>有一天，老板从外面回来，刚进门就听见徒弟说。</p>
+<p>“后头那六碗先等等。把门口那位大爷的给他做了，他一个人，吃完还得去接孙子。”</p>
+<p>老板在门口站了会儿，没进去帮忙。</p>
+<p>晚上他跟弟弟说，“往后咱们再看第三家店，午市交给他，我敢了。”</p>
+<p>过了几天，午市刚过，徒弟搬了把凳子坐到他对面。</p>
+<p>“师父，想跟您商量个事。”</p>
+<p>“说。”</p>
+<p>“我想自己开个店。您看我再干一个月，来得及把手里的活儿交出去吗？”</p>
+<p>老板手里拿着一块布，正在擦桌子。听完这句话，又把刚才擦过的地方擦了一遍。</p>
+<p>“找好地方了？”</p>
+<p>“看中一间。没敢交钱，想先请您帮着看看。”</p>
+<p>徒弟把图在桌上一摊。老板瞅见路口那家药店的名字，抬头往门外看了看。</p>
+<p>“你说的，该不会就是斜对面那间吧？”</p>
+<p>徒弟点点头。</p>
+<p>那块布还捏在老板手里。</p>
+</section>
+<section><h3 id="c25s2">二、铺子挪远几条街，他怎么就放心了？</h3>
+<p>晚上收摊，弟弟问哥哥，“舍不得他走？”</p>
+<p>“好容易带出来个能顶午市的。再说，他头一回自己干，房租一交，万一没人来呢？”</p>
+<p>弟弟把图转过来看了看。</p>
+<p>“要是离咱们七八条街，租金一样，门口也差不多这么多人，开张那天你去不去搭把手？”</p>
+<p>“那还用说？我骑车过去，十来分钟。”</p>
+<p>弟弟往窗外指了指。</p>
+<p>“那家走着去更近。”</p>
+<p>有些心思，光问一句“你到底想不想让他开店”，还真不容易问出来。</p>
+<p>老板盼着徒弟出息，这些年当着人说了多少遍，自己也一直这么想。舍不得他走，怕他吃亏，样样都有。</p>
+<p>可刚才弟弟把那间铺子从斜对面往外挪了几条街，别的麻烦还在，老板连开张那天骑什么车去都想好了。</p>
+<p><strong>看样子，他还盼着一件事。这件事跟铺子离自家有多远，很有点关系。</strong></p>
+<p>咱们姑且让斜对面那家店开张一天。师父过去搭把手，常来吃面的那位大爷也过来了。</p>
+<p>大爷尝了一口，冲师父伸了伸大拇指。</p>
+<p>“行啊，跟你店里一个味儿。”</p>
+<p>“什么叫跟我店里一个味儿？您这半年吃的面，本来就是他做的。”</p>
+<p>这句话说出来，多得意。大爷擦擦嘴，又添了一句。</p>
+<p>“这边好。吃完去接孙子不用过马路了。往后我就上这儿来了。”</p>
+<p>师父盼着徒弟有回头客，也盼着明天中午，大爷还坐在自家那张靠窗的桌子旁。偏偏大爷一天只吃一顿午饭。</p>
+<p>街上也许能招来新客人，两家生意到底怎么样，还得等开了店才知道。眼下难的是，徒弟等着师父给个主意。有句话，当师父的实在不好意思说。</p>
+<p>两个愿望起了冲突，师父肯说出口的只有一个。另一个，也在替徒弟挑铺子。</p></section>
+<section><h3 id="c25s3">三、后门那三级台阶，怎么就成了不能租的理由？</h3>
+<p>咱们把刚才那场开张的热闹收起来。铺子还空着，钱也没交。</p>
+<p>第二天下午，徒弟过来听师父的意见。</p>
+<p>老板已经在图上画了几个圈。第一个圈在后门。</p>
+<p>“我早上过去看了一下。你那后门有三级台阶，知道吧？”</p>
+<p>“知道。”</p>
+<p>“面粉从哪儿进？”</p>
+<p>“后门。”</p>
+<p>“牛肉呢？”</p>
+<p>“也走后门。”</p>
+<p>“晴天还好说。一下雨，几十斤一袋的东西，一趟趟往上搬。送货的把东西往底下一放就走，你还得从厨房抽个人出来。”</p>
+<p>徒弟点头，把这几样记在旁边。</p>
+<p>老板把笔帽套上。</p>
+<p>“听我的，再看看别的街吧。”</p>
+<p>徒弟一愣，扭头往自家厨房那边看了看。</p>
+<p>“师父，咱家后门不也有三级吗？”</p>
+<p>“咱家后头有个坡。”</p>
+<p>“那个坡，前年您带我找人做的啊。”</p>
+<p>两个人一起往后门走。那块带防滑纹的铁板还在，靠墙一头有块漆掉了，露出底下的一小片锈。</p>
+<p>前年，徒弟刚到店里没多久，有一回问过老板，进趟货这么麻烦，当初怎么偏偏挑了这么个地方？</p>
+<p>老板那时候说，“前门一天过那么多人，为了后头这三级台阶，就把这地方让给别人？”</p>
+<p>徒弟记得挺清楚。后来量尺寸，卷尺的一头还是他给按着的。</p>
+<p>咱们先看看，师父刚才有没有说假话。</p>
+<p>有三级台阶。确实不方便。雨天卸货得多费工夫，送货的人愿不愿意帮着往里抬，还真得提前问问。</p>
+<p>拿着这些话到斜对面去，一条一条对，多半都对得上。</p>
+<p>可有件事，你拿着卷尺也量不出来。</p>
+<p><strong>当年给自己挑铺子，看见三级台阶，他接着往下算，搭个坡得花多少钱。今天给徒弟挑铺子，算到三级台阶，这笔账就算完了。</strong></p>
+<p>有时候，一个人盼着得到某个答案，用不着改动手里的数字。只要在一个恰好对自己有利的地方停下来，就够了。</p>
+<p>要是把刚才省掉的那一步算完，得先绕到后门去。</p><p>量一量门外有多宽，问问房东让不让搭坡。真搭不了，再看看有没有别的法子卸货，把多出来的工钱跟前门那一中午的生意放在一起算。</p><p>算到最后，完全有可能发现，这间铺子真不能租。</p>
+<p>那倒好。徒弟知道下回再去看铺子，除了数前门有多少人，还得带把卷尺，绕到后头去看看。</p>
+<p>刚才师父教给他的，却很可能只有一句话。</p>
+<p>这条街上，同样三级台阶，师父那家能开，我这家不能开。</p>
+</section>
+<section><h3 id="c25s4">四、承认自己怕丢生意，还能替徒弟出主意吗？</h3>
+<p>老板用脚尖碰了碰那块铁板。</p>
+<p>“有个事，我得先跟你说实话。”</p>
+<p>徒弟等着。</p>
+<p>“我巴不得你开远点儿。”</p>
+<p>“我知道。”</p>
+<p>这回轮到师父愣了。</p>
+<p>“知道你还来问我？”</p>
+<p>“这条街上下雨天哪一头人多，哪栋楼周末有人上班，我不问您，问谁啊？”</p>
+<p>老板想了想。也是。这条街上，真数得出来中午十二点到十二点半有多少人从门口经过的，除了附近几家开饭馆的，还真不大好找。</p>
+<p>徒弟又问，“那您要是真不愿意我在这儿开，我就再去找找？”</p>
+<p>你看，师父肯把话挑明，徒弟知道该怎么听那句“再看看别的街”了。可眼前又添了一件事。</p>
+<p>本来来问问师父，这铺子值不值得租。现在多了一道题，明知道师父想让我开远一点，我要是还租，往后见面，怎么跟他打招呼？</p>
+<p>有时候，别人肯把自己的为难告诉你，你心里更有数了，嘴上反倒更难说那个“不”字了。</p>
+<p>老板把图摊回桌上，拿笔在后门那个圈边上写了两个字。</p>
+<p>“量宽。”</p>
+<p>“这儿你自己去量。前头有多少人，明天我陪你站一中午。回去你自己跟家里商量，定好了再告诉我。”</p>
+<p>“那您说的，想让我开远点儿……”</p>
+<p>“我还想呢。”</p>
+<p>这回徒弟笑了。</p>
+<p>师父得给店里的人发工钱，也盼着徒弟头一回做生意就做成。这两件事，到了第二天中午，一件也没放下。</p>
+<p>十一点半，两个人站在斜对面那间空铺子门前，一人拿了张纸。</p>
+<p>早些年，师父教徒弟看铺子，怕他一眼望过去觉得满街都是人，回来一问有多少，又说不出个数。教了个笨办法。</p>
+<p>找一条看得清的地砖缝。过去一个人，画一笔。五笔一个“正”字。数到十二点半，回来咱们再算。</p>
+<p>刚开始，两个人都没说话。</p>
+<p>过了一会儿，徒弟问，“师父，刚才那俩人过去又折回来了，算几回？”</p>
+<p>“咱们想知道有多少人，回来就别再算了。”</p>
+<p>“您认得出来？”</p>
+<p>“认得。靠窗坐的那老两口，男的从来不要香菜。”</p>
+<p>又过去一个。老板低下头，在纸边上添了一行小字。</p>
+<p>“总加一份牛肉。”</p>
+<p><strong>徒弟在数路过的人。师父数着数着，数起了里面有多少张熟面孔。</strong></p>
+<p>两个人都在帮新店数客人。一张纸上记的是可能多出来的生意，另一张纸上记的是可能失去的生意。</p></section>
+<details class="notes" id="notes25"><summary>研究注释与出处<span>第二十五章</span></summary><div class="notebody"><p>师徒、铺子和客流都是情境举例。开张当天的对话是设想。两个目标可以同时存在。没有说出口的顾虑是否影响了建议，需要结合更多事实来看。</p><div class="tablebox"><table>
+<thead>
+<tr>
+<th>正文主张</th>
+<th>出处与证据类型</th>
+<th>证据边界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>多个目标发生冲突，可能涉及有限资源，也可能涉及目标本身的关系</td>
+<td><a rel="noopener noreferrer" target="_blank" href="https://pubmed.ncbi.nlm.nih.gov/29201013/">Gorges 与 Grund（2017）</a>，理论梳理与系统综述</td>
+<td>文献讨论目标冲突的不同形式和量度。店铺能否共赢是实际经营问题，故事没有假定客流总量固定。</td>
+</tr>
+<tr>
+<td>想得到的结论可能影响人如何寻找、组织和评估理由</td>
+<td><a rel="noopener noreferrer" target="_blank" href="https://pubmed.ncbi.nlm.nih.gov/2270237/">Kunda（1990）</a>，理论综述</td>
+<td>“算到哪一步停下来”是本书的解释角度。两扇后门的条件可能不同，不能仅凭建议不同认定当事人故意偏袒自己。</td>
+</tr>
+<tr>
+<td>说出自身利益关系，有时也会给听建议的人带来顺从压力</td>
+<td><a rel="noopener noreferrer" target="_blank" href="https://pubmed.ncbi.nlm.nih.gov/23088229/">Sah、Loewenstein 与 Cain（2013）</a>，六项实验</td>
+<td>研究中的建议与利益冲突有特定安排，结果随披露方式和决定环境而变。师徒对话只演示一种可能，并非所有坦白都会增加压力。</td>
+</tr>
+</tbody>
+</table></div><a class="back" href="#c25">回到本章开头 ↑</a></div></details>
+<footer><a href="#toc">↑ 全书目录</a><a href="#p6">成为自己系统的管理员 →</a></footer>
+</article>
+<section id="p6" class="wrap part"><p class="eyebrow">第六篇</p><h2>重新管理自己</h2><h3>看清自己怎么想，能多出哪一种选择？</h3><p>师徒两人站在同一个路口，手里各有一张纸。先看看自己在算什么，再挑出一句值得改的老话。接着分清谁能做主，试试换个办法办事。到最后，咱们还得看看，费了这么大工夫，日子里能不能真多出一点余地。</p><div class="steps"><a href="#c26"><small>26</small>说好数路人，怎么数起了熟客</a><a href="#c27"><small>27</small>一句老话，有时改几个字就够了</a><a href="#c28"><small>28</small>谁能打断你，谁能替你拍板</a><a href="#c29"><small>29</small>先换个查法，再试试改条件</a><a href="#c30"><small>30</small>省下来的时间，后来归谁了</a><a href="#c31"><small>31</small>怎样在排班表上给自己空出一个星期天</a></div></section>
+<article id="c26" class="wrap"><header><a class="eyebrow" href="#p6">第六篇　重新管理自己</a><h2><span>第二十六章</span>成为自己系统的管理员</h2></header>
+<section><h3 id="c26s1">一、说好替徒弟看铺子，怎么数起了自家的熟客？</h3>
+<p>十二点半，徒弟把笔帽扣上了。</p>
+<p>“师父，您看这地方值不值得租？”</p>
+<p>师父把两张纸并排一放。</p>
+<p>徒弟那张纸上，一排一排的“正”字。自己这张纸上也有，旁边还多了几行小字。</p>
+<p>“不吃香菜。”</p>
+<p>“总加一份牛肉。”</p>
+<p>“礼拜三带孩子来。”</p>
+<p>徒弟拿手一指，“这几个圈是什么意思？”</p>
+<p>“咱店里吃过饭的。”</p>
+<p>“有多少？”</p>
+<p>师父低头看了一眼，“十七个。”</p>
+<p>“那一共过去多少人？”</p>
+<p>这回他得从头数。</p>
+<p>十一点半，师父说他来帮徒弟看地方。十二点半，他还是这么想。直到徒弟问了这两个数，他才有机会看见，这一个钟头，自己还在替谁算账。</p>
+<p>平常咱们盯着铺子。偶尔把眼睛挪回来，看一眼自己刚才是怎么看铺子的。<strong>能发现自己的心思拐到了哪儿，也能决定接下来往哪儿看，就算当了一回自己这套系统的管理员。</strong></p>
+</section>
+<section><h3 id="c26s2">二、同一个熟客走过去，师徒俩各看见了什么？</h3>
+<p>徒弟听说有十七个，倒挺高兴。</p>
+<p>“这么说，光您认得的，爱吃面的就有十七个。”</p>
+<p>师父也刚好想到这十七个人。</p>
+<p>他想的是，往后这十七个人里头，能有几个还肯多过一道马路，到我那儿吃？</p>
+<p>咱们挑一个出来。就挑那个总加一份牛肉的。</p>
+<p>你来看看，下面几句话，师父有把握说到哪一句。</p>
+<p>这个人今天中午从这间铺子门口走过去了。</p>
+<p>他在师父的店里吃过不少回面。</p>
+<p>要是这儿开了家新面馆，他会进去尝尝。</p>
+<p>他要觉得味道差不多，往后就不去老店了。</p>
+<p>师父心里也许连最后一笔账都算出来了。这个人一礼拜来三回，一回多加一份牛肉，一个月下来……</p>
+<p>先把这一个月的牛肉钱放一放。</p>
+<p>刚才那四句话，前两句他都亲眼见过。第三句得等徒弟开了张才知道。至于第四句，哪怕开张那天这人真进去了，端了碗面在窗前坐下，师父也还不知道。</p>
+<p>兴许他今天在这家吃，明天去那家吃。兴许他吃完了特意过来告诉师父，“你徒弟那儿，牛肉可没你给得多。”</p>
+<p>徒弟也别急着高兴。十七个人肯进老店，凭什么就肯进你这家？</p>
+<p>看见一张熟面孔，顺着往下想几步，挺有用。要是连想都想不到，师父哪会提前考虑，徒弟开了店，自己明年还续不续那么大的门面？</p>
+<p>麻烦出在过一会儿，有人问起这间铺子，他顺嘴说了这么一句。</p>
+<p>“我今天特意去数了数。光一个钟头，就得分走我十七个客人。”</p>
+<p><strong>前半句里的“数了数”，很容易让人连后半句也一块儿信了。</strong></p>
+<p>包括他自己。</p>
+</section>
+<section><h3 id="c26s3">三、发现自己想偏了，接下来怎么办？</h3>
+<p>假如现在劝师父一句，“你得站在徒弟的角度，客观一点。”</p>
+<p>他点头答应了。</p>
+<p>过一会儿，那对老两口又从街对面绕回来。你猜他还能不能一眼认出那位不吃香菜的大爷？</p>
+<p>咱们换个办法。</p>
+<p>师父把纸推到徒弟面前，先在那十七个圈上头写了三个字。</p>
+<p>“我认得。”</p>
+<p>徒弟瞧了瞧，“那您不认得的呢？”</p>
+<p>“怎么了？”</p>
+<p>“每天中午来吃面，吃完把碗一放就走，没跟您说过话的，您都认得吗？”</p>
+<p>这倒问住他了。店里最忙的一个钟头，他常常连头都抬不起来。</p>
+<p>“那十七个，咱们先搁这儿。你要租这地方，房东一个月要你多少钱？”</p>
+<p>徒弟报了个数。</p>
+<p>“你算算，房租工钱这些钱摊到一天，得卖多少碗才够？早晚两顿大概能卖多少，中午这一个钟头，你指望它卖多少？”</p>
+<p>问到这儿，徒弟翻出手机。他早就算过这笔账。</p>
+<p>“那明天还来这儿数人？”</p>
+<p>“来。你看那边，挨着的三家小饭馆。明儿咱俩分开站，看看这一个钟头，有多少人走到这儿，拐进去吃饭了。”</p>
+<p>路过的，肯在这里吃午饭的，愿意进你这间店的，隔着好几步。再来几趟也未必能把最后一步弄清楚。可现在，徒弟知道了哪一步还值得来一趟。</p>
+<p>师父呢？他也有件事得回店里查查。那十七个人，最近还常来吗？有几位，他上回见着，好像已经是去年了。</p>
+<p>两个人各有一笔账要算。这一回，分开算了。</p>
+<p>有时候，你在电脑前查了两个钟头的资料，也可以看看自己刚才记下了些什么。</p>
+<p>你原来想弄清楚的是“这份工作值不值得去”。笔记里却全是“这家公司究竟有多大”。至于去了以后，带你的人是谁，头一年能学到什么，一行也没有。</p>
+<p>公司有多大，当然可以接着查。只是下一通电话，你也许想换个人打了。</p>
+</section>
+<section><h3 id="c26s4">四、脑子里那些“预装程序”，都得跟它们作对吗？</h3>
+<p>要是人有爱省力的倾向，咱们当了管理员，头一件事就得跟它作对吗？</p>
+<p>早餐跟着旁边那桌点碗面，省事。等你准备拿出这些年攒下的钱租隔壁那间门面，光看这桌人吃得挺香，恐怕还得再打听打听。</p>
+<p>咱们用“预装程序”比喻人先天就有的一些倾向。至于眼下这个念头打哪儿来，得另外看。</p>
+<p>师父一想到可能少卖几碗面，心里就有点发紧。要是小时候听惯了大人念叨“做买卖就怕对门开同行”，自己开店又吃过一回这样的亏，今天这一下发紧，哪一分是天生的，哪一分是听来的、自己学来的，凭这张纸可分不出来。</p>
+<p>至于“大家都这么选”，有时候人家确实比你知道得多。有时候你知道得挺清楚，只是不大愿意当着那么多人的面说自己另有打算。</p>
+<p>要是给自己另装一条规矩，凡是大家都选的，我一律不选，倒也省事。</p>
+<p>你还是得先看看大家选了什么。</p>
+<p>这位管理员自己也得吃饭睡觉，也有忙不过来的时候。要是脑子里每冒出一个念头，都得交给他签个字，过不了几天，他就跟小周一样，连饭都没工夫吃了。</p>
+<p>刚才这个中午，他能赶上一回，已经帮了大忙。</p>
+<p>头一天，师父就跟徒弟说了，“我巴不得你开远点儿。”他以为把这句话说出来，两个人心里就都有数了。</p>
+<p>今天低头看看那十七个圈，他才知道，昨天说清楚的事，今天照样能牵着他的笔走。</p><p>他能把手里写的“十七个”改成“我认得十七个”。只多这三个字，就把亲眼看见的事和心里担心的事分开了。</p><p>他把两张纸叠起来，还有句话没好意思说。</p>
+<p><strong>“人家叫我一声师父，我怎么还在算他会抢我几碗面呢？”</strong></p>
+</section>
+<details class="notes" id="notes26"><summary>研究注释与出处<span>第二十六章</span></summary><div class="notebody"><p>“管理员”比喻人检查自己如何判断、据此调整做法的能力。两张纸是故事中的办法。看见自己的记录能提供线索，也可能漏掉当时没有写下来的考虑。</p><div class="tablebox"><table>
+<thead>
+<tr>
+<th>正文主张</th>
+<th>出处与证据类型</th>
+<th>证据边界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>判断一件事和判断自己有多大把握，可以分开考察。</td>
+<td><a rel="noopener noreferrer" target="_blank" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4097944/">Fleming 与 Lau（2014）</a>，元认知测量综述</td>
+<td>正文里，师父认得十七个人，有把握说他们来吃过面，却没把握说他们以后会去哪家店。研究讨论把握与实际表现怎样对应，师徒的情形是生活中的类比。</td>
+</tr>
+
+</tbody>
+</table></div><a class="back" href="#c26">回到本章开头 ↑</a></div></details>
+<footer><a href="#toc">↑ 全书目录</a><a href="#c27">清理认知垃圾 →</a></footer>
+</article>
+<article id="c27" class="wrap"><header><a class="eyebrow" href="#p6">第六篇　重新管理自己</a><h2><span>第二十七章</span>清理认知垃圾</h2><p class="subtitle">一句老话，只改半句</p></header>
+<section><h3 id="c27s1">一、好师父就不该心疼自己的生意吗？</h3>
+<p>假如人的脑子也能像电脑一样，点一下，扫出一批可以清理的东西。</p>
+<p>面馆老板今天中午想到的这几件事，你准备替他删掉哪一件？</p>
+<p>第一件，徒弟看上了街对面那间铺子。</p>
+<p>第二件，我怕他把老店的客人分走。</p>
+<p>第三件，做师父的，就不许有这种想法。</p>
+<p>他自己最想删的，大概是第二件。</p>
+<p>咱们就照他的意思试一回。</p>
+<p>以后徒弟一开口，他便跟自己说，我得一心一意替他打算。老店的事，不许想。</p>
+<p>过两天，徒弟打电话来。</p>
+<p>“师父，后门量过了，够宽。房东也答应了，能铺块铁板，跟咱们店一样。您看还有什么问题？”</p>
+<p>师父想了想。</p>
+<p>“你去瞧瞧下水道。”</p>
+<p>下水道当然该瞧。面馆一天要用多少水，真堵上两回，楼上楼下都能来找你。</p>
+<p>下水道也没问题呢？</p>
+<p>“那条街冬天风大，门朝那边开，客人一进一出，坐门口的人怎么吃饭？”</p>
+<p>这几通电话是咱们替他设想的。冬天坐在门口冷，很可能是真的。可假如租铺子的是师父自己，风大的事，他会拿来跟房东谈谈租金，还是当场转身就走？</p>
+<p>看铺子那天，他已经跟徒弟说过，“我巴不得你开远点儿。”</p>
+<p>说这话的时候，他心里不大好受。可有了这句话，徒弟就能问他，“师父，您说的风大，咱们店门口挂的那幅厚帘子，管用吗？”</p>
+<p>“管用。就是得勤洗。”</p>
+<p>你看，他还是心疼自己的生意。徒弟也从他这儿问到了有用的话。</p>
+<p>咱们回到开头那三句。先把第三句里的“不许”拿掉，再看看第二句。</p>
+<p>我怕他分走生意。这件事值得我回去好好算算。等他来问房租和下水道，我也得留个心眼，别光替他挑毛病。</p>
+<p><strong>一个原来急着要删掉的念头，现在倒能给自己提个醒。</strong></p>
+</section>
+<section><h3 id="c27s2">二、“我才开了两家店”，多出来的那个“才”怎么算？</h3>
+<p>这位师父早先也给自己出过一道难题。</p>
+<p>还记得那次同学聚会吗？</p>
+<p>老同学问他开了几家店。他说，“嗨，才两家。”</p>
+<p>席间又有人说，跟他同一年学做面的一个小伙子，已经开到第六家了。</p>
+<p>今天咱们索性请那位小伙子来，坐到他对面。</p>
+<p>“你开第三家的时候，前头两家谁看着？”</p>
+<p>“各有一个店长，都是自己带出来的。”</p>
+<p>老板追着问，新店长头一回独自管午市，你站在哪儿？</p>
+<p>那人说，头一天他就站在柜台旁边。伙计端一碗面出来，先看他一眼。新店长说先上三号桌，伙计照样看他。到晚上，他也不知道新店长到底管不管得了这家店。</p>
+<p>“后来呢？”</p>
+<p>“我上隔壁剪了个头。”</p>
+<p>老板笑了。他自己带徒弟，也干过站在门口不进去的事。</p>
+<p>两个人聊到这儿，一个想学怎么带店长，一个肯把走过的弯路讲给他听。至于老板自己也得开够六家店，谁提过这事呢？</p>
+<p>奇怪。饭桌上两句话，他原先几乎一口气就能说完。人家都开六家了，我才两家。聊了一顿饭，人家还是六家，自己还是两家。中间那个“才”，好像不大用得着了。</p>
+<p>这里头有一笔很划算的买卖。</p>
+<p><strong>人家花了开六家店的工夫，才摸索出来的办法，你拿回去，开两家店也用得上。</strong></p>
+</section>
+<section><h3 id="c27s3">三、别人教的规矩，都可以扔掉吗？</h3>
+<p>有个朋友听到这儿，也想通了一件事。</p>
+<p>“同事结婚，大家随五百。五百这个数，是别人定的。我何必拿别人的标准要求自己？”</p>
+<p>这话你大概愿意听他再往下说说。</p>
+<p>“还有，上个月我跟老陈借了五百，说好星期五还。讲信用，不也是从小别人教我的吗？”</p>
+<p>这回你大概要替老陈说句话了。</p>
+<p>咱们先把两笔钱都放在桌上。</p>
+<p>同事结婚，别人随多少，能帮你拿个主意。你刚进单位，手头又紧，跟人家也只有点头的交情。要跟每一位同事都照这个数来，一月赶上三场，房租就得另想办法了。</p>
+<p>不过，假如上回你家办喜事，这位同事特地替你跑了一天，又在你最缺钱的时候给你搭过一把手。今天再说起这五百，你心里恐怕又是另外一笔账。</p>
+<p>那就把这份交情也算进去。钱不凑手，能不能请一天假，早点过去帮他接接人？</p>
+<p>再看看老陈。</p>
+<p>星期四晚上，老陈跟家里说，“明天那笔钱就回来了，够给孩子交费了。”</p>
+<p>你到星期五才告诉他，“我想过了，人得学会按自己的节奏生活。”</p>
+<p>你这边把一条规矩清理掉，老陈那边得赶紧借五百块钱。</p>
+<p><strong>随礼有大家照着办的惯例，还钱有你亲口答应的日子。</strong>拿不准一条老规矩该不该改，可以留意一件事。有没有人听了你的一句准话，已经拿它去安排了自己的事。</p>
+</section>
+<section><h3 id="c27s4">四、一句老话，能不能只改掉半句？</h3>
+<p>“自己的事情自己扛，千万别给人添麻烦。”</p>
+<p>这句话，你要清理到哪儿去？</p>
+<p>有一年，店里一位伙计发现，明天中午那笔团餐，自己把日子记迟了一天。按现有的备料，少四十份。</p>
+<p>他没吭声。先给平常送菜的人打电话，接着问附近几家店，最后骑车去了趟市场。问了一圈，缺的那样菜没买齐。回到店里，已经快收摊了。</p>
+<p>老板说，“你怎么不早告诉我？”</p>
+<p>“我自己记错的。想先看看能不能自己补上。”</p>
+<p>老板给订餐的人打了个电话。那边说，换样菜也行，可菜单下午就发给大家了。我现在得再挨个问一圈，看看有没有人吃不了。</p>
+<p>你看，这位伙计为怕给别人添麻烦，自己跑了好几趟。要是下午三点钟就吱一声，老板也只用打这么一通电话。接电话的那个人，发一遍菜单就够了。</p>
+<p>那往后得教他，凡事都去问老板？</p>
+<p>等一下。事情是他记错的，他愿意跑市场，愿意把缺的菜补齐，这半句话，谁舍得扔？</p>
+<p>把原来的话换个说法试试。</p>
+<p>“出了岔子，我负责补。要是别人也得跟着改安排，我先告诉他。”</p>
+<p>咱们这章的题目叫“清理认知垃圾”。真清理到最后，有时只清出去几个字。</p>
+<p>“才”两家。</p>
+<p>好师父“绝不能”有这种念头。</p>
+<p>自己的事，“无论如何”都别去麻烦人家。</p>
+<p>留下来的经验，有的还能再用好多年。</p>
+</section>
+<details class="notes" id="notes27"><summary>研究注释与出处<span>第二十七章</span></summary><div class="notebody"><p>“认知垃圾”是本书对需要重新审视的判断和规矩的通俗说法。是否值得保留，还涉及承诺、处境和价值取舍。饭桌谈话和团餐都是情境举例。</p><div class="tablebox"><table>
+<thead>
+<tr>
+<th>正文主张</th>
+<th>出处与证据类型</th>
+<th>证据边界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>一个人怎样看待自己心里的念头和感受，值得和念头本身分开讨论。</td>
+<td><a rel="noopener noreferrer" target="_blank" href="https://pubmed.ncbi.nlm.nih.gov/28703602/">Ford 等（2018）</a>，实验室、日记与追踪研究</td>
+<td>研究涉及对内心体验的接纳和情绪反应。师父如何给徒弟提建议是故事推演。</td>
+</tr>
+<tr>
+<td>选择跟谁比较、比较以后怎样评价自己，是两个可分开研究的问题。</td>
+<td><a rel="noopener noreferrer" target="_blank" href="https://pubmed.ncbi.nlm.nih.gov/29144145/">Gerber、Wheeler 与 Suls（2018）</a>，社会比较元分析</td>
+<td>比较的影响随条件变化。把同行的办法和他的开店目标拆开，是本章提出的用法。</td>
+</tr>
+</tbody>
+</table></div><a class="back" href="#c27">回到本章开头 ↑</a></div></details>
+<footer><a href="#toc">↑ 全书目录</a><a href="#c28">管理自己的系统权限 →</a></footer>
+</article>
+<article id="c28" class="wrap"><header><a class="eyebrow" href="#p6">第六篇　重新管理自己</a><h2><span>第二十八章</span>管理自己的系统权限</h2></header>
+<section><h3 id="c28s1">一、手机一响，谁就能把你手里的事叫停？</h3>
+<p>上回小周出门跟客户谈运费，漏看一条消息，等他回复，车已经照旧地址开走了。照他事后想的办法，咱们让这场会再开一遍。这回手机就放桌上，声音也打开。</p>
+<p>客户拿笔在纸上画了两条线。</p>
+<p>“你看，车从这儿进，出来的时候要绕……”</p>
+<p>手机响了一声。</p>
+<p>小周低头瞧了一眼。</p>
+<p>“上周各条线路的统计表，大家有空看看。”</p>
+<p>“您接着说，出来的时候要绕哪儿？”</p>
+<p>过了一会儿，手机又响了一声。</p>
+<p>“明天谁值班？我有份文件托他带一下。”</p>
+<p>第三声响起来的时候，咱们先把手机扣过来。</p>
+<p>头两回都白看了。他想起那辆已经开出了院子的车，手又伸了过去。</p><p>他把手机翻了过来。</p>
+<p>“周哥，客户刚通知要换地址，车快出门了。”</p>
+<p>有个地方挺别扭。三条消息，头一条明明写着“有空看看”。第二条托人带文件，明天才用得着。发消息的两个人，谁也没打算叫小周把客户晾在那儿。</p>
+<p>可要知道眼下这条消息不着急，小周就得赶紧看它一眼。</p>
+<p>装软件时，屏幕上跳出“允许发送通知”。你点过一回“允许”，后来它每回要出声，倒用不着再征求你的意见了。</p><p>小周以前觉得，自己的毛病是开会时忍不住看手机。后来又觉得，自己的毛病是开会时没及时看手机。</p>
+<p>要弄清这个两难，得把几件事拆开。先分清谁能立刻打断我，哪些事通知我一声就够了。再说清谁能提建议，谁有权拍板，出了岔子谁来担。</p><p>这就是咱们这章讲的“权限”。先回到车开错方向的那天下午，看看小周跟年轻人摊在桌上的那张交接单。</p>
+</section>
+<section><h3 id="c28s2">二、拿掉“组长复核”这一栏，谁来管那辆车？</h3>
+<p>“周哥，你那一栏，我觉得可以拿掉。”</p>
+<p>“那怎么行？”</p>
+<p>这回，咱们接着往下看。年轻人接过小周递过来的笔，把“组长复核”那一栏折到背面。</p>
+<p>“就当今天你请假了。咱俩试一回。”</p>
+<p>三点四十，客户说要改地址。新地址还没发过来。</p>
+<p>年轻人说，“现在我还没法告诉司机往哪儿开。”</p><p>小周点点头。</p><p>“可我已经能告诉仓库，先别让这辆车出门。”</p><p>他拿笔在纸上画了个圈。</p><p>“这一通电话，我想先打。”</p><p>小周说，“上回你一喊停，老马说几辆车全堵在门口了。”</p>
+<p>“所以我得告诉他是哪辆车先别出门。车停哪儿，后面那辆要不要先装，他比我清楚。”</p>
+<p>小周还有个顾虑。上回给分厂送包装箱，连客户报的地址都不对。年轻人倒问了他一句。</p>
+<p>“您知道马路对面还有个院。可上回您签完字，存下来的只有一个定位。换个刚进组的，他上哪儿知道去？”</p>
+<p>那天下午，他们给几个常出岔子的地方各添了一句说明。再把改地址这件事拆开，拿去跟主管和仓库商量。</p>
+<div class="tablebox"><table>
+<thead>
+<tr>
+<th>事情到了哪一步</th>
+<th>谁可以做主</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>原地址已经不能用了</td>
+<td>经办人马上通知仓库，报清车号和单号，等仓库回话确认已拦住这辆车。</td>
+</tr>
+<tr>
+<td>后面的车还要装货</td>
+<td>仓库现场安排车位和装货顺序。</td>
+</tr>
+<tr>
+<td>客户确认了新地址和收货人</td>
+<td>经办人更新单子，通知车队，核对司机回传的地址。确认一致，再通知仓库放行。</td>
+</tr>
+<tr>
+<td>联系不上司机，或者客户和收货人的说法对不上</td>
+<td>暂不放行，直接打给当班负责人处理。</td>
+</tr>
+</tbody>
+</table></div>
+<p>咱们拿这套新办法，再过一遍开头那场会。</p>
+<p>“周哥，客户刚通知要换地址，车快出门了。”</p>
+<p>原来这句话发出去，年轻人得等着小周看见。现在他先给仓库打了电话，办完了才往群里发。他在后面多添了一句。</p>
+<p>“仓库回话了，车还在院里。”</p>
+<p>这下，小周敢把群消息调成静音了。真有当班的人解决不了的事，还有电话能找到他。</p>
+<p><strong>小周终于可以等客户把那两条线画完。</strong></p>
+</section>
+<section><h3 id="c28s3">三、小周能安心关手机，轮到谁不敢关了？</h3>
+<p>可新办法拿去试的头一天，年轻人下班走到门口，又回来了。</p>
+<p>“周哥，六点以后，客户还往我手机上发怎么办？”</p>
+<p>“有急事你就……”</p>
+<p>小周说到一半停了下来。</p>
+<p>几个月以前，这话他也跟自己说过。有急事就看一眼。到后来，连洗澡的时候，手机都得搁在伸手够得着的地方。</p>
+<p>要是从今天起，轮到这个年轻人天天惦记有没有急事，算一算，全组一共省下了几个人的晚上？</p>
+<p>他们把值班电话给了常来往的客户。临下班，手上有改动还没办完的单子，交给接班的人。对方接过去，回句话，知道哪辆车还不能放，接下来等谁的信。</p>
+<p>年轻人试着交了一回。</p>
+<p>“这张等客户给定位。那张已经核完了，等司机回话。”</p>
+<p>接班的同事把两张单子复述了一遍，接着问他，“你怎么还不走？”</p>
+<p>“我等司机回一下，快了。”</p>
+<p>“那你刚才把它交给我干什么？”</p>
+<p>你看，单子交出去，手倒未必松得那么快。</p>
+<p>又过了几天，客户临时通知换地方。年轻人按说好的办法先叫住了车。问清楚才知道，跟上一次一样，从一号门换到二号门。</p>
+<p>老马打电话过来，“就这么点事，也值得让师傅把车挪回去？”</p>
+<p>年轻人拿着电话，看了看小周。</p>
+<p>小周把电话接了过去。</p>
+<p>“老马，这事我们商量过。刚报换地方的时候，还不知道换到哪儿。你要是觉得挪车费事，咱俩下午看看，门口能不能留个位置。”</p>
+<p>到了下午，真去看过了。门口窄，留不出位置。两个人又想了个办法，碰上这种电话，接起来先多问半句，“还在原来那个院里吗？”</p>
+<p>纸上写着年轻人有权叫停车。可他得亲眼看看，当真让司机白等了几分钟，组长会怎么说。</p><p>小周明明可以把电话递回去，说一句“他自己决定的，你问他”。</p><p>那句话，他没说。</p>
+</section>
+<section><h3 id="c28s4">四、愿意听一个人的话，就得照他说的做吗？</h3>
+<p>电脑上的权限，咱们挺会分。</p>
+<p>许一个软件读文件，要它替你找出重复的照片。等它问，能不能顺手把那些照片删了，你也许就把手机拿回来，打算先看一遍。</p>
+<p>到了生活里，有些事一开头也分得挺清楚。</p>
+<p>“爸，您帮我问问，那家食品厂月底做账，一般得忙到几点？”</p>
+<p>说这话的是小周的妹妹。她学会计，一份工作在老家县城，月薪六千。另一份在大城市，月薪九千。</p>
+<p>父亲骑车去了趟厂里，连食堂一顿饭多少钱都打听到了。</p>
+<p>假如这时候，厂里的熟人顺口问他，“那我就跟人事上说一声，你闺女下礼拜一来？”</p>
+<p>父亲手里攥着那么多消息，唯独有一条，他还得回去问闺女。</p>
+<p>咱们再替这姑娘找个帮手。把两份工资、房租、上下班的花费交给 AI，叫它算算，一年下来能各剩多少钱。再请它把来回看父母的车票也算进去。</p>
+<p>它问她，“打算多久回家一趟？”</p>
+<p>她刚要写一个月一趟，想起父亲那句话。</p>
+<p>“她再一走，往后这张桌子就剩我跟你妈了。”</p>
+<p>她把一个月一趟改成了两趟。过一会儿，又改了回来。</p>
+<p>车票多少钱，算一趟就知道。自己究竟愿意把多少个周末花在来回的路上，换几顿坐在一块儿吃的晚饭，她得慢慢想。</p>
+<p>父亲的话分量很重。她愿意让它重一点，这也是她的主意。</p>
+</section>
+<details class="notes" id="notes28"><summary>研究注释与出处<span>第二十八章</span></summary><div class="notebody"><p>“权限”是本书用来区分打断、通知、建议、决定和承担后果的比喻。表格只演示故事里几个人怎样分工，省略了其他履约要求。小周妹妹选工作的片段延续第十章，假设对话用来区分获得信息与代人决定。</p><div class="tablebox"><table>
+<thead>
+<tr>
+<th>正文主张</th>
+<th>出处与证据类型</th>
+<th>证据边界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>通知本身也可能打断正在做的事。</td>
+<td><a rel="noopener noreferrer" target="_blank" href="https://pubmed.ncbi.nlm.nih.gov/26121498/">Stothart、Mitchum 与 Yehnert（2015）</a>，注意任务实验</td>
+<td>特定实验任务中，参与者即使没有操作手机，表现也可能受到影响。开会时的损失没有按次数推算。</td>
+</tr>
+<tr>
+<td>惦记工作消息、觉得需要迅速回复，和下班后的恢复有关。</td>
+<td><a rel="noopener noreferrer" target="_blank" href="https://pubmed.ncbi.nlm.nih.gov/25365629/">Barber 与 Santuzzi（2015）</a>，量表与关联研究</td>
+<td>涉及回复期待、睡眠等指标。不能据此认定某种值班办法一定奏效。</td>
+</tr>
+</tbody>
+</table></div><a class="back" href="#c28">回到本章开头 ↑</a></div></details>
+<footer><a href="#toc">↑ 全书目录</a><a href="#c29">更新算法与操作系统 →</a></footer>
+</article>
+<article id="c29" class="wrap"><header><a class="eyebrow" href="#p6">第六篇　重新管理自己</a><h2><span>第二十九章</span>更新算法与操作系统</h2></header>
+<section><h3 id="c29s1">一、你再也不想跑的那六趟路，究竟教会了你什么？</h3>
+<p>小周的妹妹愿意听父亲的意见，最后那一步留给自己走。可有时候，替你拿主意的人，恰好就是从前的你。</p><p>还记得第八章里，你为讨钱跑的那六趟路吗？咱们回到那位老相识又来找你合伙的那天。他把新方案摊在桌上，你看见他的名字，就想把方案推回去。</p><p>三次合伙，客户把钱付给他，月底再由他分给你。三次都得催。最后一次你跑了六趟，单程两个钟头，光在路上就花了二十四个钟头。</p>
+<p>钱拿到手那天，你在回来的车上就拿定了主意。往后这人再来找我，说什么也不干了。</p>
+<p>那天的你，没见过今天这份方案的最后一页。</p>
+<p>“这次咱俩合伙，客户把你那份钱直接付给你，不用再经我的手。”</p>
+<p><strong>再看这份方案，有两处可以改。先查什么，后查什么，是咱们说的算法。哪些条件你从一开始就认定动不得，牵涉到更底下那层“操作系统”。</strong></p>
+<p>先看这回，你打算从哪儿查起。</p>
+</section>
+<section><h3 id="c29s2">二、三个人都提起那六趟路，究竟有几份证据？</h3>
+<p>你给两个朋友打了电话。</p>
+<p>第一个说，“跟他做生意，你还敢？你忘了上回你跑了多少趟？”</p>
+<p>第二个说，“别接。我听说有人为了跟他要账，跑了五六趟都没要回来。”</p>
+<p>“你听谁说的？”</p>
+<p>报出来的名字，正是你刚才打电话的那一位。</p>
+<p>“那人后来拿到钱了吗？”</p>
+<p>“这倒没听说。”</p>
+<p>“拿到了。第六趟拿到的。”</p>
+<p>“你怎么知道？”</p>
+<p>“我跑的。”</p>
+<p>一桩旧事转了一圈，又回到了自己耳朵里。连最后拿到了钱那一截也传丢了。</p>
+<p>第三个电话，你打给了第十章里那位朋友。当初你劝他别接，他多问了一句钱经谁的手。后来他跟客户讲好，钱分两笔付，这才接了那笔生意。</p><p>“后来，钱真是这么付的吗？”</p>
+<p>“是。”</p>
+<p>“按时拿到了？”</p>
+<p>“晚了一个多月。”</p>
+<p>你可能刚想接一句，“我就知道。”</p>
+<p>先听听他后面那半句。</p>
+<p>“这回他也跟我一块儿等。”</p>
+</section>
+<section><h3 id="c29s3">三、收款办法变了，哪些风险跟着变了？</h3>
+<p>那笔生意，他们俩给一家新店做东西。这位朋友做柜台，老相识做货架。</p>
+<p>柜台先做好了，装好了。店主试过抽屉，开合都顺，底下的脚也调平了。</p>
+<p>“那我这份钱是不是可以结了？”</p>
+<p>“你问问做货架的，催他快点儿。你们这单都齐了，我就给你们结。”</p>
+<p>货架有几块板子尺寸不合适，得重新订。等到装好，过了一个多月。</p>
+<p>钱倒真分两笔打过来了。那位老相识一分钱也没经手。</p>
+<p>你低头看看自己手里的方案。现在，你想给这次的客户打个电话。</p>
+<p>假如对方这样答复你。</p>
+<p>“可以分两笔打款。”</p>
+<p>“等整单验收完，我们当天就付。”</p>
+<p>只听第一句，你也许已经跟人道了谢，准备挂电话了。多听了一句，你又把方案往回翻了两页。</p>
+<p>你负责的那部分，两个星期能做完。他负责的那部分，有几样东西要等外地送来。要是没赶上，或是来了还得换，你这边的工钱到日子照样得发。</p>
+<p>咱们把上回和这回的钱放到一张表里看看。</p>
+<div class="tablebox"><table>
+<thead>
+<tr>
+<th>你得等到什么时候</th>
+<th>上次</th>
+<th>这次按原方案</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>等自己的活儿做完</td>
+<td>要等</td>
+<td>要等</td>
+</tr>
+<tr>
+<td>等对方那份也通过验收</td>
+<td>当时没留意</td>
+<td>要等</td>
+</tr>
+<tr>
+<td>等客户付款</td>
+<td>要等</td>
+<td>要等</td>
+</tr>
+<tr>
+<td>客户付完以后，再等合伙人把钱分给你</td>
+<td>要等</td>
+<td>这一步省了</td>
+</tr>
+</tbody>
+</table></div>
+<p>跑过六趟路的人，听说要合伙，一下就知道问钱经谁的手。也正因为吃过这回亏，一听说钱不经那个人的手，他可能比旁人还早松一口气。</p>
+</section>
+<section><h3 id="c29s4">四、改一改算法，和换一套操作系统，差在哪儿？</h3>
+<p>换成以前，你也许会花一个晚上琢磨，老相识上回拖着不给钱，是手头真紧，还是看你好说话。</p>
+<p>这回，你顺着钱找到了验收那一行。哪怕人人都照约定办，你也可能白等一个月。</p>
+<p>同一份方案，换了个算法，查的地方就变了。可查到这里，你眼前好像还是只有两个选项。</p>
+<p>一个，利润不错，晚一点拿钱我也认了，接。</p>
+<p>另一个，手头这点钱经不起压，不接。</p>
+<p>过来一个做过不少生意的朋友，听完只问了一句。</p>
+<p>“你怎么不让他把这一行改改？”</p>
+<p>“哪行？”</p>
+<p>“整单验收。你的柜台装好了，试过了，能不能先验你这一份？”</p>
+<p>“人家方案都发过来了。”</p>
+<p>“发过来干什么？”</p>
+<p>“让我看看行不行。”</p>
+<p>说到这儿，你自己先笑了。</p>
+<p>原来从拿到方案起，你就把它当成了一张考卷。题是别人出的，你负责在后面打钩，或者打叉。</p>
+<p>还记得第二章买房时那张表吗？有时候，你把每一列都算得很仔细，也看不见表里少了哪一列。</p>
+<p>现在这张表里，终于能多写上几个字。</p>
+<p><strong>改了条件再接。</strong></p>
+<p>这就是本书借“操作系统”想讲的那一层。你还没动手算，心里已经有些默认的规矩，替你定下了哪些办法有资格摆上桌。这些规矩平时很少露面，直到有人伸手去改题目，你才发现自己一直以为题目碰不得。</p>
+</section>
+<section><h3 id="c29s5">五、一定得再吃一次亏，才知道新办法行不行吗？</h3>
+<p>这笔生意算到这儿，值得再打一个电话了。</p>
+<p>“假如他那份还没做好，我这部分可以单独验收、单独收钱吗？”</p>
+<p>现在，假如客户说，“不行。你们做的是一整套，装到一块儿好不好用，我才看得出来。”</p>
+<p>这话也有道理。</p>
+<p>那你就按整单晚交一个月，算算自己需要先掏出去多少钱。真等不起，推掉这笔生意也挺好。你没必要为了证明自己已经学会更新观念，再把家底押一回。</p>
+<p>假如客户说，“柜台归柜台，可以单独验收。”</p>
+<p>那就把什么时候算交完、谁来验、哪天付款写进双方确认的方案。碰巧有一小笔活儿能独立做完，哪怕出点岔子也承受得住，可以先从这一笔试起。</p>
+<p>也许你最后还是决定不接。哪怕钱收得回来，你也不想跟这人再打半年交道。这个理由也算数。</p>
+<p>回头看看，六趟路换回来的经验，往后还能怎么用？</p>
+<p>最早，它只管一个人。再看见这个名字，绕着走。</p>
+<p>后来，它能管一种收款办法。跟谁合伙，都得问清钱经谁的手。</p>
+<p>往后，哪怕来的是一个你很信任的朋友，连钱都不用经他的手，你也知道多问一句，“我的活儿做完了，还得等谁？”</p>
+<p>下回再接一笔生意，你大概用不着把今天这几页从头想一遍。一句顺口就能问出来的话，里面有你跑过的六趟路，也有朋友多等的那一个月。</p>
+</section>
+<details class="notes" id="notes29"><summary>研究注释与出处<span>第二十九章</span></summary><div class="notebody"><p>三次合作和催款的经历接续前文。做柜台、做货架以及客户的答复是为比较条件续写的假设情境。付款表只比较故事中的等待环节。算法和操作系统沿用第二章的比喻。</p><div class="tablebox"><table>
+<thead>
+<tr>
+<th>正文主张</th>
+<th>出处与证据类型</th>
+<th>证据边界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>多个人说法相同，可能只来自一份原始信息。</td>
+<td><a rel="noopener noreferrer" target="_blank" href="https://pubmed.ncbi.nlm.nih.gov/31291546/">Yousif、Aboody 与 Keil（2019）</a>，四项实验</td>
+<td>在特定材料下，参与者有时没有充分区分独立来源和共同来源。不同情境下，人也能辨认信息来路。</td>
+</tr>
+<tr>
+<td>找到一个熟悉的解法后，仍有可能忽略另一种更好的走法。</td>
+<td><a rel="noopener noreferrer" target="_blank" href="https://pubmed.ncbi.nlm.nih.gov/18565505/">Bilalić、McLeod 与 Gobet（2008）</a>，国际象棋研究</td>
+<td>研究观察了解题过程中的注意分配。把“能不能改条件”加进选项，是本章的应用举例。</td>
+</tr>
+</tbody>
+</table></div><a class="back" href="#c29">回到本章开头 ↑</a></div></details>
+<footer><a href="#toc">↑ 全书目录</a><a href="#c30">什么时候不需要优化 →</a></footer>
+</article>
+<article id="c30" class="wrap"><header><a class="eyebrow" href="#p6">第六篇　重新管理自己</a><h2><span>第三十章</span>什么时候不需要优化</h2></header>
+<section><h3 id="c30s1">一、爸爸二十分钟就能扎好的风筝，为什么孩子想扎一上午？</h3>
+<p>徒弟还在店里当班。又一个星期天，面馆老板在家陪孩子扎风筝。孩子把两根竹条搭在桌上，叫了他一声。</p>
+<p>“爸，您帮我按住这儿。”</p>
+<p>一根长，一根短，搭成个十字。两根竹条都细，线头刚绕过去，底下那根就歪了。</p>
+<p>爸爸伸出一根手指，按住了。</p>
+<p>孩子绕了几圈，打个结，手一松，结跑到了竹条背面。他想把结转回来，刚才绕的几圈又松了。</p>
+<p>“来，给我。”</p>
+<p>爸爸拿过来，左手捏住，右手把线绕紧，打了个结。顺手把两头一弯，拴上，铺在纸上比了比大小，拿起剪刀，沿着外头多留了一圈边。</p>
+<p>等孩子端着浆糊回来，爸爸说，“放这儿，一会儿就好。”</p>
+<p>孩子站在桌子边上。</p>
+<p>“那我干什么？”</p>
+<p>“等干了，咱俩去放啊。”</p>
+<p>爸爸说到这里，才想起来，孩子刚才请他帮的那个忙，一根手指头就够了。</p>
+<p>你要是问爸爸，风筝扎好以后是拿来干什么的？</p>
+<p>“放啊。”</p>
+<p>这就好办了。街口那家文具店，门外头挂着一排，要燕子有燕子，要老鹰有老鹰。挑一个，连线轮都是现成的。买回来八成还比这个飞得稳。</p>
+<p>你说，孩子为什么把那两根竹条在家里搁了那么久，一直等到爸爸有空？</p>
+<p>他刚才说的是“帮我按住这儿”。</p>
+<p>一个人想让竹条别动。另一个人看出来有好多道工序可以替他省掉。</p>
+<p><strong>爸爸省下来的，恰好有一段是孩子盼了很久，想亲手干的。</strong></p>
+<p>咱们常说“优化”，总得先弄清想让哪件事变得更好。要让风筝早点上天，爸爸是把活儿干漂亮了。要让孩子跟爸爸一起扎只风筝，孩子好不容易等到的那点乐趣，倒让爸爸顺手给省掉了。</p></section>
+<section><h3 id="c30s2">二、省下来的四十分钟，为什么一下子又没了？</h3>
+<p>父子俩说好，早上九点开始扎，十点出门。</p>
+<p>九点二十，风筝已经搁在窗台上晾着了。</p>
+<p>爸爸看了看表，“还有四十分钟，我正好去店里转一圈。”</p>
+<p>孩子问，“您几点回来？”</p>
+<p>“十点啊。说好十点去河边，我又没忘。”</p>
+<p>咱们也替爸爸算算，来回走路十几分钟，到店里还能待二十来分钟。看一眼昨晚泡的东西，问问今天订了几桌，赶得回来。就算掐着十点进门，也没耽误放风筝。</p>
+<p>可有一件事，孩子大概跟他算得不一样。</p>
+<p>“您不是说今天一上午都陪我吗？”</p>
+<p>要是爸爸答应的是十点钟带孩子出门，他确实还剩四十分钟。要是答应的是整个上午，那这四十分钟，什么时候又划到店里去了？</p>
+<p>咱们常说做事得讲效率。原来一个钟头才能办完的事，现在二十分钟办完。那四十分钟省在什么地方，一看表就知道。</p>
+<p>还有一笔账，表上没有。</p>
+<p><strong>省出来的时间，后来归谁了？</strong></p>
+<p>有时候，连那个把时间要走的人，都是你自己。</p>
+<p>好不容易歇半天，走到河边，树底下正好有条空凳子。坐下来，风吹着挺舒服。过了一会儿，手伸进口袋，摸出耳机，想起还有好几节课没听。</p>
+<p>你原来就爱听，听到兴头上，沿着河再走一圈，当然挺好。</p>
+<p>可今天听了几句，一句也听不进去。摘下来，又觉得自己这样干坐着，白白浪费了一个钟头。</p>
+<p>你试着替自己找个理由。</p>
+<p>“歇一歇，下午干活才有精神。”</p>
+<p>这话有时候很管用。心安理得坐回去了。</p>
+<p>我倒想多问一句。</p>
+<p>假如下午也没什么活儿，明天又正好放假。今天在河边坐得舒舒服服，往后一点用处也派不上。</p>
+<p>这个钟头，还过不过得？</p>
+<p>爸爸那天到底没去店里。</p>
+<p>孩子又找出来两根竹条，打算扎个小的。爸爸说，“不是已经有一个了吗？”</p>
+<p>孩子说，“那个是您扎的。”</p>
+<p>这回爸爸知道自己的活儿了。伸出一根手指，按住。</p>
+</section>
+<section><h3 id="c30s3">三、排班表上空着的那一格，真的浪费了吗？</h3>
+<p>河边那一个钟头，咱们就让它舒舒服服地过去。</p>
+<p>回到面馆就得算账了。哪怕只替老板算算怎么把活干得更快，把所有人的时间排得满满当当，也未必划算。</p>
+<p>咱们把两个中午摆到一块儿看。</p>
+<p>头一个中午，老板站在出餐口，看见有个伙计闲了好几分钟。碗有人洗，菜有人切，面有人下。那人把台面擦了两遍，往外看了看。</p>
+<p>老板就想，明天干脆把他调到分店去。分店正好有人请假。</p>
+<p>第二天，人调过去了。十一点半到十二点，老店照样忙得过来。老板心想，原来两家店合起来，今天还真能省下请人顶班的钱。</p>
+<p>十二点刚过，送餐的师傅在门口等，后厨有一锅面煮软了，得重新下。正好有桌客人吃完，新来的六个人站在桌边等着收拾。柜台后面那位只好放下手里的活儿，先出来收碗。</p>
+<p>等他回去，外卖袋已经在台子上排了两排。刚才哪一份说了不放辣？得拆开看。门口等位的人问了两次，还要多久？</p>
+<p>老板从灶前跑出来帮忙。这时候他想起来，昨天那位伙计除了擦桌子，还干了些什么。</p>
+<p>这儿替人搭把手，那儿顶几分钟。真要在排班表里给他写上一项从十一点半干到十二点半的活儿，还挺难写。</p>
+<p>当然，只挑今天这个最忙乱的中午，也证明不了老店每天都该多留一个人。分店少了他，没准忙得更厉害。多雇一个人的钱，老板也得拿得出来。</p>
+<p>要算得仔细一点，就得多看几个午市。哪半个钟头最容易挤在一块儿，有人临时腾出手来，能少耽误几桌？能不能把两个人交班的时间错一错，让他们在最忙的那一阵都在店里？</p>
+<p>前头咱们留下一个钟头，图的就是坐在河边舒服。到了店里，哪怕只算少让几位客人等一会儿，有时也值得花点钱，让一个人能腾出手来。</p>
+<p>这两种时间，排在纸上，看着都空。</p>
+<p>你要是问老板，伙计空着手那几分钟，值不值得花钱留，他可以翻开账本慢慢算。至于爸爸用一根手指头按住竹条的那几分钟，就别催他拿账本了。</p>
+</section>
+<details class="notes" id="notes30"><summary>研究注释与出处<span>第三十章</span></summary><div class="notebody"><p>风筝和午市是两种情境。“坐着舒服就值得”是价值判断。店里该安排多少人，要看实际客流、忙闲变化、工资和分店的需要。</p><div class="tablebox"><table>
+<thead>
+<tr>
+<th>正文主张</th>
+<th>出处与证据类型</th>
+<th>证据边界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>一件事可以因为做起来有意思而值得做。</td>
+<td><a rel="noopener noreferrer" target="_blank" href="https://pubmed.ncbi.nlm.nih.gov/11392867/">Ryan 与 Deci（2000）</a>，自我决定理论综述</td>
+<td>内在动机提供了一种理解角度。孩子想不想自己扎风筝，仍要听孩子怎么说。</td>
+</tr>
+<tr>
+<td>把休闲视为浪费，可能使人更难享受休闲。</td>
+<td><a rel="noopener noreferrer" target="_blank" href="https://doi.org/10.1016/j.jesp.2021.104198">Tonietto 等（2021）</a>，四项研究</td>
+<td>研究区分以活动本身为目的的休闲和为其他目的安排的休闲。没有给出适合所有人的休息时长。</td>
+</tr>
+</tbody>
+</table></div><a class="back" href="#c30">回到本章开头 ↑</a></div></details>
+<footer><a href="#toc">↑ 全书目录</a><a href="#c31">重新获得人生的选择权 →</a></footer>
+</article>
+<article id="c31" class="wrap"><header><a class="eyebrow" href="#p6">第六篇　重新管理自己</a><h2><span>第三十一章</span>重新获得人生的选择权</h2><p class="subtitle">多出一种选择</p></header>
+<section><h3 id="c31s1">一、道理都想明白了，星期天谁来替他？</h3>
+<p>“师父，这个月最后一天，我就干到晚上收摊。第二天一早过来交钥匙。”</p>
+<p>“钥匙晚上给我就行。你第二天不用特地跑一趟。”</p>
+<p>那间铺子究竟租不租，徒弟还在跟家里商量。离开老店的日子，倒是早就说定了。</p>
+<p>老板把下个月的排班表铺在桌上。每逢星期天，中午十一点半到十二点半，他把自己的名字填进去。</p>
+<p>四个星期天，写了四遍。</p>
+<p>要是这时候你来劝他，人这一辈子，钱是挣不完的，孩子跟你亲近也就这么几年。你得想清楚，究竟什么对你最重要。</p>
+<p>他说，“我知道。”</p>
+<p>“那你怎么还天天守着店？”</p>
+<p>他把笔递给你。</p>
+<p>“你帮我填个人。”</p>
+<p>咱们真接过来试试。</p>
+<p>填弟弟。弟弟在分店。把他叫过来，分店那张表上又空了一格。</p>
+<p>填那个刚走的徒弟。人家倒是说过，有急事打个电话。可他预备自己开面馆，你这儿最忙的那一个钟头，将来恐怕也是他最忙的时候。</p>
+<p>再请一个熟手呢？</p>
+<p>打听了一圈，有个人愿意来。人家要找一份长久的活儿，想知道一个月能拿多少钱，哪天休息。老板打算付的是一个月四个中午的工钱。</p>
+<p>还有个办法，星期天中午关门。</p>
+<p>这回老板真算了。翻出前几个月星期天的流水，扣掉不开门就能省下来的面、肉、菜和燃气钱。房租照交，几个按月领工钱的伙计也不能跟着少拿。眼下分店刚换了一台冰柜，下一季房租又快到了。</p>
+<p>他把笔拿回来。</p>
+<p>“这个月还是我去吧。”</p>
+<p>我想把这张表在这里多放一会儿。</p>
+<p>一本书写到最后，很容易替人把很多事情想通。把外人给的标准清一清，把没必要回的消息放一放，把自己真正想过的日子看明白，好像接下来只差一个决心。</p>
+<p>真把笔递到你手里，有时候你也填不出那个人的名字。</p>
+<p><strong>那张表上缺一个能顶班的人。老板想陪孩子的心，往里填上四遍，也顶不了一回班。</strong></p>
+</section>
+<section><h3 id="c31s2">二、一个月以后，能不能多出一种选法？</h3>
+<p>头一个星期天，老板照旧站在灶前。</p>
+<p>过了十二点半，店里渐渐空下来。他想起自己以前说过的一句话。</p>
+<p>“我一走，这个店的午市就没人管了。”</p>
+<p>他叫住刚才在旁边配菜的伙计，“你说，我要是出去十分钟，哪件事你们办不了？”</p>
+<p>伙计往柜台上一指，“刚才那六碗外卖，送餐的师傅说马上到，您却叫我们先别下面。要是我，早下锅了。”</p><p>伙计问，“您怎么知道他说的那个‘马上’，还得等一阵子？”</p><p>老板说，“听见他在电话里跟人说，找您两块。还在上一家结账呢。”</p><p>“这个您也没跟我们讲过呀。”</p><p>老板回去跟弟弟感叹，好不容易教会徒弟，徒弟走了。弟弟说，“那你这回能不能让两个人都听听？”</p>
+<p>后来再碰上两个人都在灶边，老板就多说半句，为什么这六碗先等等，那桌孩子的面可以先下。</p>
+<p>有个伙计愿意学。两个人商量好，趁都当班的时候，每天挑一阵子，让他来排顺序。等他能独自带一顿午市，带班那天另算工钱。</p>
+<p>有一回，一桌四个人才来了三个，伙计已经把四碗面都下了。</p>
+<p>“人到齐了？”</p>
+<p>“没。还差一个。”</p>
+<p>“那你……”</p>
+<p>“我问过了。最后那个不来了。人家说，点都点了，剩下一碗给他打包。”</p>
+<p>老板把嘴闭上，去切牛肉了。</p>
+<p>过了些日子，他头一回试着把十二点到十二点半交给伙计，自己站到柜台后面。伙计每喊一声，旁边的人都要扭头看看他。</p>
+<p>这一眼，老板想起上次那顿饭，想起那个开了六家店的同行。</p>
+<p>他把围裙解下来，出了门。</p>
+<p>隔壁理发店的师傅围布一抖，问他，“今儿个店里不忙？要不要给您快点儿剪？”</p>
+<p>“不用。十二点半以前，您慢慢剪。”</p>
+<p>那个月的四个星期天，老板一个也没少去。到了下个月，他跟伙计商量，挑一天，让伙计独自带一回午市。要把原来配菜那摊活儿安排给谁，两个人也提前排好了。</p>
+<p>那天，老板的名字终于从表上擦掉了。</p>
+<p>快到十二点，孩子问他，“今天怎么还不走？”</p>
+<p>“今天我不去。”</p>
+<p>孩子把线轮往他怀里一塞。</p>
+<p>“我说咱俩。”</p>
+<p>多出来的这个星期天，有人教，有人学，有人接过配菜的活儿，还有一笔带班的工钱。到这时候，再跟老板说“你自己选吧”，这句话跟一个月以前的分量就不一样了。</p>
+</section>
+<section><h3 id="c31s3">三、有了人替班，他还想去店里，算白忙了吗？</h3>
+<p>先给你看两张照片。</p>
+<p>第一张，徒弟走后的头一个星期天，中午十二点，面馆老板穿着围裙，站在灶前，左手捞面，右手把碗往前推。</p>
+<p>第二张，隔了几个月，又一个星期天中午十二点。还是这位老板，这条围裙，站在老地方捞面。</p>
+<p>这几个月的工夫白费了吗？</p>
+<p>把照片翻到背面，看看那两天的早上。</p>
+<p>头一回，孩子拿着风筝问他，“爸，你今天能不能不去？”</p>
+<p>他打了两个电话，一个人也换不出来。</p>
+<p>第二回，孩子一早跟同学出去玩了。店里昨天刚到了一袋新面粉。老板在家吃过早饭，还在琢磨，和面的时候少加点水，今天那面条能不能更筋道。</p>
+<p>他给带班的伙计打了个电话。</p>
+<p>“中午我过去试试那盆面。你照你的安排，我来给你搭把手。”</p>
+<p>伙计说，“行。那您听我的啊。”</p>
+<p>两张照片拍下来，差不多一个样。</p>
+<p>要看出分别，得问一句照片上看不见的话。</p>
+<p><strong>假如今天早上他改了主意，想去河边，去得了吗？</strong></p>
+<p>这句话也可以拿来问问咱们自己。</p>
+<p>你在一家单位干了十年。有人替你惋惜，怎么还不走。你知道另有两家愿意要你，仔细打听过，愿意留在这儿跟眼下这帮人做事。</p>
+<p>也有人刚刚换了第三份工作。头一回厂子搬走，第二回门店关了，这一回房东催着交租，谁肯让他明天上班，他今天就得答应。</p>
+<p>光数谁换过的工作多，看不出谁更有得选。</p>
+<p><strong>一个人手里多了一种选择，往往得等到他想改主意的那天，你才看得出来。</strong></p>
+</section>
+<section><h3 id="c31s4">四、假如你还是那个造物主，你想给他再添点什么？</h3>
+<p>咱们最后再去一趟河边。</p>
+<p>第一天，你刚刚造出来的那个人，蹲在河边喝水。身后的草丛突然响了一下。他连嘴里那口水都来不及咽，爬起来就跑。</p>
+<p>等他跑远了，你拨开草丛，里面有一只兔子。</p>
+<p>那时候，你有点怀疑，自己是不是把他造得太胆小了。</p>
+<p>后来你陪他走了这么远。见过他嫌麻烦，跟着前面的人走。见过他把上回吃的亏记上好多年，碰到差不多的事，掉头就走。你也见过他替自己找理由，连你站在旁边听着，都觉得挺有道理。</p>
+<p>假如现在允许你动手，替他改一样东西，你想改哪一样？</p>
+<p>胆子大一点？记性好一点？还是给他添些算力，让他听见草丛响动的时候，能在跑出去以前，先把各种可能算一遍？</p>
+<p>你琢磨这件事的工夫，他已经又去过几趟河边了。</p>
+<p>有一回，他跟着另一个人，换了条路。那边走得远一点，岸边却有好大一片空地。远远就能看见有什么东西过来。</p>
+<p>还有一回，他见有人捧着个罐子来打水。他也弄来一个。头一天装得太满，一路走一路洒。第二回少装了一些。回到住处，够他喝上好一阵子。</p>
+<p>今天，他打算趁天还亮，把水罐添满。走到河边，他停了下来。</p>
+<p>草丛响了一下。</p>
+<p>他赶紧跑出老远，才回过头去看。你看他那副紧张的样子，跟头一天差不了多少。</p>
+<p>你照旧想过去，替他拨开草丛看看。</p>
+<p>这时候，他低下头，晃了晃手里的罐子。</p>
+<p class="last">他还是听不出，草丛里到底藏着什么。好在罐子里还剩半罐水。今天，他可以等一等。</p>
+</section>
+</article>
+</main><aside class="wrap appendix" id="endnotes">
+<details class="notes" id="notes31"><summary>研究注释与出处<span>第三十一章</span></summary><div class="notebody"><p>“多一种选择”是本书给出的价值判断。能选择哪种生活，受到收入、健康、照料责任、制度安排和他人配合等许多条件影响。故事写的是一家店怎样腾出一天，时间长短不能照搬。造物主与河边仍是第一章的思想实验。</p><div class="tablebox"><table>
+<thead>
+<tr>
+<th>正文主张</th>
+<th>出处与证据类型</th>
+<th>证据边界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>观察到一个人实际做了什么，与了解他真正有机会做什么，是两回事。</td>
+<td><a rel="noopener noreferrer" target="_blank" href="https://plato.stanford.edu/entries/capability-approach/">《斯坦福哲学百科全书》“能力进路”条目</a>，哲学综述</td>
+<td>参照森等人关于实际机会和已实现状态的区分。两张照片是本书的例子，不能给个人自由程度打分。</td>
+</tr>
+<tr>
+<td>一个人出于自愿做一件事，也可以依靠其他人的帮助。</td>
+<td><a rel="noopener noreferrer" target="_blank" href="https://pubmed.ncbi.nlm.nih.gov/11392867/">Ryan 与 Deci（2000）</a>，自我决定理论综述</td>
+<td>自主感和人际联系可同时存在。店铺的培训和排班是情境推演，不能据此推算经营成效。</td>
+</tr>
+</tbody>
+</table></div><a class="back" href="#c31">回到本章开头 ↑</a></div></details>
+<footer><a href="#toc">↑ 全书目录</a><a href="#top">回到封面 ↑</a></footer></aside>
+
+<script>
+const bar=document.querySelector('.top i')
+function progress(){bar.style.width=(100*window.scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight))+'%'}
+window.addEventListener('scroll',progress,{passive:true})
+window.addEventListener('resize',progress)
+document.addEventListener('toggle',progress,true)
+document.getElementById('keylink').onclick=()=>{document.getElementById('words').open=true}
+let opened=[]
+window.addEventListener('beforeprint',()=>{opened=[...document.querySelectorAll('details:not([open])')];opened.forEach(d=>d.open=true)})
+window.addEventListener('afterprint',()=>{opened.forEach(d=>d.open=false);opened=[]})
+progress()
+</script></body></html>
