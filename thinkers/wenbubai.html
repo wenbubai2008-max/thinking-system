@@ -3,12 +3,279 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,follow">
-<meta http-equiv="refresh" content="0; url=wenbubai/full.html">
-<link rel="canonical" href="https://wenbubai2008-max.github.io/thinking-system/thinkers/wenbubai/full.html">
-<title>正在打开全书连读版 · 有限算力下的人与社会</title>
+<meta name="author" content="文不白">
+<title>文不白</title>
+<style>
+:root{
+  --paper:#faf9f4;
+  --ink:#242d29;
+  --green:#195a4c;
+  --muted:#606f68;
+  --line:#d4ded5;
+  --tint:#ebf1e9;
+  --accent:#a24e2c;
+  --serif:"Source Han Serif SC","Noto Serif CJK SC","Songti SC",STSong,SimSun,serif;
+  --ui:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font:17px/1.8 var(--serif);
+  text-rendering:optimizeLegibility;
+}
+a{color:inherit;text-decoration:none;text-underline-offset:.23em}
+.top{
+  position:sticky;
+  top:0;
+  z-index:9;
+  background:var(--paper);
+  border-bottom:1px solid var(--line);
+  font:14px/1.4 var(--ui);
+}
+.top>div{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:16px;
+  min-height:50px;
+  max-width:920px;
+  margin:0 auto;
+  padding:0 24px;
+}
+.brand-link{
+  font-family:var(--serif);
+  font-weight:700;
+  font-size:15px;
+  color:var(--ink);
+}
+.top-meta{
+  color:var(--muted);
+  font-size:13px;
+}
+.wrap{
+  width:min(100% - 48px,920px);
+  margin:0 auto;
+  padding:clamp(48px,8vw,96px) 0 88px;
+}
+.site-head{
+  padding-bottom:36px;
+  border-bottom:2px solid var(--green);
+  margin-bottom:44px;
+}
+.site-head h1{
+  margin:0 0 10px;
+  font:700 clamp(36px,6vw,52px)/1.25 var(--serif);
+  letter-spacing:.06em;
+  color:var(--green);
+}
+.site-head p{
+  margin:0;
+  font:15px/1.7 var(--ui);
+  color:var(--muted);
+}
+.shelf{
+  display:flex;
+  flex-direction:column;
+  gap:0;
+}
+.book{
+  display:grid;
+  grid-template-columns:1fr auto;
+  gap:16px 32px;
+  align-items:start;
+  padding:32px 0;
+  border-bottom:1px solid var(--line);
+}
+.book-meta{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:10px 14px;
+  font:500 13px/1.5 var(--ui);
+  color:var(--muted);
+  margin-bottom:10px;
+}
+.book-status{
+  color:var(--accent);
+  letter-spacing:.04em;
+}
+.book-status.is-complete{
+  color:var(--green);
+}
+.book-title{
+  margin:0 0 8px;
+  font:700 clamp(25px,3.6vw,32px)/1.35 var(--serif);
+  color:var(--ink);
+}
+.book-title a:hover{
+  color:var(--green);
+  text-decoration:underline;
+}
+.book-subtitle{
+  margin:0 0 14px;
+  font:15px/1.65 var(--serif);
+  color:var(--green);
+}
+.book-summary{
+  margin:0;
+  font:15.5px/1.85 var(--ui);
+  color:var(--muted);
+  max-width:600px;
+}
+.book-side{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-end;
+  gap:12px;
+  padding-top:4px;
+  min-width:136px;
+}
+.book-enter{
+  display:inline-block;
+  font:500 14px/1.4 var(--ui);
+  color:var(--green);
+  border:1px solid var(--line);
+  background:#fcfbf7;
+  padding:9px 18px;
+  border-radius:3px;
+  white-space:nowrap;
+  transition:background .15s ease,border-color .15s ease;
+}
+.book-enter:hover{
+  background:var(--tint);
+  border-color:var(--green);
+}
+.book-enter.is-primary{
+  background:var(--green);
+  border-color:var(--green);
+  color:#fff;
+}
+.book-enter.is-primary:hover{
+  background:#144a3e;
+}
+.book-count{
+  font:12.5px/1.5 var(--ui);
+  color:var(--muted);
+  text-align:right;
+  font-variant-numeric:tabular-nums;
+}
+.foot{
+  margin-top:52px;
+  font:13px/1.7 var(--ui);
+  color:var(--muted);
+  display:flex;
+  justify-content:space-between;
+  gap:16px;
+  flex-wrap:wrap;
+}
+.foot a:hover{
+  color:var(--green);
+  text-decoration:underline;
+}
+@media(max-width:700px){
+  .top>div{padding:0 18px}
+  .wrap{width:calc(100% - 36px);padding:38px 0 64px}
+  .site-head{padding-bottom:26px;margin-bottom:10px}
+  .book{grid-template-columns:1fr;gap:18px;padding:28px 0}
+  .book-side{flex-direction:row;align-items:center;justify-content:space-between;min-width:0;padding-top:2px}
+  .book-count{text-align:left}
+}
+</style>
 </head>
 <body>
-<p>正在打开《有限算力下的人与社会》全书连读版。如果没有自动打开，请<a href="wenbubai/full.html">点击这里继续阅读</a>。</p>
+<header class="top">
+  <div>
+    <a class="brand-link" href="wenbubai.html">文不白</a>
+    <span class="top-meta">个人著作书架</span>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="site-head">
+    <h1>文不白</h1>
+    <p>个人思想与阅读</p>
+  </section>
+
+  <section class="shelf" id="shelf" aria-label="著作列表">
+    <article class="book" data-book-id="finite-compute">
+      <div>
+        <div class="book-meta">
+          <span class="book-status is-complete">已完稿</span>
+          <span>六篇三十一章</span>
+        </div>
+        <h2 class="book-title"><a href="wenbubai/full.html">有限算力下的人与社会</a></h2>
+        <p class="book-summary">一个人能用来想事情的时间和心思有限。我们靠自己从前想过的办法过日子，也靠许多别人替我们想过的办法过日子。</p>
+      </div>
+      <div class="book-side">
+        <a class="book-enter is-primary" href="wenbubai/full.html">开始阅读　→</a>
+        <span class="book-count">共 31 章</span>
+      </div>
+    </article>
+
+    <article class="book" data-book-id="jiaxue">
+      <div>
+        <div class="book-meta">
+          <span class="book-status">连载中</span>
+          <span>总序 + 八篇 + 48章</span>
+        </div>
+        <h2 class="book-title"><a href="wenbubai/jiaxue.html">家学</a></h2>
+        <p class="book-subtitle">一个长辈关于人性、社会与人生的经验之谈</p>
+        <p class="book-summary">人的一生是有限的，能够亲身经历的事情也是有限的。《家学》所要传授的，是认识世界、理解人性、判断事物和解决问题的方法。</p>
+      </div>
+      <div class="book-side">
+        <a class="book-enter" href="wenbubai/jiaxue.html">查看目录　→</a>
+        <span class="book-count" id="jiaxue-count">已发布 0 / 48 章</span>
+      </div>
+    </article>
+  </section>
+
+  <footer class="foot">
+    <span>文不白　著</span>
+    <span>两部著作独立编排，可随时切换阅读</span>
+  </footer>
+</main>
+
+<script>
+(function () {
+  function countPublished(catalog) {
+    let total = 0;
+    let published = 0;
+    if (catalog.preface) {
+      if (catalog.preface.published) published += 1;
+    }
+    if (Array.isArray(catalog.parts)) {
+      catalog.parts.forEach(function (part) {
+        if (!Array.isArray(part.chapters)) return;
+        part.chapters.forEach(function (ch) {
+          total += 1;
+          if (ch.published) published += 1;
+        });
+      });
+    }
+    return { total: total, published: published, prefacePublished: Boolean(catalog.preface && catalog.preface.published) };
+  }
+
+  fetch('wenbubai/jiaxue/catalog.json', { cache: 'no-store' })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (catalog) {
+      if (!catalog) return;
+      var stats = countPublished(catalog);
+      var countEl = document.getElementById('jiaxue-count');
+      if (countEl) {
+        var chapterPub = catalog.parts.reduce(function (acc, p) {
+          return acc + p.chapters.filter(function (c) { return c.published; }).length;
+        }, 0);
+        countEl.textContent = '已发布 ' + chapterPub + ' / ' + stats.total + ' 章';
+      }
+      var enterEl = document.querySelector('[data-book-id="jiaxue"] .book-enter');
+      if (enterEl && stats.published > 0) {
+        enterEl.textContent = '开始阅读　→';
+      }
+    })
+    .catch(function () {});
+})();
+</script>
 </body>
 </html>

@@ -1,0 +1,31 @@
+{
+  "siteName": "文不白",
+  "siteSubtitle": "个人思想与阅读",
+  "books": [
+    {
+      "bookId": "finite-compute",
+      "title": "有限算力下的人与社会",
+      "subtitle": "全书终稿　·　六篇三十一章",
+      "author": "文不白",
+      "status": "已完稿",
+      "structure": "前言 + 六篇 + 31章",
+      "chapterCount": 31,
+      "summary": "一个人能用来想事情的时间和心思有限。我们靠自己从前想过的办法过日子，也靠许多别人替我们想过的办法过日子。",
+      "entryUrl": "wenbubai/full.html",
+      "mode": "static-full"
+    },
+    {
+      "bookId": "jiaxue",
+      "title": "家学",
+      "subtitle": "一个长辈关于人性、社会与人生的经验之谈",
+      "author": "文不白",
+      "status": "连载中",
+      "structure": "总序 + 八篇 + 48章",
+      "chapterCount": 48,
+      "summary": "人的一生是有限的，能够亲身经历的事情也是有限的。《家学》所要传授的，是认识世界、理解人性、判断事物和解决问题的方法。",
+      "entryUrl": "wenbubai/jiaxue.html",
+      "catalogUrl": "wenbubai/jiaxue/catalog.json",
+      "mode": "catalog-driven"
+    }
+  ]
+}
