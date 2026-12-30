@@ -1,0 +1,983 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="author" content="文不白">
+<title>家学 · 文不白</title>
+<style>
+:root{
+  --paper:#faf9f4;
+  --ink:#242d29;
+  --green:#195a4c;
+  --muted:#606f68;
+  --pending:#76847e;
+  --line:#d4ded5;
+  --tint:#ebf1e9;
+  --accent:#a24e2c;
+  --serif:"Source Han Serif SC","Noto Serif CJK SC","Songti SC",STSong,SimSun,serif;
+  --ui:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-padding-top:4.4rem}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font:18px/1.95 var(--serif);
+  overflow-wrap:anywhere;
+  text-rendering:optimizeLegibility;
+}
+a{color:var(--green);text-decoration:none;text-underline-offset:.23em}
+a:hover{text-decoration:underline}
+
+.top{
+  position:sticky;
+  top:0;
+  z-index:12;
+  background:var(--paper);
+  font:14px/1.4 var(--ui);
+  border-bottom:1px solid var(--line);
+}
+.top-inner{
+  display:flex;
+  align-items:center;
+  gap:16px;
+  min-height:50px;
+  max-width:1180px;
+  margin:0 auto;
+  padding:0 22px;
+}
+.top-brand{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  margin-right:auto;
+  min-width:0;
+}
+.top-shelf{
+  color:var(--muted);
+  white-space:nowrap;
+  font-size:13px;
+}
+.top-sep{
+  color:var(--line);
+  user-select:none;
+}
+.top-book{
+  color:var(--ink);
+  font-family:var(--serif);
+  font-weight:700;
+  white-space:nowrap;
+  overflow:hidden;
+  text-overflow:ellipsis;
+}
+.top-links{
+  display:flex;
+  align-items:center;
+  gap:18px;
+  flex:none;
+}
+.top-links a{
+  color:var(--green);
+  white-space:nowrap;
+}
+.top-links a.top-switch{
+  color:var(--muted);
+  font-size:13px;
+}
+.top-links a.top-switch:hover{
+  color:var(--green);
+}
+.toc-btn{
+  display:none;
+  appearance:none;
+  border:1px solid var(--line);
+  background:#fcfbf7;
+  color:var(--green);
+  font:500 13px/1 var(--ui);
+  padding:7px 12px;
+  border-radius:3px;
+  cursor:pointer;
+  white-space:nowrap;
+}
+.top i{
+  position:absolute;
+  bottom:-1px;
+  left:0;
+  height:2px;
+  background:var(--accent);
+  width:0;
+  pointer-events:none;
+}
+
+.sidebar{
+  position:fixed;
+  z-index:8;
+  left:0;
+  top:51px;
+  bottom:0;
+  width:280px;
+  padding:16px 17px 32px;
+  background:var(--paper);
+  border-right:1px solid var(--line);
+  overflow-y:auto;
+  font:13px/1.5 var(--ui);
+}
+.sidehead{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:8px;
+  padding:0 2px 12px;
+  border-bottom:1px solid var(--line);
+  font-weight:700;
+}
+.sidehead-title{
+  color:var(--ink);
+  font-family:var(--serif);
+  font-size:14px;
+}
+.sideall{
+  font-size:12px;
+  color:var(--muted);
+  font-weight:400;
+  white-space:nowrap;
+}
+.side-note{
+  padding:10px 2px 10px;
+  font-size:12px;
+  line-height:1.55;
+  color:var(--muted);
+  border-bottom:1px solid var(--line);
+}
+.side-preface{
+  display:block;
+  padding:11px 3px;
+  font-size:13px;
+  line-height:1.55;
+  color:var(--pending);
+}
+.side-preface.is-published{
+  color:var(--green);
+  font-weight:600;
+}
+.side-preface small{
+  display:inline-block;
+  min-width:34px;
+  color:var(--accent);
+  font-size:11.5px;
+  font-weight:600;
+  margin-right:4px;
+}
+.side-preface:not(.is-published) small{
+  color:var(--pending);
+}
+.sidebar details{
+  border-top:1px solid var(--line);
+}
+.sidebar summary{
+  list-style:none;
+  cursor:pointer;
+  padding:10px 3px;
+  font-size:13px;
+  font-weight:600;
+  color:var(--green);
+  display:flex;
+  align-items:baseline;
+  gap:6px;
+}
+.sidebar summary::-webkit-details-marker{display:none}
+.sidebar summary::after{
+  content:"＋";
+  margin-left:auto;
+  color:var(--muted);
+  font-weight:400;
+  flex:none;
+}
+.sidebar details[open] summary::after{content:"－"}
+.summary-title{
+  overflow:hidden;
+  text-overflow:ellipsis;
+  white-space:nowrap;
+}
+.summary-count{
+  font-size:11px;
+  color:var(--muted);
+  font-weight:400;
+  flex:none;
+}
+.sidechapters{
+  padding:0 0 9px 6px;
+}
+.side-item{
+  display:flex;
+  gap:8px;
+  padding:5px 2px;
+  font-size:12px;
+  line-height:1.5;
+  color:var(--ink);
+}
+.side-item.is-pending{
+  color:var(--pending);
+  cursor:default;
+}
+.side-item.is-active{
+  color:var(--green);
+  font-weight:600;
+}
+.side-item small{
+  flex:none;
+  min-width:20px;
+  font-size:11px;
+  color:var(--muted);
+  font-variant-numeric:tabular-nums;
+}
+.side-item.is-pending small{
+  color:var(--pending);
+}
+.side-foot{
+  margin-top:18px;
+  padding-top:12px;
+  border-top:1px solid var(--line);
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+  font-size:12px;
+}
+.side-foot a{
+  color:var(--muted);
+}
+.side-foot a:hover{
+  color:var(--green);
+}
+
+/* Mobile Drawer */
+.drawer-backdrop{
+  display:none;
+  position:fixed;
+  inset:0;
+  z-index:20;
+  background:rgba(36,45,41,.28);
+}
+.drawer-backdrop.is-open{display:block}
+.drawer{
+  position:fixed;
+  top:0;
+  left:0;
+  bottom:0;
+  z-index:21;
+  width:min(86vw,320px);
+  background:var(--paper);
+  border-right:1px solid var(--line);
+  transform:translateX(-100%);
+  transition:transform .2s ease;
+  display:flex;
+  flex-direction:column;
+  font:13.5px/1.55 var(--ui);
+}
+.drawer.is-open{transform:translateX(0)}
+.drawer-head{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:14px 18px;
+  border-bottom:1px solid var(--line);
+  font-family:var(--serif);
+  font-weight:700;
+  color:var(--ink);
+}
+.drawer-close{
+  appearance:none;
+  border:0;
+  background:transparent;
+  color:var(--muted);
+  font:14px/1 var(--ui);
+  padding:6px 8px;
+  cursor:pointer;
+}
+.drawer-body{
+  flex:1;
+  overflow-y:auto;
+  padding:12px 16px 28px;
+}
+.drawer-body details{
+  border-top:1px solid var(--line);
+}
+.drawer-body summary{
+  list-style:none;
+  cursor:pointer;
+  padding:11px 2px;
+  font-size:13.5px;
+  font-weight:600;
+  color:var(--green);
+  display:flex;
+  align-items:baseline;
+  gap:6px;
+}
+.drawer-body summary::-webkit-details-marker{display:none}
+.drawer-body summary::after{
+  content:"＋";
+  margin-left:auto;
+  color:var(--muted);
+  font-weight:400;
+}
+.drawer-body details[open] summary::after{content:"－"}
+
+main{margin-left:280px}
+.wrap{
+  width:min(100% - 48px,760px);
+  margin-inline:auto;
+}
+.cover{
+  padding:clamp(54px,8vw,108px) 0 54px;
+  max-width:860px;
+  width:calc(100% - 48px);
+  margin:0 auto;
+}
+.eyebrow{
+  font:500 14px/1.6 var(--ui);
+  letter-spacing:.1em;
+  color:var(--accent);
+  margin:0;
+}
+.cover h1{
+  font:700 clamp(44px,6.5vw,68px)/1.28 var(--serif);
+  letter-spacing:.08em;
+  color:var(--green);
+  margin:18px 0 14px;
+}
+.subtitle{
+  margin:0 0 18px;
+  font:500 clamp(17px,2.4vw,21px)/1.65 var(--serif);
+  color:var(--ink);
+  letter-spacing:.03em;
+}
+.credit{
+  margin:0;
+  font:15px/1.6 var(--ui);
+  letter-spacing:.18em;
+  color:var(--muted);
+}
+.intro{
+  margin:36px 0 0;
+  padding:28px 0 0;
+  border-top:1px solid var(--line);
+  max-width:680px;
+}
+.intro p{
+  margin:.75em 0;
+  font:17.5px/1.92 var(--serif);
+  color:var(--ink);
+}
+.actions{
+  display:flex;
+  flex-wrap:wrap;
+  gap:18px;
+  align-items:center;
+  font:15px/1.5 var(--ui);
+  margin-top:34px;
+}
+.btn-primary{
+  background:var(--green);
+  color:#fff;
+  padding:11px 22px;
+  border-radius:3px;
+}
+.btn-primary:hover{
+  text-decoration:none;
+  background:#144a3e;
+}
+
+#toc{
+  width:min(100% - 48px,860px);
+  margin:0 auto;
+  border-top:2px solid var(--green);
+  padding:42px 0 72px;
+}
+.headrow{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:baseline;
+  justify-content:space-between;
+  gap:12px 24px;
+  margin-bottom:14px;
+}
+.headrow h2{
+  margin:0;
+  font:700 clamp(26px,3.6vw,34px)/1.35 var(--serif);
+  color:var(--ink);
+}
+.toc-stats{
+  font:14px/1.6 var(--ui);
+  color:var(--muted);
+  font-variant-numeric:tabular-nums;
+}
+.toc-notice{
+  margin:0 0 34px;
+  padding:11px 16px;
+  background:var(--tint);
+  border-left:3px solid var(--green);
+  font:14px/1.65 var(--ui);
+  color:var(--muted);
+}
+
+.preface-block{
+  margin-bottom:38px;
+  padding:18px 22px;
+  border:1px solid var(--line);
+  background:#fcfbf7;
+}
+.preface-label{
+  font:600 13px/1.5 var(--ui);
+  color:var(--accent);
+  letter-spacing:.08em;
+  margin-bottom:6px;
+}
+.preface-title{
+  font:600 18px/1.6 var(--serif);
+  color:var(--pending);
+}
+.preface-title.is-published{
+  color:var(--ink);
+}
+.preface-title a{
+  color:var(--green);
+}
+
+.groups{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:36px 52px;
+}
+.group-name{
+  font:700 19px/1.5 var(--serif);
+  padding:0 0 12px;
+  margin:0 0 10px;
+  border-bottom:1px solid var(--line);
+  color:var(--green);
+}
+.group-name span{
+  display:block;
+  font:500 13px/1.5 var(--ui);
+  color:var(--accent);
+  letter-spacing:.06em;
+  margin-bottom:4px;
+}
+.toc-item{
+  display:flex;
+  align-items:baseline;
+  font:15.5px/1.65 var(--ui);
+  padding:6px 0;
+  color:var(--ink);
+}
+.toc-item.is-pending{
+  color:var(--pending);
+  cursor:default;
+}
+.toc-item small{
+  flex:none;
+  min-width:34px;
+  color:var(--muted);
+  font:13.5px/1.7 var(--ui);
+  font-variant-numeric:tabular-nums;
+}
+.toc-item.is-pending small{
+  color:var(--pending);
+}
+
+/* Reader container — only shown when published chapters > 0 */
+#reader{
+  width:min(100% - 48px,760px);
+  margin:0 auto;
+  padding-bottom:84px;
+}
+#reader article{
+  padding:3.6rem 0 2.6rem;
+  border-top:2px solid var(--green);
+}
+#reader article header h2{
+  font-size:clamp(26px,3.6vw,34px);
+  padding-bottom:18px;
+  border-bottom:1px solid var(--line);
+  margin:12px 0 1em;
+}
+#reader article header span{
+  font:600 .72em/1.5 var(--serif);
+  color:var(--green);
+  margin-right:.65em;
+}
+#reader h3{
+  font:650 1.18em/1.5 var(--ui);
+  color:var(--green);
+  margin:2em 0 .8em;
+}
+#reader p{margin:.85em 0}
+.chapter-nav{
+  display:flex;
+  justify-content:space-between;
+  gap:16px;
+  margin-top:28px;
+  padding-top:16px;
+  border-top:1px solid var(--line);
+  font:14px/1.6 var(--ui);
+}
+
+.page-foot{
+  width:min(100% - 48px,860px);
+  margin:0 auto;
+  padding:22px 0 54px;
+  border-top:1px solid var(--line);
+  font:13.5px/1.7 var(--ui);
+  color:var(--muted);
+  display:flex;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:12px;
+}
+.page-foot a{color:var(--muted)}
+.page-foot a:hover{color:var(--green)}
+
+@media(max-width:900px){
+  .sidebar{display:none}
+  main{margin-left:0}
+  .toc-btn{display:inline-flex;align-items:center}
+  .top-links a.desktop-only{display:none}
+}
+@media(max-width:700px){
+  body{font-size:17px;line-height:1.9}
+  .top-inner{padding:0 14px;gap:10px}
+  .top-links{gap:10px}
+  .top-links a.top-switch{display:none}
+  .cover,#toc,.page-foot,#reader{width:calc(100% - 36px)}
+  .cover{padding:40px 0 36px}
+  .intro p{font-size:16.5px}
+  .groups{grid-template-columns:1fr;gap:30px}
+  .preface-block{padding:15px 16px}
+  .preface-title{font-size:16.5px}
+  .toc-item{font-size:15px}
+  #toc{padding:32px 0 52px}
+}
+@media(max-width:420px){
+  .top-shelf{font-size:12.5px}
+  .top-book{font-size:13.5px}
+  .toc-btn{padding:6px 10px;font-size:12.5px}
+}
+</style>
+</head>
+<body id="top">
+
+<header class="top">
+  <div class="top-inner">
+    <div class="top-brand">
+      <a class="top-shelf" href="../wenbubai.html">文不白</a>
+      <span class="top-sep" aria-hidden="true">/</span>
+      <a class="top-book" href="#top">家学</a>
+    </div>
+    <nav class="top-links" aria-label="页面导航">
+      <a class="desktop-only" href="#intro">简介</a>
+      <a class="desktop-only" href="#toc">目录</a>
+      <a class="top-switch" href="full.html">有限算力下的人与社会</a>
+      <button type="button" class="toc-btn" id="open-drawer" aria-controls="mobile-drawer" aria-expanded="false">目录</button>
+    </nav>
+  </div>
+  <i></i>
+</header>
+
+<aside class="sidebar" id="sidebar" aria-label="《家学》章节目录">
+  <div class="sidehead">
+    <span class="sidehead-title">家学</span>
+    <a class="sideall" href="#toc">完整目录 ↓</a>
+  </div>
+  <div class="side-note" id="side-note">当前已发布 0 篇，浅色为未发布章节</div>
+  <div id="sidebar-tree"></div>
+  <div class="side-foot">
+    <a href="../wenbubai.html">← 返回书架</a>
+    <a href="full.html">切换：《有限算力下的人与社会》</a>
+  </div>
+</aside>
+
+<div class="drawer-backdrop" id="drawer-backdrop"></div>
+<aside class="drawer" id="mobile-drawer" aria-label="移动端章节目录" aria-hidden="true">
+  <div class="drawer-head">
+    <span>《家学》目录</span>
+    <button type="button" class="drawer-close" id="close-drawer" aria-label="关闭目录">关闭 ✕</button>
+  </div>
+  <div class="drawer-body">
+    <div class="side-note" id="drawer-note">当前已发布 0 篇，浅色为未发布章节</div>
+    <div id="drawer-tree"></div>
+    <div class="side-foot">
+      <a href="../wenbubai.html">← 返回书架</a>
+      <a href="full.html">切换：《有限算力下的人与社会》</a>
+    </div>
+  </div>
+</aside>
+
+<main>
+  <header class="cover" id="intro">
+    <p class="eyebrow" id="book-eyebrow">连载中　·　总序 + 八篇四十八章</p>
+    <h1 id="book-title">家学</h1>
+    <p class="subtitle" id="book-subtitle">一个长辈关于人性、社会与人生的经验之谈</p>
+    <p class="credit" id="book-author">文不白　著</p>
+    <div class="intro" id="book-summary"></div>
+    <div class="actions" id="book-actions">
+      <a href="#toc" class="btn-primary">浏览完整目录</a>
+      <a href="../wenbubai.html">返回书架</a>
+    </div>
+  </header>
+
+  <nav id="toc" aria-label="《家学》完整目录">
+    <div class="headrow">
+      <h2>目录</h2>
+      <span class="toc-stats" id="toc-stats">总序 + 8 篇 + 48 章 · 已发布 0 篇</span>
+    </div>
+    <p class="toc-notice" id="toc-notice">当前为完整目录预览（已发布 0 篇）。浅色条目尚未发布正文，暂不可打开。</p>
+    <div id="toc-preface"></div>
+    <div class="groups" id="toc-groups"></div>
+  </nav>
+
+  <section id="reader" aria-label="正文阅读区域" hidden></section>
+
+  <footer class="page-foot">
+    <a href="../wenbubai.html">← 返回「文不白」书架</a>
+    <a href="full.html">阅读另一部著作：《有限算力下的人与社会》 →</a>
+  </footer>
+</main>
+
+<script>
+(function () {
+  var STORAGE_KEY = 'wenbubai:reading:jiaxue';
+  var bar = document.querySelector('.top i');
+  function updateProgress() {
+    var total = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+    bar.style.width = (100 * window.scrollY / total) + '%';
+  }
+  window.addEventListener('scroll', updateProgress, { passive: true });
+  window.addEventListener('resize', updateProgress);
+  document.addEventListener('toggle', updateProgress, true);
+
+  // Mobile drawer
+  var openBtn = document.getElementById('open-drawer');
+  var closeBtn = document.getElementById('close-drawer');
+  var drawer = document.getElementById('mobile-drawer');
+  var backdrop = document.getElementById('drawer-backdrop');
+
+  function setDrawer(open) {
+    drawer.classList.toggle('is-open', open);
+    backdrop.classList.toggle('is-open', open);
+    drawer.setAttribute('aria-hidden', open ? 'false' : 'true');
+    openBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    document.body.style.overflow = open ? 'hidden' : '';
+  }
+  openBtn.addEventListener('click', function () { setDrawer(true); });
+  closeBtn.addEventListener('click', function () { setDrawer(false); });
+  backdrop.addEventListener('click', function () { setDrawer(false); });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && drawer.classList.contains('is-open')) setDrawer(false);
+  });
+
+  function readState() {
+    try {
+      return JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+    } catch (e) {
+      return {};
+    }
+  }
+  function saveState(patch) {
+    try {
+      var next = Object.assign({}, readState(), patch);
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(next));
+    } catch (e) {}
+  }
+
+  function el(tag, className, text) {
+    var node = document.createElement(tag);
+    if (className) node.className = className;
+    if (typeof text === 'string') node.textContent = text;
+    return node;
+  }
+
+  function getAllOrderedItems(catalog) {
+    var list = [];
+    if (catalog.preface) {
+      list.push(Object.assign({ isPreface: true, partId: null, partLabel: '总序', partTitle: '' }, catalog.preface));
+    }
+    (catalog.parts || []).forEach(function (part) {
+      (part.chapters || []).forEach(function (ch) {
+        list.push(Object.assign({ isPreface: false, partId: part.partId, partLabel: part.label, partTitle: part.title }, ch));
+      });
+    });
+    return list;
+  }
+
+  function renderTree(container, catalog, onNavigate) {
+    container.textContent = '';
+    if (catalog.preface) {
+      var p = catalog.preface;
+      var pNode = p.published ? el('a', 'side-preface is-published') : el('span', 'side-preface');
+      if (p.published) {
+        pNode.href = '#' + p.chapterId;
+        pNode.addEventListener('click', function () { onNavigate(p.chapterId); });
+      } else {
+        pNode.setAttribute('aria-disabled', 'true');
+      }
+      pNode.appendChild(el('small', '', p.label));
+      pNode.appendChild(document.createTextNode(p.title));
+      container.appendChild(pNode);
+    }
+
+    (catalog.parts || []).forEach(function (part, idx) {
+      var details = document.createElement('details');
+      if (idx === 0) details.open = true;
+
+      var summary = document.createElement('summary');
+      var titleSpan = el('span', 'summary-title', part.label + '　' + part.title);
+      titleSpan.title = part.label + '　' + part.title;
+      var countSpan = el('span', 'summary-count', part.chapters.length + '章');
+      summary.appendChild(titleSpan);
+      summary.appendChild(countSpan);
+      details.appendChild(summary);
+
+      var list = el('div', 'sidechapters');
+      part.chapters.forEach(function (ch) {
+        var node = ch.published ? el('a', 'side-item') : el('span', 'side-item is-pending');
+        node.setAttribute('data-chapter-id', ch.chapterId);
+        if (ch.published) {
+          node.href = '#' + ch.chapterId;
+          node.addEventListener('click', function () { onNavigate(ch.chapterId); });
+        } else {
+          node.setAttribute('aria-disabled', 'true');
+        }
+        node.appendChild(el('small', '', ch.number));
+        node.appendChild(document.createTextNode(ch.title));
+        list.appendChild(node);
+      });
+      details.appendChild(list);
+      container.appendChild(details);
+    });
+  }
+
+  function renderMainToc(catalog, stats, onNavigate) {
+    var prefaceBox = document.getElementById('toc-preface');
+    prefaceBox.textContent = '';
+    if (catalog.preface) {
+      var p = catalog.preface;
+      var block = el('div', 'preface-block');
+      block.appendChild(el('div', 'preface-label', p.label));
+      var titleDiv = el('div', p.published ? 'preface-title is-published' : 'preface-title');
+      if (p.published) {
+        var a = el('a', '', p.title);
+        a.href = '#' + p.chapterId;
+        a.addEventListener('click', function () { onNavigate(p.chapterId); });
+        titleDiv.appendChild(a);
+      } else {
+        titleDiv.setAttribute('aria-disabled', 'true');
+        titleDiv.textContent = p.title;
+      }
+      block.appendChild(titleDiv);
+      prefaceBox.appendChild(block);
+    }
+
+    var groups = document.getElementById('toc-groups');
+    groups.textContent = '';
+    (catalog.parts || []).forEach(function (part) {
+      var group = el('section', 'group');
+      group.id = part.partId;
+      var h3 = el('h3', 'group-name');
+      h3.appendChild(el('span', '', part.label));
+      h3.appendChild(document.createTextNode(part.title));
+      group.appendChild(h3);
+
+      part.chapters.forEach(function (ch) {
+        var item = ch.published ? el('a', 'toc-item') : el('span', 'toc-item is-pending');
+        item.setAttribute('data-chapter-id', ch.chapterId);
+        if (ch.published) {
+          item.href = '#' + ch.chapterId;
+          item.addEventListener('click', function () { onNavigate(ch.chapterId); });
+        } else {
+          item.setAttribute('aria-disabled', 'true');
+        }
+        item.appendChild(el('small', '', ch.number));
+        item.appendChild(document.createTextNode(ch.title));
+        group.appendChild(item);
+      });
+
+      groups.appendChild(group);
+    });
+
+    document.getElementById('toc-stats').textContent =
+      (catalog.preface ? '总序 + ' : '') +
+      stats.partCount + ' 篇 + ' +
+      stats.chapterCount + ' 章 · 已发布 ' +
+      stats.publishedCount + ' 篇';
+
+    var noticeEl = document.getElementById('toc-notice');
+    var sideNote = document.getElementById('side-note');
+    var drawerNote = document.getElementById('drawer-note');
+    if (stats.publishedCount === 0) {
+      noticeEl.textContent = '当前为完整目录预览（已发布 0 篇）。浅色条目尚未发布正文，暂不可打开。';
+      sideNote.textContent = '当前已发布 0 篇，浅色为未发布章节';
+      drawerNote.textContent = '当前已发布 0 篇，浅色为未发布章节';
+    } else if (stats.publishedCount < stats.totalEntries) {
+      noticeEl.textContent = '当前已发布 ' + stats.publishedCount + ' 篇，可直接点击阅读；浅色条目尚未发布正文，暂不可打开。';
+      sideNote.textContent = '已发布 ' + stats.publishedCount + ' 篇，浅色为未发布章节';
+      drawerNote.textContent = '已发布 ' + stats.publishedCount + ' 篇，浅色为未发布章节';
+    } else {
+      noticeEl.textContent = '全书 ' + stats.publishedCount + ' 篇已全部发布，可点击任意章节阅读。';
+      sideNote.textContent = '已全部发布（' + stats.publishedCount + ' 篇）';
+      drawerNote.textContent = '已全部发布（' + stats.publishedCount + ' 篇）';
+    }
+  }
+
+  function renderPublishedChapters(catalog, publishedItems) {
+    var reader = document.getElementById('reader');
+    if (!publishedItems.length) {
+      reader.hidden = true;
+      reader.textContent = '';
+      return;
+    }
+
+    var fetches = publishedItems.map(function (item) {
+      return fetch(item.contentFile, { cache: 'no-store' })
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (data) { return data && data.html ? { item: item, html: data.html } : null; })
+        .catch(function () { return null; });
+    });
+
+    Promise.all(fetches).then(function (loaded) {
+      var ready = loaded.filter(Boolean);
+      if (!ready.length) {
+        reader.hidden = true;
+        return;
+      }
+
+      reader.textContent = '';
+      ready.forEach(function (entry, idx) {
+        var item = entry.item;
+        var article = document.createElement('article');
+        article.id = item.chapterId;
+
+        var header = document.createElement('header');
+        var eyebrow = el('a', 'eyebrow', item.isPreface ? '总序' : (item.partLabel + '　' + item.partTitle));
+        eyebrow.href = item.isPreface ? '#toc' : ('#' + item.partId);
+        header.appendChild(eyebrow);
+
+        var h2 = document.createElement('h2');
+        if (!item.isPreface) {
+          h2.appendChild(el('span', '', item.label));
+        }
+        h2.appendChild(document.createTextNode(item.title));
+        header.appendChild(h2);
+        article.appendChild(header);
+
+        var body = document.createElement('div');
+        body.innerHTML = entry.html;
+        article.appendChild(body);
+
+        var nav = el('footer', 'chapter-nav');
+        if (idx > 0) {
+          var prev = ready[idx - 1].item;
+          var prevLink = el('a', '', '← ' + prev.title);
+          prevLink.href = '#' + prev.chapterId;
+          nav.appendChild(prevLink);
+        } else {
+          var tocLink = el('a', '', '↑ 目录');
+          tocLink.href = '#toc';
+          nav.appendChild(tocLink);
+        }
+        if (idx < ready.length - 1) {
+          var next = ready[idx + 1].item;
+          var nextLink = el('a', '', next.title + ' →');
+          nextLink.href = '#' + next.chapterId;
+          nav.appendChild(nextLink);
+        } else {
+          var topLink = el('a', '', '回到封面 ↑');
+          topLink.href = '#top';
+          nav.appendChild(topLink);
+        }
+        article.appendChild(nav);
+        reader.appendChild(article);
+      });
+
+      reader.hidden = false;
+
+      // Add "开始阅读" button for first published chapter
+      var actions = document.getElementById('book-actions');
+      var firstLink = el('a', 'btn-primary', '开始阅读　→');
+      firstLink.href = '#' + ready[0].item.chapterId;
+      actions.textContent = '';
+      actions.appendChild(firstLink);
+      var tocBtn = el('a', '', '查看目录');
+      tocBtn.href = '#toc';
+      actions.appendChild(tocBtn);
+      var shelfBtn = el('a', '', '返回书架');
+      shelfBtn.href = '../wenbubai.html';
+      actions.appendChild(shelfBtn);
+
+      if (location.hash && document.getElementById(location.hash.slice(1))) {
+        document.getElementById(location.hash.slice(1)).scrollIntoView();
+      }
+      updateProgress();
+    });
+  }
+
+  function highlightActive(chapterId) {
+    document.querySelectorAll('.side-item.is-active').forEach(function (n) {
+      n.classList.remove('is-active');
+    });
+    document.querySelectorAll('[data-chapter-id="' + chapterId + '"].side-item').forEach(function (n) {
+      n.classList.add('is-active');
+    });
+  }
+
+  function onNavigate(chapterId) {
+    setDrawer(false);
+    highlightActive(chapterId);
+    saveState({ lastChapterId: chapterId, updatedAt: Date.now() });
+  }
+
+  fetch('jiaxue/catalog.json', { cache: 'no-store' })
+    .then(function (r) {
+      if (!r.ok) throw new Error('无法读取目录数据');
+      return r.json();
+    })
+    .then(function (catalog) {
+      document.title = catalog.title + ' · ' + catalog.author;
+      document.getElementById('book-title').textContent = catalog.title;
+      document.getElementById('book-subtitle').textContent = catalog.subtitle;
+      document.getElementById('book-author').textContent = catalog.author + '　著';
+
+      var partCount = (catalog.parts || []).length;
+      var chapterCount = (catalog.parts || []).reduce(function (n, p) { return n + p.chapters.length; }, 0);
+      document.getElementById('book-eyebrow').textContent =
+        catalog.status + '　·　' + (catalog.preface ? '总序 + ' : '') + partCount + ' 篇 ' + chapterCount + ' 章';
+
+      var summaryBox = document.getElementById('book-summary');
+      summaryBox.textContent = '';
+      (catalog.summary || []).forEach(function (para) {
+        summaryBox.appendChild(el('p', '', para));
+      });
+
+      var ordered = getAllOrderedItems(catalog);
+      var publishedItems = ordered.filter(function (item) { return item.published === true; });
+      var stats = {
+        partCount: partCount,
+        chapterCount: chapterCount,
+        totalEntries: ordered.length,
+        publishedCount: publishedItems.length
+      };
+
+      renderTree(document.getElementById('sidebar-tree'), catalog, onNavigate);
+      renderTree(document.getElementById('drawer-tree'), catalog, onNavigate);
+      renderMainToc(catalog, stats, onNavigate);
+      renderPublishedChapters(catalog, publishedItems);
+      updateProgress();
+    })
+    .catch(function (err) {
+      document.getElementById('toc-notice').textContent = '目录加载失败，请稍后刷新重试。';
+      console.error(err);
+    });
+})();
+</script>
+</body>
+</html>

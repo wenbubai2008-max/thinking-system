@@ -1,0 +1,463 @@
+{
+  "bookId": "jiaxue",
+  "title": "家学",
+  "subtitle": "一个长辈关于人性、社会与人生的经验之谈",
+  "author": "文不白",
+  "status": "连载中",
+  "summary": [
+    "人的一生是有限的，能够亲身经历的事情也是有限的。",
+    "有些道理，前人已经用几十年的时间，甚至付出了很大的代价，才得以明白。如果能够把这些认识传递给后人，后人就不必再从头摸索。",
+    "《家学》所要传授的，是认识世界、理解人性、判断事物和解决问题的方法。",
+    "希望你了解一件事情为什么这样发生，在什么条件下可能发生变化，以及当你面对类似的问题时，应该怎样根据自己的实际情况作出判断。",
+    "至于前人的经验，如果有一天已经不再适用，你也应该有能力修正它，甚至推翻它。"
+  ],
+  "preface": {
+    "chapterId": "preface",
+    "label": "总序",
+    "title": "在读这本书之前，有几件事希望你早点明白",
+    "published": false,
+    "contentFile": "jiaxue/content/preface.json"
+  },
+  "parts": [
+    {
+      "partId": "p1",
+      "label": "第一篇",
+      "title": "先弄明白，你生活在一个怎样的世界",
+      "chapters": [
+        {
+          "chapterId": "c01",
+          "number": "01",
+          "label": "第01章",
+          "title": "父母的话，你要听几分",
+          "published": false,
+          "contentFile": "jiaxue/content/c01.json"
+        },
+        {
+          "chapterId": "c02",
+          "number": "02",
+          "label": "第02章",
+          "title": "学校究竟在培养什么样的人",
+          "published": false,
+          "contentFile": "jiaxue/content/c02.json"
+        },
+        {
+          "chapterId": "c03",
+          "number": "03",
+          "label": "第03章",
+          "title": "既然要参加比赛，就想办法赢",
+          "published": false,
+          "contentFile": "jiaxue/content/c03.json"
+        },
+        {
+          "chapterId": "c04",
+          "number": "04",
+          "label": "第04章",
+          "title": "谁在告诉你，这个世界是什么样子",
+          "published": false,
+          "contentFile": "jiaxue/content/c04.json"
+        },
+        {
+          "chapterId": "c05",
+          "number": "05",
+          "label": "第05章",
+          "title": "有些道理，你要知道是说给谁听的",
+          "published": false,
+          "contentFile": "jiaxue/content/c05.json"
+        },
+        {
+          "chapterId": "c06",
+          "number": "06",
+          "label": "第06章",
+          "title": "包括我说的话，你也不要全信",
+          "published": false,
+          "contentFile": "jiaxue/content/c06.json"
+        }
+      ]
+    },
+    {
+      "partId": "p2",
+      "label": "第二篇",
+      "title": "人这一辈子，最难看懂的是人",
+      "chapters": [
+        {
+          "chapterId": "c07",
+          "number": "07",
+          "label": "第07章",
+          "title": "世上究竟有没有好人和坏人",
+          "published": false,
+          "contentFile": "jiaxue/content/c07.json"
+        },
+        {
+          "chapterId": "c08",
+          "number": "08",
+          "label": "第08章",
+          "title": "一个人的处境，往往比他说的话更值得研究",
+          "published": false,
+          "contentFile": "jiaxue/content/c08.json"
+        },
+        {
+          "chapterId": "c09",
+          "number": "09",
+          "label": "第09章",
+          "title": "想知道一个人会怎么做，先看他有什么选择",
+          "published": false,
+          "contentFile": "jiaxue/content/c09.json"
+        },
+        {
+          "chapterId": "c10",
+          "number": "10",
+          "label": "第10章",
+          "title": "人最容易相信自己愿意相信的事情",
+          "published": false,
+          "contentFile": "jiaxue/content/c10.json"
+        },
+        {
+          "chapterId": "c11",
+          "number": "11",
+          "label": "第11章",
+          "title": "你舍不得的，未必是那件东西",
+          "published": false,
+          "contentFile": "jiaxue/content/c11.json"
+        },
+        {
+          "chapterId": "c12",
+          "number": "12",
+          "label": "第12章",
+          "title": "别让一时的自己，替一辈子的自己做决定",
+          "published": false,
+          "contentFile": "jiaxue/content/c12.json"
+        }
+      ]
+    },
+    {
+      "partId": "p3",
+      "label": "第三篇",
+      "title": "有些人值得深交，有些人点头就够了",
+      "chapters": [
+        {
+          "chapterId": "c13",
+          "number": "13",
+          "label": "第13章",
+          "title": "初识一个人，先别急着评价",
+          "published": false,
+          "contentFile": "jiaxue/content/c13.json"
+        },
+        {
+          "chapterId": "c14",
+          "number": "14",
+          "label": "第14章",
+          "title": "看一个人，要看他有得选的时候怎么选",
+          "published": false,
+          "contentFile": "jiaxue/content/c14.json"
+        },
+        {
+          "chapterId": "c15",
+          "number": "15",
+          "label": "第15章",
+          "title": "朋友是要分种类的",
+          "published": false,
+          "contentFile": "jiaxue/content/c15.json"
+        },
+        {
+          "chapterId": "c16",
+          "number": "16",
+          "label": "第16章",
+          "title": "适合一起喝酒的人，未必适合一起做生意",
+          "published": false,
+          "contentFile": "jiaxue/content/c16.json"
+        },
+        {
+          "chapterId": "c17",
+          "number": "17",
+          "label": "第17章",
+          "title": "有些人，客气就够了",
+          "published": false,
+          "contentFile": "jiaxue/content/c17.json"
+        },
+        {
+          "chapterId": "c18",
+          "number": "18",
+          "label": "第18章",
+          "title": "人会变，关系也要跟着变",
+          "published": false,
+          "contentFile": "jiaxue/content/c18.json"
+        }
+      ]
+    },
+    {
+      "partId": "p4",
+      "label": "第四篇",
+      "title": "学会跟各种各样的人打交道",
+      "chapters": [
+        {
+          "chapterId": "c19",
+          "number": "19",
+          "label": "第19章",
+          "title": "跟什么人，说什么话",
+          "published": false,
+          "contentFile": "jiaxue/content/c19.json"
+        },
+        {
+          "chapterId": "c20",
+          "number": "20",
+          "label": "第20章",
+          "title": "把话说到别人愿意听的地方",
+          "published": false,
+          "contentFile": "jiaxue/content/c20.json"
+        },
+        {
+          "chapterId": "c21",
+          "number": "21",
+          "label": "第21章",
+          "title": "帮人之前，先想想以后",
+          "published": false,
+          "contentFile": "jiaxue/content/c21.json"
+        },
+        {
+          "chapterId": "c22",
+          "number": "22",
+          "label": "第22章",
+          "title": "拒绝一个人，也可以给他留下面子",
+          "published": false,
+          "contentFile": "jiaxue/content/c22.json"
+        },
+        {
+          "chapterId": "c23",
+          "number": "23",
+          "label": "第23章",
+          "title": "有些便宜不要占，有些亏可以吃",
+          "published": false,
+          "contentFile": "jiaxue/content/c23.json"
+        },
+        {
+          "chapterId": "c24",
+          "number": "24",
+          "label": "第24章",
+          "title": "让别人从你的成功中得到好处",
+          "published": false,
+          "contentFile": "jiaxue/content/c24.json"
+        }
+      ]
+    },
+    {
+      "partId": "p5",
+      "label": "第五篇",
+      "title": "喜欢谁，和谁过一辈子",
+      "chapters": [
+        {
+          "chapterId": "c25",
+          "number": "25",
+          "label": "第25章",
+          "title": "你是想谈一场恋爱，还是想找一个伴侣",
+          "published": false,
+          "contentFile": "jiaxue/content/c25.json"
+        },
+        {
+          "chapterId": "c26",
+          "number": "26",
+          "label": "第26章",
+          "title": "喜欢一个人，先弄清楚自己喜欢的是什么",
+          "published": false,
+          "contentFile": "jiaxue/content/c26.json"
+        },
+        {
+          "chapterId": "c27",
+          "number": "27",
+          "label": "第27章",
+          "title": "两个人在一起，日子能不能越过越好",
+          "published": false,
+          "contentFile": "jiaxue/content/c27.json"
+        },
+        {
+          "chapterId": "c28",
+          "number": "28",
+          "label": "第28章",
+          "title": "结婚之前，看看他是怎样长大的",
+          "published": false,
+          "contentFile": "jiaxue/content/c28.json"
+        },
+        {
+          "chapterId": "c29",
+          "number": "29",
+          "label": "第29章",
+          "title": "感情再好，有些事情也要提前说清楚",
+          "published": false,
+          "contentFile": "jiaxue/content/c29.json"
+        },
+        {
+          "chapterId": "c30",
+          "number": "30",
+          "label": "第30章",
+          "title": "成了家，重新认识你的父母和亲戚",
+          "published": false,
+          "contentFile": "jiaxue/content/c30.json"
+        }
+      ]
+    },
+    {
+      "partId": "p6",
+      "label": "第六篇",
+      "title": "在别人的地盘上，做成自己的事",
+      "chapters": [
+        {
+          "chapterId": "c31",
+          "number": "31",
+          "label": "第31章",
+          "title": "老板花钱请你来，究竟买的是什么",
+          "published": false,
+          "contentFile": "jiaxue/content/c31.json"
+        },
+        {
+          "chapterId": "c32",
+          "number": "32",
+          "label": "第32章",
+          "title": "领导说为你好，你要分得清是哪一种好",
+          "published": false,
+          "contentFile": "jiaxue/content/c32.json"
+        },
+        {
+          "chapterId": "c33",
+          "number": "33",
+          "label": "第33章",
+          "title": "工作做得好，为什么提拔的却是别人",
+          "published": false,
+          "contentFile": "jiaxue/content/c33.json"
+        },
+        {
+          "chapterId": "c34",
+          "number": "34",
+          "label": "第34章",
+          "title": "今天的同事，明天的竞争对手",
+          "published": false,
+          "contentFile": "jiaxue/content/c34.json"
+        },
+        {
+          "chapterId": "c35",
+          "number": "35",
+          "label": "第35章",
+          "title": "进了一个单位，先弄清楚事情是怎么办成的",
+          "published": false,
+          "contentFile": "jiaxue/content/c35.json"
+        },
+        {
+          "chapterId": "c36",
+          "number": "36",
+          "label": "第36章",
+          "title": "给别人干活，也要给自己留下东西",
+          "published": false,
+          "contentFile": "jiaxue/content/c36.json"
+        }
+      ]
+    },
+    {
+      "partId": "p7",
+      "label": "第七篇",
+      "title": "自己做生意以后",
+      "chapters": [
+        {
+          "chapterId": "c37",
+          "number": "37",
+          "label": "第37章",
+          "title": "想赚钱，先想想谁愿意给你钱",
+          "published": false,
+          "contentFile": "jiaxue/content/c37.json"
+        },
+        {
+          "chapterId": "c38",
+          "number": "38",
+          "label": "第38章",
+          "title": "顾客嘴上说的，和他愿意付钱的",
+          "published": false,
+          "contentFile": "jiaxue/content/c38.json"
+        },
+        {
+          "chapterId": "c39",
+          "number": "39",
+          "label": "第39章",
+          "title": "员工凭什么像你一样操心",
+          "published": false,
+          "contentFile": "jiaxue/content/c39.json"
+        },
+        {
+          "chapterId": "c40",
+          "number": "40",
+          "label": "第40章",
+          "title": "找人合伙之前，先谈谈怎么散伙",
+          "published": false,
+          "contentFile": "jiaxue/content/c40.json"
+        },
+        {
+          "chapterId": "c41",
+          "number": "41",
+          "label": "第41章",
+          "title": "生意场上，谁更离不开谁",
+          "published": false,
+          "contentFile": "jiaxue/content/c41.json"
+        },
+        {
+          "chapterId": "c42",
+          "number": "42",
+          "label": "第42章",
+          "title": "做了十年生意，你究竟留下了什么",
+          "published": false,
+          "contentFile": "jiaxue/content/c42.json"
+        }
+      ]
+    },
+    {
+      "partId": "p8",
+      "label": "第八篇",
+      "title": "愿你这一生，有更多的选择",
+      "chapters": [
+        {
+          "chapterId": "c43",
+          "number": "43",
+          "label": "第43章",
+          "title": "做一件事之前，先弄清楚自己到底想要什么",
+          "published": false,
+          "contentFile": "jiaxue/content/c43.json"
+        },
+        {
+          "chapterId": "c44",
+          "number": "44",
+          "label": "第44章",
+          "title": "到达同一个地方，往往不止一条路",
+          "published": false,
+          "contentFile": "jiaxue/content/c44.json"
+        },
+        {
+          "chapterId": "c45",
+          "number": "45",
+          "label": "第45章",
+          "title": "有些比赛，根本不值得参加",
+          "published": false,
+          "contentFile": "jiaxue/content/c45.json"
+        },
+        {
+          "chapterId": "c46",
+          "number": "46",
+          "label": "第46章",
+          "title": "有些错误，一辈子都不要犯一次",
+          "published": false,
+          "contentFile": "jiaxue/content/c46.json"
+        },
+        {
+          "chapterId": "c47",
+          "number": "47",
+          "label": "第47章",
+          "title": "今天做的事情，十年后还剩下什么",
+          "published": false,
+          "contentFile": "jiaxue/content/c47.json"
+        },
+        {
+          "chapterId": "c48",
+          "number": "48",
+          "label": "第48章",
+          "title": "有一天，你也会成为别人的长辈",
+          "published": false,
+          "contentFile": "jiaxue/content/c48.json"
+        }
+      ]
+    }
+  ]
+}
