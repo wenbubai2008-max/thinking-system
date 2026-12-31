@@ -14,8 +14,8 @@
   "preface": {
     "chapterId": "preface",
     "label": "总序",
-    "title": "在读这本书之前，有几件事希望你早点明白",
-    "published": false,
+    "title": "有几件事，越早明白越好",
+    "published": true,
     "contentFile": "jiaxue/content/preface.json"
   },
   "parts": [
@@ -29,7 +29,7 @@
           "number": "01",
           "label": "第01章",
           "title": "父母的话，你要听几分",
-          "published": false,
+          "published": true,
           "contentFile": "jiaxue/content/c01.json"
         },
         {
@@ -37,7 +37,7 @@
           "number": "02",
           "label": "第02章",
           "title": "学校究竟在培养什么样的人",
-          "published": false,
+          "published": true,
           "contentFile": "jiaxue/content/c02.json"
         },
         {
@@ -45,7 +45,7 @@
           "number": "03",
           "label": "第03章",
           "title": "既然要参加比赛，就想办法赢",
-          "published": false,
+          "published": true,
           "contentFile": "jiaxue/content/c03.json"
         },
         {
@@ -53,7 +53,7 @@
           "number": "04",
           "label": "第04章",
           "title": "谁在告诉你，这个世界是什么样子",
-          "published": false,
+          "published": true,
           "contentFile": "jiaxue/content/c04.json"
         },
         {
@@ -61,7 +61,7 @@
           "number": "05",
           "label": "第05章",
           "title": "有些道理，你要知道是说给谁听的",
-          "published": false,
+          "published": true,
           "contentFile": "jiaxue/content/c05.json"
         },
         {
@@ -69,7 +69,7 @@
           "number": "06",
           "label": "第06章",
           "title": "包括我说的话，你也不要全信",
-          "published": false,
+          "published": true,
           "contentFile": "jiaxue/content/c06.json"
         }
       ]
